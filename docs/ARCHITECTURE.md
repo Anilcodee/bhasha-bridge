@@ -1,6 +1,6 @@
 # Proposed repository architecture
 
-Current engineering update (2026-12-09): bidirectional `hi <-> kn` ASR routing (`SwappableAsrManager`, `X-Audio-Language`), local VITS TTS synthesis (`providers/tts.py`, strictly gated by `POST /api/speech/<turn_id>/synthesize` on `state == 'reviewed_for_communication'`), `medical.v2.json` (100 provisional concepts, preserving frozen `medical.v1.json`), and `evaluation/{metrics,utterances,cascade}.py` are implemented and model-free tested; real Hindi ASR / TTS weights have not yet been acquired or executed on this machine.
+Current architecture status (2026-12-09): full bidirectional `hi <-> kn` speech-to-speech cascade is implemented and verified with real models in WSL ([Stage 4 results](STAGE4_CASCADE_RESULTS.md)). `SwappableAsrManager` keeps one active IndicConformer language model loaded per worker, `LocalVitsSynthesizer` runs behind a strict `reviewed_for_communication` confirmation gate (`POST /api/speech/<turn_id>/synthesize`), `medical.v2.json` holds 100 provisional concepts (preserving frozen `medical.v1.json`), and `evaluation/{metrics,utterances,cascade}.py` implements `BLEU`, `chrF++`, preservation, and R10 validation.
 
 Current Stage 3B status (2026-12-08): the Kannada speech-to-Hindi text branch below is implemented and exercised with real WAVs. [Integrated evidence and launch commands](STAGE3B_RESULTS.md).
 

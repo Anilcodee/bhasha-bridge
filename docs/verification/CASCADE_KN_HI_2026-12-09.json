@@ -1,0 +1,339 @@
+{
+  "aggregate": {
+    "items": 3,
+    "direction": "kn->hi",
+    "asr": {
+      "micro_wer": 0.12,
+      "micro_cer": 0.015945330296127564,
+      "reference_words": 50,
+      "reference_characters": 439
+    },
+    "arms": {
+      "baseline": {
+        "chrf_plus_plus": {
+          "chrf_plus_plus": 40.836,
+          "signature": "chrF++|c=6|w=2|beta=2.0|norm=NFC|char_ws=removed",
+          "items": 3
+        },
+        "bleu": {
+          "bleu": 17.3893,
+          "signature": "BLEU|max_order=4|norm=NFC|tok=whitespace|smooth=floor-1e-9",
+          "hyp_words": 87,
+          "ref_words": 92,
+          "items": 3
+        },
+        "reference_coverage": "3/3",
+        "medical_term_preservation_rate": null,
+        "term_hits": 0,
+        "term_total": 0,
+        "term_validation_status": "provisional",
+        "total_warnings": 1,
+        "mean_model_wall_seconds": 36.9335,
+        "human_confirmation_time": "excluded (offline paired comparison)"
+      },
+      "glossary": {
+        "chrf_plus_plus": {
+          "chrf_plus_plus": 40.836,
+          "signature": "chrF++|c=6|w=2|beta=2.0|norm=NFC|char_ws=removed",
+          "items": 3
+        },
+        "bleu": {
+          "bleu": 17.3893,
+          "signature": "BLEU|max_order=4|norm=NFC|tok=whitespace|smooth=floor-1e-9",
+          "hyp_words": 87,
+          "ref_words": 92,
+          "items": 3
+        },
+        "reference_coverage": "3/3",
+        "medical_term_preservation_rate": null,
+        "term_hits": 0,
+        "term_total": 0,
+        "term_validation_status": "provisional",
+        "total_warnings": 1,
+        "mean_model_wall_seconds": 31.5126,
+        "human_confirmation_time": "excluded (offline paired comparison)"
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "fleurs-kn-dev-1512",
+      "language": "kn",
+      "target": "hi",
+      "reference_transcript": "ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಫರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಫರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+      "reference_translation": "इस नई जगह में अलग-अलग संसाधन और प्रतियोगी हैं, इसलिए नई आबादी को पहले के मुकाबले एक मजबूत प्रतियोगी बनने के लिए अलग-अलग खासियत या बदलाव अपनाने की ज़रूरत होगी.",
+      "asr_transcript": " ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಪರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಪರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+      "asr_timing": {
+        "load_seconds": 48.46755946400026,
+        "inference_seconds": 2.4784656069996345,
+        "preprocessing_seconds": 0.6074592929999199,
+        "wall_seconds": 51.564941368999825
+      },
+      "asr_errors": {
+        "wer": 0.09090909090909091,
+        "cer": 0.011299435028248588,
+        "word_errors": 2,
+        "reference_words": 22,
+        "character_errors": 2,
+        "reference_characters": 177,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "arms": {
+        "baseline": {
+          "translation": "इस नए वातावरण में अलग-अलग संसाधन और अलग-अलग प्रतिद्वंद्वी हैं, इस प्रकार नई आबादी के लिए पहले की आवश्यकता की तुलना में एक टिकाऊ प्रतिद्वंद्वी बनने के लिए अलग-अलग विशेषताओं या अनुकूलन की आवश्यकता होती है।",
+          "warnings": [
+            {
+              "code": "quantity_mismatch",
+              "message": "Numeric surface values differ; number words or relations may be unsupported.",
+              "source_spans": [],
+              "target_spans": [
+                {
+                  "start": 119,
+                  "end": 121,
+                  "text": "एक",
+                  "value": "1"
+                }
+              ],
+              "requires_human_review": true
+            }
+          ],
+          "warning_count": 1,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 11.14546077200066,
+            "inference_seconds": 8.906342095000582,
+            "pipeline_seconds": 20.091964295999787
+          },
+          "tts": {
+            "load_seconds": 0.96023655099998,
+            "inference_seconds": 14.298898870000812,
+            "audio_seconds": 18.016,
+            "bytes": 576556
+          },
+          "cascade_model_wall_seconds": 86.91653505100021
+        },
+        "glossary": {
+          "translation": "इस नए वातावरण में अलग-अलग संसाधन और अलग-अलग प्रतिद्वंद्वी हैं, इस प्रकार नई आबादी के लिए पहले की आवश्यकता की तुलना में एक टिकाऊ प्रतिद्वंद्वी बनने के लिए अलग-अलग विशेषताओं या अनुकूलन की आवश्यकता होती है।",
+          "warnings": [
+            {
+              "code": "quantity_mismatch",
+              "message": "Numeric surface values differ; number words or relations may be unsupported.",
+              "source_spans": [],
+              "target_spans": [
+                {
+                  "start": 119,
+                  "end": 121,
+                  "text": "एक",
+                  "value": "1"
+                }
+              ],
+              "requires_human_review": true
+            }
+          ],
+          "warning_count": 1,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 6.175461251999877,
+            "pipeline_seconds": 6.18505525799992
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 13.479281520000768,
+            "audio_seconds": 17.376,
+            "bytes": 556076
+          },
+          "cascade_model_wall_seconds": 71.22945679799977
+        }
+      }
+    },
+    {
+      "id": "fleurs-kn-dev-1601",
+      "language": "kn",
+      "target": "hi",
+      "reference_transcript": "ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಬಲಿ ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+      "reference_translation": "वैज्ञानिकों का मानना है कि ओसेलोट्स गंध के द्वारा जानवरों का पीछा करते और खाते (शिकार) हैं, यह सूँघते हुए कि वे ज़मीन पर कहाँ रहे होंगे।",
+      "asr_transcript": " ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+      "asr_timing": {
+        "load_seconds": 0.0,
+        "inference_seconds": 3.090367791999597,
+        "preprocessing_seconds": 0.5200408939999761,
+        "wall_seconds": 3.665136751999853
+      },
+      "asr_errors": {
+        "wer": 0.07142857142857142,
+        "cer": 0.022900763358778626,
+        "word_errors": 1,
+        "reference_words": 14,
+        "character_errors": 3,
+        "reference_characters": 131,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "arms": {
+        "baseline": {
+          "translation": "वैज्ञानिकों को चिंता है कि तेंदुए जानवरों का पीछा करते हैं और उन्हें जमीन पर कहीं भी गंध से खाने के लिए पाते हैं।",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 3.59879914099929,
+            "pipeline_seconds": 3.605761139000606
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 4.472270412999933,
+            "audio_seconds": 8.32,
+            "bytes": 266284
+          },
+          "cascade_model_wall_seconds": 11.743270748999748
+        },
+        "glossary": {
+          "translation": "वैज्ञानिकों को चिंता है कि तेंदुए जानवरों का पीछा करते हैं और उन्हें जमीन पर कहीं भी गंध से खाने के लिए पाते हैं।",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 3.370936602999791,
+            "pipeline_seconds": 3.376798315999622
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 4.853382045000217,
+            "audio_seconds": 8.864,
+            "bytes": 283692
+          },
+          "cascade_model_wall_seconds": 11.895437241999389
+        }
+      }
+    },
+    {
+      "id": "fleurs-kn-dev-1519",
+      "language": "kn",
+      "target": "hi",
+      "reference_transcript": "ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ-ಗ್ಯಾಪ್ ಕೋರ್ಸ್‌ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+      "reference_translation": "कई मामलों में, विदेश में किसी एक साल के गैप वाले कोर्स में दाखिला लेने से, असल में आपको अपने देश में उच्च शिक्षा वाले किसी कोर्स में दाखिला लेने की संभावना बढ़ जाती है.",
+      "asr_transcript": " ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ ಗ್ಯಾಪ್ ಕೋರ್ಸ್ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+      "asr_timing": {
+        "load_seconds": 0.0,
+        "inference_seconds": 1.157065897999928,
+        "preprocessing_seconds": 0.2947705169999608,
+        "wall_seconds": 1.4719582650004668
+      },
+      "asr_errors": {
+        "wer": 0.21428571428571427,
+        "cer": 0.015267175572519083,
+        "word_errors": 3,
+        "reference_words": 14,
+        "character_errors": 2,
+        "reference_characters": 131,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "arms": {
+        "baseline": {
+          "translation": "कई मामलों में विदेश में एक साल के गैप पाठ्यक्रम में दाखिला लेने से आपके गृह देश में उच्च शिक्षा में लौटने के अवसर बढ़ सकते हैं।",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 4.077720107000459,
+            "pipeline_seconds": 4.084138310000526
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 6.584539728999516,
+            "audio_seconds": 11.056,
+            "bytes": 353836
+          },
+          "cascade_model_wall_seconds": 12.140782353000759
+        },
+        "glossary": {
+          "translation": "कई मामलों में विदेश में एक साल के गैप पाठ्यक्रम में दाखिला लेने से आपके गृह देश में उच्च शिक्षा में लौटने के अवसर बढ़ सकते हैं।",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 3.821167649999552,
+            "pipeline_seconds": 3.8273646610005017
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 6.113312993999898,
+            "audio_seconds": 11.408,
+            "bytes": 365100
+          },
+          "cascade_model_wall_seconds": 11.412785755001096
+        }
+      }
+    }
+  ]
+}

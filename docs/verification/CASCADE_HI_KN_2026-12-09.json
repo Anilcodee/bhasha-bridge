@@ -1,0 +1,309 @@
+{
+  "aggregate": {
+    "items": 3,
+    "direction": "hi->kn",
+    "asr": {
+      "micro_wer": 0.18181818181818182,
+      "micro_cer": 0.1111111111111111,
+      "reference_words": 88,
+      "reference_characters": 324
+    },
+    "arms": {
+      "baseline": {
+        "chrf_plus_plus": {
+          "chrf_plus_plus": 30.5658,
+          "signature": "chrF++|c=6|w=2|beta=2.0|norm=NFC|char_ws=removed",
+          "items": 3
+        },
+        "bleu": {
+          "bleu": 0.0001,
+          "signature": "BLEU|max_order=4|norm=NFC|tok=whitespace|smooth=floor-1e-9",
+          "hyp_words": 52,
+          "ref_words": 62,
+          "items": 3
+        },
+        "reference_coverage": "3/3",
+        "medical_term_preservation_rate": null,
+        "term_hits": 0,
+        "term_total": 0,
+        "term_validation_status": "provisional",
+        "total_warnings": 0,
+        "mean_model_wall_seconds": 28.1868,
+        "human_confirmation_time": "excluded (offline paired comparison)"
+      },
+      "glossary": {
+        "chrf_plus_plus": {
+          "chrf_plus_plus": 30.5658,
+          "signature": "chrF++|c=6|w=2|beta=2.0|norm=NFC|char_ws=removed",
+          "items": 3
+        },
+        "bleu": {
+          "bleu": 0.0001,
+          "signature": "BLEU|max_order=4|norm=NFC|tok=whitespace|smooth=floor-1e-9",
+          "hyp_words": 52,
+          "ref_words": 62,
+          "items": 3
+        },
+        "reference_coverage": "3/3",
+        "medical_term_preservation_rate": null,
+        "term_hits": 0,
+        "term_total": 0,
+        "term_validation_status": "provisional",
+        "total_warnings": 0,
+        "mean_model_wall_seconds": 25.6011,
+        "human_confirmation_time": "excluded (offline paired comparison)"
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "fleurs-hi-dev-1573",
+      "language": "hi",
+      "target": "kn",
+      "reference_transcript": "आम तौर पर सैटेलाइट फोन को मोबाइल फोन के स्थान पर उपयोग नहीं किया जा सकता है क्योंकि सैटेलाइट फोन से कॉल करने के लिए आपको उपग्रह की रेखा पर घर के बाहर रहना पड़ेगा",
+      "reference_translation": "ಸ್ಯಾಟಲೈಟ್ ಫೋನ್‌ಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಮೊಬೈಲ್ ಫೋನ್‌ಗಳಿಗೆ ಬದಲಿಯಾಗಿರುವುದಿಲ್ಲ, ಏಕೆಂದರೆ ನೀವು ಅವುಗಳನ್ನು ಬಳಸಲು ಹೊರಾಂಗಣದಲ್ಲಿರಬೇಕು ಮತ್ತು ಕರೆ ಮಾಡಲು ಸ್ಯಾಟಲೈಟ್‌ನ ಸ್ಪಷ್ಟ ನೋಟವನ್ನು ಹೊಂದಿರಬೇಕು.",
+      "asr_transcript": " आम तौर पर सैटेलाइट फ़ोन का मोबाइल फोन के स्थान पर उपयोग नहीं किया जा सकता है क्योंकि सैटेलाइट फोन से कॉल करने के लिए आपको उपग्रह की रेखा पर घर के बाहर रहना पड़ेगा",
+      "asr_timing": {
+        "load_seconds": 29.858562153999628,
+        "inference_seconds": 2.21002776899968,
+        "preprocessing_seconds": 0.7368209630003548,
+        "wall_seconds": 39.18031367000003
+      },
+      "asr_errors": {
+        "wer": 0.05714285714285714,
+        "cer": 0.015748031496062992,
+        "word_errors": 2,
+        "reference_words": 35,
+        "character_errors": 2,
+        "reference_characters": 127,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "arms": {
+        "baseline": {
+          "translation": "ಸಾಮಾನ್ಯವಾಗಿ, ಸ್ಯಾಟಲೈಟ್ ಫೋನ್ನ ಬದಲಿಗೆ ಸ್ಯಾಟಲೈಟ್ ಫೋನ್ ಅನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ ಏಕೆಂದರೆ ಸ್ಯಾಟಲೈಟ್ ಫೋನ್ನಿಂದ ಕರೆ ಮಾಡಲು ನೀವು ಸ್ಯಾಟಲೈಟ್ ಲೈನ್ನಲ್ಲಿ ಮನೆಯಿಂದ ಹೊರಗಿರಬೇಕಾಗುತ್ತದೆ.",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 7.80678516899934,
+            "inference_seconds": 4.378910178000297,
+            "pipeline_seconds": 12.218965740000385
+          },
+          "tts": {
+            "load_seconds": 0.6891241209996224,
+            "inference_seconds": 7.535355070000151,
+            "audio_seconds": 14.416,
+            "bytes": 461356
+          },
+          "cascade_model_wall_seconds": 59.623893107000185
+        },
+        "glossary": {
+          "translation": "ಸಾಮಾನ್ಯವಾಗಿ, ಸ್ಯಾಟಲೈಟ್ ಫೋನ್ನ ಬದಲಿಗೆ ಸ್ಯಾಟಲೈಟ್ ಫೋನ್ ಅನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ ಏಕೆಂದರೆ ಸ್ಯಾಟಲೈಟ್ ಫೋನ್ನಿಂದ ಕರೆ ಮಾಡಲು ನೀವು ಸ್ಯಾಟಲೈಟ್ ಲೈನ್ನಲ್ಲಿ ಮನೆಯಿಂದ ಹೊರಗಿರಬೇಕಾಗುತ್ತದೆ.",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 4.242606034999881,
+            "pipeline_seconds": 4.249140257999898
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 8.137394794000102,
+            "audio_seconds": 15.44,
+            "bytes": 494124
+          },
+          "cascade_model_wall_seconds": 51.56696826000007
+        }
+      }
+    },
+    {
+      "id": "fleurs-hi-dev-1532",
+      "language": "hi",
+      "target": "kn",
+      "reference_transcript": "बाबा श्याम को छप्पन भोग हिंदू धर्म में 56 अलग-अलग खाद्य पदार्थ जैसे मिठाई फल मेवा व्यंजन आदि जो देवता को चढ़ाए जाते हैं की 108 थाली परोसी गईं",
+      "reference_translation": "ಬಾಬಾ ಶ್ಯಾಮ್‍‌ರಿಗೆ 108 ತಟ್ಟೆಗಳಲ್ಲಿ ಚಪ್ಪನ್ ಭೋಗ್ ಅನ್ನು ಕೊಡಲಾಯಿತು ( ಹಿಂದೂ ಧರ್ಮದ ಪ್ರಕಾರ 56 ವಿಭಿನ್ನ ಖಾದ್ಯ ತಿನಿಸುಗಳು, ಸಿಹಿತಿಂಡಿಗಳು, ಹಣ್ಣುಗಳು, ಬೀಜಗಳು ಇತ್ಯಾದಿಗಳಿಂದ ತಯಾರಿಸಿದ ಭಕ್ಷ್ಯಗಳನ್ನು ದೇವತೆಗಳಿಗೆ ಅರ್ಪಿಸಲಾಗುವುದು).",
+      "asr_transcript": " बाबा श्याम को छप्पन बोग हिंदू धर्म में छप्पन अलग अलग खाद्य पदार्थ जैसे मिठाई फल मेवा व्यंजन आदि जो देवता को चढ़ाए जाते हैं की एक सौ आठ थाली परोसी गई",
+      "asr_timing": {
+        "load_seconds": 0.0,
+        "inference_seconds": 1.2393063370000164,
+        "preprocessing_seconds": 0.41714688199954253,
+        "wall_seconds": 1.6694274989995392
+      },
+      "asr_errors": {
+        "wer": 0.27586206896551724,
+        "cer": 0.12389380530973451,
+        "word_errors": 8,
+        "reference_words": 29,
+        "character_errors": 14,
+        "reference_characters": 113,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "arms": {
+        "baseline": {
+          "translation": "ಬಾಬಾ ಶ್ಯಾಮ್ ಅವರಿಗೆ ಹಿಂದೂ ಧರ್ಮದಲ್ಲಿ ಹನ್ನೆರಡು ವಿವಿಧ ಆಹಾರಗಳ ಒಂದು ನೂರು ಎಂಟು ಥಾಳಿಗಳನ್ನು ಬಡಿಸಲಾಗುತ್ತದೆ, ಉದಾಹರಣೆಗೆ ಸಿಹಿ ಹಣ್ಣುಗಳ ಹಣ್ಣುಗಳ ಭಕ್ಷ್ಯಗಳು ಇತ್ಯಾದಿ.",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 4.112528182999995,
+            "pipeline_seconds": 4.117296172999886
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 7.599585569999363,
+            "audio_seconds": 15.024,
+            "bytes": 480812
+          },
+          "cascade_model_wall_seconds": 13.386420112999076
+        },
+        "glossary": {
+          "translation": "ಬಾಬಾ ಶ್ಯಾಮ್ ಅವರಿಗೆ ಹಿಂದೂ ಧರ್ಮದಲ್ಲಿ ಹನ್ನೆರಡು ವಿವಿಧ ಆಹಾರಗಳ ಒಂದು ನೂರು ಎಂಟು ಥಾಳಿಗಳನ್ನು ಬಡಿಸಲಾಗುತ್ತದೆ, ಉದಾಹರಣೆಗೆ ಸಿಹಿ ಹಣ್ಣುಗಳ ಹಣ್ಣುಗಳ ಭಕ್ಷ್ಯಗಳು ಇತ್ಯಾದಿ.",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 4.109984648000136,
+            "pipeline_seconds": 4.117887858999893
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 8.853241775000242,
+            "audio_seconds": 15.488,
+            "bytes": 495660
+          },
+          "cascade_model_wall_seconds": 14.640778184999363
+        }
+      }
+    },
+    {
+      "id": "fleurs-hi-dev-1609",
+      "language": "hi",
+      "target": "kn",
+      "reference_transcript": "रॉबिन उथप्पा ने केवल 41 गेंदों में 11 चौकों और 2 छक्कों की मदद से 70 रन बना कर पारी का सर्वोच्च स्कोर बनाया",
+      "reference_translation": "ರಾಬಿನ್ ಉತ್ತಪ್ಪ ಇನ್ನಿಂಗ್ಸ್‌ನ ಅತಿ ಹೆಚ್ಚಿನ ಸ್ಕೋರ್‌ ಮಾಡಿದರು, 11 ಫೋರ್‌ಗಳು ಮತ್ತು 2 ಸಿಕ್ಸ್‌ಗಳನ್ನು ಹೊಡೆಯುವ ಮೂಲಕ ಕೇವಲ 41 ಚೆಂಡುಗಳಲ್ಲಿ 70 ರನ್‌ಗಳನ್ನು ಗಳಿಸಿದರು.",
+      "asr_transcript": " रॉबिन उथप्पा ने केवल इकतालीस गेंदों में ग्यारह चौकों और दो छक्कों की मदद से सत्तर रन बनाकर पारी का सर्वोच्च स्कोर बनाया",
+      "asr_timing": {
+        "load_seconds": 0.0,
+        "inference_seconds": 0.9668484980002177,
+        "preprocessing_seconds": 0.26839987999937875,
+        "wall_seconds": 1.241897470999902
+      },
+      "asr_errors": {
+        "wer": 0.25,
+        "cer": 0.23809523809523808,
+        "word_errors": 6,
+        "reference_words": 24,
+        "character_errors": 20,
+        "reference_characters": 84,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "arms": {
+        "baseline": {
+          "translation": "ರಾಬಿನ್ ಉಥಪ್ಪ ಇಪ್ಪತ್ತನಾಲ್ಕು ಎಸೆತಗಳಲ್ಲಿ ಹನ್ನೊಂದು ಬೌಂಡರಿ ಮತ್ತು ಎರಡು ಸಿಕ್ಸರ್ಗಳ ಸಹಾಯದಿಂದ ಇನ್ನಿಂಗ್ಸ್ನಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ರನ್ ಗಳಿಸಿದರು.",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 4.844436538000082,
+            "pipeline_seconds": 4.851830263000011
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 5.456208403000346,
+            "audio_seconds": 11.136,
+            "bytes": 356396
+          },
+          "cascade_model_wall_seconds": 11.55014323299929
+        },
+        "glossary": {
+          "translation": "ರಾಬಿನ್ ಉಥಪ್ಪ ಇಪ್ಪತ್ತನಾಲ್ಕು ಎಸೆತಗಳಲ್ಲಿ ಹನ್ನೊಂದು ಬೌಂಡರಿ ಮತ್ತು ಎರಡು ಸಿಕ್ಸರ್ಗಳ ಸಹಾಯದಿಂದ ಇನ್ನಿಂಗ್ಸ್ನಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ರನ್ ಗಳಿಸಿದರು.",
+          "warnings": [],
+          "warning_count": 0,
+          "matched_terms": [],
+          "assistance_changes": [],
+          "term_preservation": {
+            "expected_concepts": [],
+            "preserved_concepts": [],
+            "missing_concepts": [],
+            "hits": 0,
+            "total": 0,
+            "rate": null,
+            "glossary_version": "0.2.0-candidate",
+            "validation_status": "reviewed"
+          },
+          "mt_timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 3.8317252460001328,
+            "pipeline_seconds": 3.841201127000204
+          },
+          "tts": {
+            "load_seconds": 0.0,
+            "inference_seconds": 5.5124059649997434,
+            "audio_seconds": 11.712,
+            "bytes": 374828
+          },
+          "cascade_model_wall_seconds": 10.595632929000203
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Staged implementation plan
 
-Current milestone (2026-12-09): **Bidirectional ASR routing, local VITS TTS + confirmation-gated playback, 100-concept provisional glossary (`medical.v2.json`), and `BLEU`/`chrF++`/cascade evaluation code are implemented and model-free verified.** Real Hindi ASR and TTS checkpoint acquisition/inference, live speaker recordings/consent, and bilingual/clinical adjudication remain pending (do not claim stub/unit tests as real-model integration completion). Earlier historical milestone notes follow below.
+Current milestone (2026-12-09): **Full bidirectional speech cascade (`hi <-> kn` ASR, `IndicTrans2` MT, `medical.v2.json` 100 provisional terms, confirmation-gated `MMS-TTS` VITS playback, and `BLEU`/`chrF++` cascade evaluation) is implemented and verified on real checkpoints in WSL ([Stage 4 results](STAGE4_CASCADE_RESULTS.md)).** Custom consented clinical audio (`R09`), human review of `translation_review.csv` (`0/40`), and clinical sign-off on `medical.v2.json` (`0/100` reviewed) remain pending. Earlier historical milestone notes follow below.
 
 Prior milestone: **Stage 3B Kannada speech-to-Hindi engineering demonstration implemented and genuinely executed**, with mandatory transcript confirmation and separate Hindi review. Healthcare recordings/native scoring and live-speaker microphone acceptance remain pending. [Results, measurements and run commands](STAGE3B_RESULTS.md). Historical stage statements below retain their dated scope.
 

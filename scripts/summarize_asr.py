@@ -7,7 +7,8 @@ from pathlib import Path
 def summarize(report):
     rows=report['results'];scored=[row for row in rows if 'recognized' in row]
     a=report['aggregate']
-    lines=['# Recorded Kannada CPU CTC evaluation', '',
+    lang_label={'hi':'Hindi','kn':'Kannada'}.get(report.get('language','kn'),report.get('language','kn'))
+    lines=[f'# Recorded {lang_label} CPU CTC evaluation', '',
            f"Status: `{report['status']}`. Scored {a['scored_items']}/{a['requested_items']} clips.", '',
            '| Clip | Audio (s) | Load (s) | Inference (s) | WER | CER |',
            '| --- | ---: | ---: | ---: | ---: | ---: |']

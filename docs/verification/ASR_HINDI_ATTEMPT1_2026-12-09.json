@@ -1,0 +1,127 @@
+{
+  "status": "real_inference_completed",
+  "language": "hi",
+  "checkpoint": "/home/anilk/bhasha-asr-models/hi-deada84/indicconformer_stt_hi_hybrid_rnnt_large.nemo",
+  "results": [
+    {
+      "id": "fleurs-hi-dev-1573",
+      "reference": "आम तौर पर सैटेलाइट फोन को मोबाइल फोन के स्थान पर उपयोग नहीं किया जा सकता है क्योंकि सैटेलाइट फोन से कॉल करने के लिए आपको उपग्रह की रेखा पर घर के बाहर रहना पड़ेगा",
+      "recognized": {
+        "text": " आम तौर पर सैटेलाइट फ़ोन का मोबाइल फोन के स्थान पर उपयोग नहीं किया जा सकता है क्योंकि सैटेलाइट फोन से कॉल करने के लिए आपको उपग्रह की रेखा पर घर के बाहर रहना पड़ेगा",
+        "load_seconds": 51.24076261600021,
+        "inference_seconds": 2.297724412000207,
+        "audio_seconds": 22.68,
+        "preprocessing_seconds": 0.7880245890000879
+      },
+      "errors": {
+        "wer": 0.05714285714285714,
+        "cer": 0.015748031496062992,
+        "word_errors": 2,
+        "reference_words": 35,
+        "character_errors": 2,
+        "reference_characters": 127,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "turn_wall_seconds": 54.341281019000235,
+      "provenance": {
+        "audio_provenance": "https://storage.googleapis.com/xtreme_translations/FLEURS102/hi_in.tar.gz#hi_in/audio/dev/14930148530444438904.wav",
+        "license_or_consent": "Google FLEURS, CC BY 4.0; https://huggingface.co/datasets/google/fleurs",
+        "reference_verification": "Exact publisher TSV transcription; no independent native/clinical adjudication",
+        "sha256": "20403ab3e609f149135e7c326bcc72d877c31dff8e3d5788b50e9d47f1bf8e0f",
+        "preparation": "float32 to PCM16: round(clip(x,-1,1)*32767); mono 16000 Hz unchanged"
+      },
+      "critical_information_review": "pending; no clinical metric inferred from edit rates"
+    },
+    {
+      "id": "fleurs-hi-dev-1532",
+      "reference": "बाबा श्याम को छप्पन भोग हिंदू धर्म में 56 अलग-अलग खाद्य पदार्थ जैसे मिठाई फल मेवा व्यंजन आदि जो देवता को चढ़ाए जाते हैं की 108 थाली परोसी गईं",
+      "recognized": {
+        "text": " बाबा श्याम को छप्पन बोग हिंदू धर्म में छप्पन अलग अलग खाद्य पदार्थ जैसे मिठाई फल मेवा व्यंजन आदि जो देवता को चढ़ाए जाते हैं की एक सौ आठ थाली परोसी गई",
+        "load_seconds": 0.0,
+        "inference_seconds": 1.277891095999621,
+        "audio_seconds": 14.64,
+        "preprocessing_seconds": 0.35815323699989676
+      },
+      "errors": {
+        "wer": 0.27586206896551724,
+        "cer": 0.12389380530973451,
+        "word_errors": 8,
+        "reference_words": 29,
+        "character_errors": 14,
+        "reference_characters": 113,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "turn_wall_seconds": 1.6448825249999572,
+      "provenance": {
+        "audio_provenance": "https://storage.googleapis.com/xtreme_translations/FLEURS102/hi_in.tar.gz#hi_in/audio/dev/13191264841575352445.wav",
+        "license_or_consent": "Google FLEURS, CC BY 4.0; https://huggingface.co/datasets/google/fleurs",
+        "reference_verification": "Exact publisher TSV transcription; no independent native/clinical adjudication",
+        "sha256": "4b472f8670961302a9810e73ef5620fa8884ada58df5d9add2b5cb5367ece32b",
+        "preparation": "float32 to PCM16: round(clip(x,-1,1)*32767); mono 16000 Hz unchanged"
+      },
+      "critical_information_review": "pending; no clinical metric inferred from edit rates"
+    },
+    {
+      "id": "fleurs-hi-dev-1609",
+      "reference": "रॉबिन उथप्पा ने केवल 41 गेंदों में 11 चौकों और 2 छक्कों की मदद से 70 रन बना कर पारी का सर्वोच्च स्कोर बनाया",
+      "recognized": {
+        "text": " रॉबिन उथप्पा ने केवल इकतालीस गेंदों में ग्यारह चौकों और दो छक्कों की मदद से सत्तर रन बनाकर पारी का सर्वोच्च स्कोर बनाया",
+        "load_seconds": 0.0,
+        "inference_seconds": 0.8546427860001131,
+        "audio_seconds": 9.48,
+        "preprocessing_seconds": 0.24758210399977543
+      },
+      "errors": {
+        "wer": 0.25,
+        "cer": 0.23809523809523808,
+        "word_errors": 6,
+        "reference_words": 24,
+        "character_errors": 20,
+        "reference_characters": 84,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "turn_wall_seconds": 1.1087183010004082,
+      "provenance": {
+        "audio_provenance": "https://storage.googleapis.com/xtreme_translations/FLEURS102/hi_in.tar.gz#hi_in/audio/dev/10423652248495413645.wav",
+        "license_or_consent": "Google FLEURS, CC BY 4.0; https://huggingface.co/datasets/google/fleurs",
+        "reference_verification": "Exact publisher TSV transcription; no independent native/clinical adjudication",
+        "sha256": "eefcbfb86eb4029a89c8e7bde382e334381ac01a64da9da680ec112bcdfca6bb",
+        "preparation": "float32 to PCM16: round(clip(x,-1,1)*32767); mono 16000 Hz unchanged"
+      },
+      "critical_information_review": "pending; no clinical metric inferred from edit rates"
+    }
+  ],
+  "model_id": "ai4bharat/indicconformer_stt_hi_hybrid_ctc_rnnt_large",
+  "model_revision": "deada84ce880997c56ee933aa21571d768264700",
+  "decoder": "ctc",
+  "device": "cpu",
+  "python": "3.12.3",
+  "environment": {
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "versions": {
+    "torch": "2.6.0+cpu",
+    "torchaudio": "2.6.0+cpu",
+    "nemo_toolkit": "1.23.0rc0",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1"
+  },
+  "manifest_sha256": "8c25f005380b1994aa7c0946ddb4f2385cc1401f32fa00832cedb64ed0094155",
+  "peak_process_rss_mib": 1650.54296875,
+  "memory_scope": "Linux process ru_maxrss, not total WSL/host RAM",
+  "aggregate": {
+    "scored_items": 3,
+    "requested_items": 3,
+    "micro_wer": 0.18181818181818182,
+    "micro_cer": 0.1111111111111111,
+    "reference_words_scored": 88,
+    "reference_characters_scored": 324,
+    "critical_term_accuracy": null,
+    "negation_retention": null,
+    "numeric_retention": null,
+    "clinical_metrics_reason": "Actual critical-fact reference annotations and review are not supplied"
+  }
+}
