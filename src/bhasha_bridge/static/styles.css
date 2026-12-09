@@ -86,8 +86,9 @@ h1 {
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.15;
-  color: #ffffff;
+  color: var(--text);
 }
+.site-header h1 { color: #ffffff; }
 .scope-tag {
   display: inline-block;
   padding: 2px 9px;
@@ -97,7 +98,8 @@ h1 {
   font-size: 0.77rem;
   font-weight: 600;
 }
-.intro { margin: 0; font-size: 0.9rem; color: #cbe4e2; }
+.intro { margin: 0; font-size: 0.9rem; color: var(--muted); }
+.site-header .intro { color: #cbe4e2; }
 
 .notice {
   margin: 0;
