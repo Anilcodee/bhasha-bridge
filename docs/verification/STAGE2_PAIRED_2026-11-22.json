@@ -1,0 +1,5622 @@
+{
+  "dataset_sha256": "49618f8af2825f87389ac56166475f22413a71ab7a2b4d63320a094c23627ead",
+  "glossary_sha256": "520879769c9796556ca4d5b583ada1b64de9877b4a62b950972cf34f1ae6bc64",
+  "model": {
+    "model_id": "ai4bharat/indictrans2-indic-indic-dist-320M",
+    "reference_revision": "ffb7582b6d43791f1fb26b2153fc065f2e9ea575",
+    "local_artifact_revision": "ffb7582b6d43791f1fb26b2153fc065f2e9ea575",
+    "provenance_scope": "Local download manifest; no per-request rehash",
+    "model_dir": "/home/aaditya24004/bhasha-models/indictrans2-320m-ffb7582",
+    "device": "cpu",
+    "dtype": "float32",
+    "attention": "eager",
+    "num_beams": 5,
+    "do_sample": false,
+    "max_input_tokens": 256,
+    "max_new_tokens": 256,
+    "loaded": true
+  },
+  "packages": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.51.3",
+    "IndicTransToolkit": "1.1.1"
+  },
+  "warmup": {
+    "output": "ಇದು ಒಂದು ಪರೀಕ್ಷೆಯಾಗಿದೆ.",
+    "load_seconds": 6.79819578,
+    "inference_seconds": 1.0769778290000005
+  },
+  "methodology": "Same inputs and single reused model, alternating arm order, four CPU threads; provisional alias/string proxies only",
+  "chrf_plus_plus": null,
+  "chrf_reason": "No verified reference translations available",
+  "warning_precision": null,
+  "warning_false_positive_rate": null,
+  "review_reason": "No manually/clinically adjudicated examples",
+  "results": [
+    {
+      "id": "hi_01",
+      "category": "conversation",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे डॉक्टर से बात करनी है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನಾನು ವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಬೇಕು.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "doctor",
+            "start": 5,
+            "end": 11,
+            "text": "डॉक्टर",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "doctor",
+                "start": 5,
+                "end": 11,
+                "text": "डॉक्टर",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.1599566599999989,
+          "pipeline_seconds": 1.1765262509999985
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.1768478150000021,
+      "process_peak_rss_mib_so_far": 1246.23046875
+    },
+    {
+      "id": "hi_01",
+      "category": "conversation",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे डॉक्टर से बात करनी है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನಾನು ವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಬೇಕು.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "doctor",
+            "start": 5,
+            "end": 11,
+            "text": "डॉक्टर",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "doctor",
+                "start": 5,
+                "end": 11,
+                "text": "डॉक्टर",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.0688598139999996,
+          "pipeline_seconds": 1.0701282729999981
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.0704045300000011,
+      "process_peak_rss_mib_so_far": 1246.32421875
+    },
+    {
+      "id": "kn_01",
+      "category": "conversation",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನಾನು ವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಬೇಕು.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मुझे डॉक्टर से बात करनी है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "doctor",
+                "start": 5,
+                "end": 11,
+                "text": "डॉक्टर",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.1294601489999998,
+          "pipeline_seconds": 1.1309340289999987
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.1311852589999987,
+      "process_peak_rss_mib_so_far": 1246.32421875
+    },
+    {
+      "id": "kn_01",
+      "category": "conversation",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನಾನು ವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಬೇಕು.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मुझे डॉक्टर से बात करनी है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "doctor",
+                "start": 5,
+                "end": 11,
+                "text": "डॉक्टर",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.1623944200000018,
+          "pipeline_seconds": 1.1634715329999992
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.163736458999999,
+      "process_peak_rss_mib_so_far": 1249.609375
+    },
+    {
+      "id": "hi_02",
+      "category": "conversation",
+      "source": "hi",
+      "target": "kn",
+      "input": "अगली जांच कब है?",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಮುಂದಿನ ತನಿಖೆಯು ಯಾವಾಗ?",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "duration_mismatch",
+            "message": "Possible omitted or introduced duration expression; verify context and scope.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "ದಿನ"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 0.9444755640000011,
+          "pipeline_seconds": 0.9452866909999997
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 0.9455361969999991,
+      "process_peak_rss_mib_so_far": 1249.609375
+    },
+    {
+      "id": "hi_02",
+      "category": "conversation",
+      "source": "hi",
+      "target": "kn",
+      "input": "अगली जांच कब है?",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಮುಂದಿನ ತನಿಖೆಯು ಯಾವಾಗ?",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "duration_mismatch",
+            "message": "Possible omitted or introduced duration expression; verify context and scope.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "ದಿನ"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 0.9845295240000027,
+          "pipeline_seconds": 0.9858224900000003
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 0.9860734579999999,
+      "process_peak_rss_mib_so_far": 1249.609375
+    },
+    {
+      "id": "kn_02",
+      "category": "conversation",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಮುಂದಿನ ಮರುಪರಿಶೀಲನೆ ಯಾವಾಗ?",
+      "mode": "glossary",
+      "result": {
+        "translation": "अगली समीक्षा कब होगी?",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "follow_up",
+            "start": 7,
+            "end": 18,
+            "text": "ಮರುಪರಿಶೀಲನೆ",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "duration_mismatch",
+            "message": "Possible omitted or introduced duration expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "ದಿನ"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: follow_up. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "follow_up",
+                "start": 7,
+                "end": 18,
+                "text": "ಮರುಪರಿಶೀಲನೆ",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.2026228880000005,
+          "pipeline_seconds": 1.2039735369999995
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.2042253520000017,
+      "process_peak_rss_mib_so_far": 1250.67578125
+    },
+    {
+      "id": "kn_02",
+      "category": "conversation",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಮುಂದಿನ ಮರುಪರಿಶೀಲನೆ ಯಾವಾಗ?",
+      "mode": "baseline",
+      "result": {
+        "translation": "अगली समीक्षा कब होगी?",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "follow_up",
+            "start": 7,
+            "end": 18,
+            "text": "ಮರುಪರಿಶೀಲನೆ",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "duration_mismatch",
+            "message": "Possible omitted or introduced duration expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 3,
+                "end": 6,
+                "text": "ದಿನ"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: follow_up. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "follow_up",
+                "start": 7,
+                "end": 18,
+                "text": "ಮರುಪರಿಶೀಲನೆ",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.1592826390000006,
+          "pipeline_seconds": 1.1602833970000006
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.1605477810000018,
+      "process_peak_rss_mib_so_far": 1251.0078125
+    },
+    {
+      "id": "hi_03",
+      "category": "symptom",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे आज fever और cough है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನನಗೆ ಇಂದು ಜ್ವರ ಮತ್ತು ಕೆಮ್ಮು ಇದೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "fever",
+            "start": 8,
+            "end": 13,
+            "text": "fever",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "cough",
+            "start": 17,
+            "end": 22,
+            "text": "cough",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3228476380000025,
+          "pipeline_seconds": 1.323858745999999
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.3241590789999975,
+      "process_peak_rss_mib_so_far": 1252.3515625
+    },
+    {
+      "id": "hi_03",
+      "category": "symptom",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे आज fever और cough है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನನಗೆ ಇಂದು ಜ್ವರ ಮತ್ತು ಕೆಮ್ಮು ಇದೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "fever",
+            "start": 8,
+            "end": 13,
+            "text": "fever",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "cough",
+            "start": 17,
+            "end": 22,
+            "text": "cough",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "fever",
+              "start": 8,
+              "end": 13,
+              "text": "fever",
+              "review_status": "provisional"
+            },
+            "replacement": "बुखार"
+          },
+          {
+            "span": {
+              "concept": "cough",
+              "start": 17,
+              "end": 22,
+              "text": "cough",
+              "review_status": "provisional"
+            },
+            "replacement": "खांसी"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.7327464219999982,
+          "pipeline_seconds": 1.7342106040000012
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.7345207460000012,
+      "process_peak_rss_mib_so_far": 1258.3046875
+    },
+    {
+      "id": "kn_03",
+      "category": "symptom",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ ಇಂದು fever ಮತ್ತು cough ಇದೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मुझे आज बुखार और खाँसी है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "fever",
+            "start": 10,
+            "end": 15,
+            "text": "fever",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "cough",
+            "start": 22,
+            "end": 27,
+            "text": "cough",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "fever",
+              "start": 10,
+              "end": 15,
+              "text": "fever",
+              "review_status": "provisional"
+            },
+            "replacement": "ಜ್ವರ"
+          },
+          {
+            "span": {
+              "concept": "cough",
+              "start": 22,
+              "end": 27,
+              "text": "cough",
+              "review_status": "provisional"
+            },
+            "replacement": "ಕೆಮ್ಮು"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4838000500000028,
+          "pipeline_seconds": 1.4860773639999998
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.486381153,
+      "process_peak_rss_mib_so_far": 1258.3046875
+    },
+    {
+      "id": "kn_03",
+      "category": "symptom",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ ಇಂದು fever ಮತ್ತು cough ಇದೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मुझे आज बुखार और कफ है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "fever",
+            "start": 10,
+            "end": 15,
+            "text": "fever",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "cough",
+            "start": 22,
+            "end": 27,
+            "text": "cough",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: cough. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "cough",
+                "start": 22,
+                "end": 27,
+                "text": "cough",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3745428969999978,
+          "pipeline_seconds": 1.3755212540000024
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.3758366849999994,
+      "process_peak_rss_mib_so_far": 1258.3046875
+    },
+    {
+      "id": "hi_04",
+      "category": "symptom",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे headache है लेकिन बुखार नहीं है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನನಗೆ ತಲೆನೋವು ಇದೆ ಆದರೆ ಜ್ವರವಿಲ್ಲ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "headache",
+            "start": 5,
+            "end": 13,
+            "text": "headache",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "fever",
+            "start": 23,
+            "end": 28,
+            "text": "बुखार",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4345476729999973,
+          "pipeline_seconds": 1.4354256560000032
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.4356968519999995,
+      "process_peak_rss_mib_so_far": 1258.3046875
+    },
+    {
+      "id": "hi_04",
+      "category": "symptom",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे headache है लेकिन बुखार नहीं है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನನಗೆ ತಲೆನೋವು ಇದೆ ಆದರೆ ಜ್ವರವಿಲ್ಲ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "headache",
+            "start": 5,
+            "end": 13,
+            "text": "headache",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "fever",
+            "start": 23,
+            "end": 28,
+            "text": "बुखार",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "headache",
+              "start": 5,
+              "end": 13,
+              "text": "headache",
+              "review_status": "provisional"
+            },
+            "replacement": "सिरदर्द"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4870568669999997,
+          "pipeline_seconds": 1.4891538819999965
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.4896422919999992,
+      "process_peak_rss_mib_so_far": 1258.3046875
+    },
+    {
+      "id": "kn_04",
+      "category": "symptom",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ headache ಇದೆ ಆದರೆ ಜ್ವರ ಇಲ್ಲ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मुझे सिरदर्द है लेकिन बुखार नहीं है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "headache",
+            "start": 5,
+            "end": 13,
+            "text": "headache",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "fever",
+            "start": 23,
+            "end": 27,
+            "text": "ಜ್ವರ",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "headache",
+              "start": 5,
+              "end": 13,
+              "text": "headache",
+              "review_status": "provisional"
+            },
+            "replacement": "ತಲೆನೋವು"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.7962619620000027,
+          "pipeline_seconds": 1.797876598000002
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.7982298809999975,
+      "process_peak_rss_mib_so_far": 1260.015625
+    },
+    {
+      "id": "kn_04",
+      "category": "symptom",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ headache ಇದೆ ಆದರೆ ಜ್ವರ ಇಲ್ಲ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मुझे सिरदर्द है लेकिन बुखार नहीं है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "headache",
+            "start": 5,
+            "end": 13,
+            "text": "headache",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "fever",
+            "start": 23,
+            "end": 27,
+            "text": "ಜ್ವರ",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.8440671010000003,
+          "pipeline_seconds": 1.8453614169999994
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.8456910250000007,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "hi_05",
+      "category": "symptom",
+      "source": "hi",
+      "target": "kn",
+      "input": "पेट दर्द 3 दिन से है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಹೊಟ್ಟೆ ನೋವು 3 ದಿನಗಳಿಂದ ಇದೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "stomach_pain",
+            "start": 0,
+            "end": 8,
+            "text": "पेट दर्द",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4540213870000045,
+          "pipeline_seconds": 1.4553115150000053
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.4557413140000008,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "hi_05",
+      "category": "symptom",
+      "source": "hi",
+      "target": "kn",
+      "input": "पेट दर्द 3 दिन से है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಹೊಟ್ಟೆ ನೋವು 3 ದಿನಗಳಿಂದ ಇದೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "stomach_pain",
+            "start": 0,
+            "end": 8,
+            "text": "पेट दर्द",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.5764542010000042,
+          "pipeline_seconds": 1.5779871219999961
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.5783158890000024,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "kn_05",
+      "category": "symptom",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಹೊಟ್ಟೆ ನೋವು 3 ದಿನಗಳಿಂದ ಇದೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "पेट दर्द 3 दिनों से है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "stomach_pain",
+            "start": 0,
+            "end": 11,
+            "text": "ಹೊಟ್ಟೆ ನೋವು",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.7022596649999997,
+          "pipeline_seconds": 1.7037613669999985
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.7040723500000041,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "kn_05",
+      "category": "symptom",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಹೊಟ್ಟೆ ನೋವು 3 ದಿನಗಳಿಂದ ಇದೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "पेट दर्द 3 दिनों से है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "stomach_pain",
+            "start": 0,
+            "end": 11,
+            "text": "ಹೊಟ್ಟೆ ನೋವು",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.6711127979999958,
+          "pipeline_seconds": 1.672125588
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.672418375999996,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "hi_06",
+      "category": "symptom",
+      "source": "hi",
+      "target": "kn",
+      "input": "कल रात vomiting हुई थी।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಕಳೆದ ರಾತ್ರಿ ಮತದಾನ ನಡೆಯಿತು.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "vomiting",
+            "start": 7,
+            "end": 15,
+            "text": "vomiting",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: vomiting. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "vomiting",
+                "start": 7,
+                "end": 15,
+                "text": "vomiting",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.455556442999999,
+          "pipeline_seconds": 1.4565936289999968
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.4570048040000003,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "hi_06",
+      "category": "symptom",
+      "source": "hi",
+      "target": "kn",
+      "input": "कल रात vomiting हुई थी।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಕಳೆದ ರಾತ್ರಿ ಉಸಿರುಗಟ್ಟಿತ್ತು.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "vomiting",
+            "start": 7,
+            "end": 15,
+            "text": "vomiting",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "vomiting",
+              "start": 7,
+              "end": 15,
+              "text": "vomiting",
+              "review_status": "provisional"
+            },
+            "replacement": "उल्टी"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: vomiting. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "vomiting",
+                "start": 7,
+                "end": 15,
+                "text": "vomiting",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.2934910780000024,
+          "pipeline_seconds": 1.2951565430000045
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.295690381,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "kn_06",
+      "category": "symptom",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನಿನ್ನೆ ರಾತ್ರಿ vomiting ಆಗಿತ್ತು.",
+      "mode": "glossary",
+      "result": {
+        "translation": "कल रात उल्टी हुई थी।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "vomiting",
+            "start": 14,
+            "end": 22,
+            "text": "vomiting",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "vomiting",
+              "start": 14,
+              "end": 22,
+              "text": "vomiting",
+              "review_status": "provisional"
+            },
+            "replacement": "ವಾಂತಿ"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.2112370139999982,
+          "pipeline_seconds": 1.212664918999998
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.2129379699999987,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "kn_06",
+      "category": "symptom",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನಿನ್ನೆ ರಾತ್ರಿ vomiting ಆಗಿತ್ತು.",
+      "mode": "baseline",
+      "result": {
+        "translation": "कल रात वोमिटिंग हो रही थी।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "vomiting",
+            "start": 14,
+            "end": 22,
+            "text": "vomiting",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: vomiting. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "vomiting",
+                "start": 14,
+                "end": 22,
+                "text": "vomiting",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3843140930000004,
+          "pipeline_seconds": 1.385343197999994
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.3856433310000043,
+      "process_peak_rss_mib_so_far": 1264.49609375
+    },
+    {
+      "id": "hi_07",
+      "category": "medication",
+      "source": "hi",
+      "target": "kn",
+      "input": "मैं paracetamol 500 mg लेता हूँ।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನಾನು ಪ್ಯಾರಸಿಟಮಾಲ್ ಅನ್ನು 500 ಮಿ. ಗ್ರಾ. ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "paracetamol",
+            "start": 4,
+            "end": 15,
+            "text": "paracetamol",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 2.0836914550000003,
+          "pipeline_seconds": 2.084602915000005
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 2.0849323139999996,
+      "process_peak_rss_mib_so_far": 1271.21484375
+    },
+    {
+      "id": "hi_07",
+      "category": "medication",
+      "source": "hi",
+      "target": "kn",
+      "input": "मैं paracetamol 500 mg लेता हूँ।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನಾನು ಪ್ಯಾರಸಿಟಮಾಲ್ ಅನ್ನು 500 ಮಿ. ಗ್ರಾ. ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "paracetamol",
+            "start": 4,
+            "end": 15,
+            "text": "paracetamol",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 2.094300636,
+          "pipeline_seconds": 2.096132623999999
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 2.096553487999998,
+      "process_peak_rss_mib_so_far": 1271.484375
+    },
+    {
+      "id": "kn_07",
+      "category": "medication",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನಾನು paracetamol 500 mg ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मैं पैरासेटामोल 500 मिलीग्राम लेता हूँ।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "paracetamol",
+            "start": 5,
+            "end": 16,
+            "text": "paracetamol",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.8309201799999997,
+          "pipeline_seconds": 1.8323695150000034
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.8327588670000026,
+      "process_peak_rss_mib_so_far": 1271.484375
+    },
+    {
+      "id": "kn_07",
+      "category": "medication",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನಾನು paracetamol 500 mg ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मैं पैरासेटामोल 500 मिलीग्राम लेता हूँ।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "paracetamol",
+            "start": 5,
+            "end": 16,
+            "text": "paracetamol",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.8337806350000037,
+          "pipeline_seconds": 1.8351789519999997
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.8354644460000031,
+      "process_peak_rss_mib_so_far": 1271.71875
+    },
+    {
+      "id": "hi_08",
+      "category": "medication",
+      "source": "hi",
+      "target": "kn",
+      "input": "मेरी दवा का नाम metformin है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನನ್ನ ಔಷಧದ ಹೆಸರು ಮೆಟ್ಫಾರ್ಮಿನ್.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "medicine",
+            "start": 5,
+            "end": 8,
+            "text": "दवा",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "metformin",
+            "start": 16,
+            "end": 25,
+            "text": "metformin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "medicine",
+                "start": 5,
+                "end": 8,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.7243163109999955,
+          "pipeline_seconds": 1.7282187730000018
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.7285023040000027,
+      "process_peak_rss_mib_so_far": 1272.84375
+    },
+    {
+      "id": "hi_08",
+      "category": "medication",
+      "source": "hi",
+      "target": "kn",
+      "input": "मेरी दवा का नाम metformin है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನನ್ನ ಔಷಧದ ಹೆಸರು ಮೆಟ್ಫಾರ್ಮಿನ್.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "medicine",
+            "start": 5,
+            "end": 8,
+            "text": "दवा",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "metformin",
+            "start": 16,
+            "end": 25,
+            "text": "metformin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "medicine",
+                "start": 5,
+                "end": 8,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.9212369199999983,
+          "pipeline_seconds": 1.922739196000002
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.923041683000001,
+      "process_peak_rss_mib_so_far": 1273.3359375
+    },
+    {
+      "id": "kn_08",
+      "category": "medication",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನ್ನ ಔಷಧದ ಹೆಸರು metformin.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मेरी दवा का नाम मेटफॉर्मिन है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "metformin",
+            "start": 16,
+            "end": 25,
+            "text": "metformin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "medicine",
+                "start": 5,
+                "end": 8,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.6301979869999954,
+          "pipeline_seconds": 1.631518675999999
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.6319119750000013,
+      "process_peak_rss_mib_so_far": 1273.3359375
+    },
+    {
+      "id": "kn_08",
+      "category": "medication",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನ್ನ ಔಷಧದ ಹೆಸರು metformin.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मेरी दवा का नाम मेटफॉर्मिन है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "metformin",
+            "start": 16,
+            "end": 25,
+            "text": "metformin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "medicine",
+                "start": 5,
+                "end": 8,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4468781640000046,
+          "pipeline_seconds": 1.4479396579999957
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.4482016170000023,
+      "process_peak_rss_mib_so_far": 1273.3359375
+    },
+    {
+      "id": "hi_09",
+      "category": "medication",
+      "source": "hi",
+      "target": "kn",
+      "input": "क्या यह amoxicillin है?",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಇದು ಅಮೋಕ್ಸಿಗಿಲಿನ್ ಆಗಿದೆಯೇ?",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "amoxicillin",
+            "start": 8,
+            "end": 19,
+            "text": "amoxicillin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "medication_mismatch",
+            "message": "Possible omitted/introduced concept: amoxicillin. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "amoxicillin",
+                "start": 8,
+                "end": 19,
+                "text": "amoxicillin",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.456040122999994,
+          "pipeline_seconds": 1.457181669999997
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.457508623999999,
+      "process_peak_rss_mib_so_far": 1273.3359375
+    },
+    {
+      "id": "hi_09",
+      "category": "medication",
+      "source": "hi",
+      "target": "kn",
+      "input": "क्या यह amoxicillin है?",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಇದು ಅಮೋಕ್ಸಿಗಿಲಿನ್ ಆಗಿದೆಯೇ?",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "amoxicillin",
+            "start": 8,
+            "end": 19,
+            "text": "amoxicillin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "medication_mismatch",
+            "message": "Possible omitted/introduced concept: amoxicillin. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "amoxicillin",
+                "start": 8,
+                "end": 19,
+                "text": "amoxicillin",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4907635170000049,
+          "pipeline_seconds": 1.4920686060000037
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.492328471999997,
+      "process_peak_rss_mib_so_far": 1273.9765625
+    },
+    {
+      "id": "kn_09",
+      "category": "medication",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಇದು amoxicillin ಆಗಿದೆಯೇ?",
+      "mode": "glossary",
+      "result": {
+        "translation": "क्या यह अमॉक्सिकिलिन है?",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "amoxicillin",
+            "start": 4,
+            "end": 15,
+            "text": "amoxicillin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "medication_mismatch",
+            "message": "Possible omitted/introduced concept: amoxicillin. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "amoxicillin",
+                "start": 4,
+                "end": 15,
+                "text": "amoxicillin",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3032032720000046,
+          "pipeline_seconds": 1.304627136999997
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.3048750399999989,
+      "process_peak_rss_mib_so_far": 1273.9765625
+    },
+    {
+      "id": "kn_09",
+      "category": "medication",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಇದು amoxicillin ಆಗಿದೆಯೇ?",
+      "mode": "baseline",
+      "result": {
+        "translation": "क्या यह अमॉक्सिकिलिन है?",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "amoxicillin",
+            "start": 4,
+            "end": 15,
+            "text": "amoxicillin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "medication_mismatch",
+            "message": "Possible omitted/introduced concept: amoxicillin. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "amoxicillin",
+                "start": 4,
+                "end": 15,
+                "text": "amoxicillin",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3274597320000083,
+          "pipeline_seconds": 1.3284703790000094
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.3287174809999982,
+      "process_peak_rss_mib_so_far": 1273.9765625
+    },
+    {
+      "id": "hi_10",
+      "category": "dosage",
+      "source": "hi",
+      "target": "kn",
+      "input": "खाने के बाद 1 tablet दिन में 2 बार लें।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಊಟದ ನಂತರ ದಿನಕ್ಕೆ 2 ಬಾರಿ 1 ಟ್ಯಾಬ್ಲೆಟ್ ತೆಗೆದುಕೊಳ್ಳಿ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "tablet",
+            "start": 14,
+            "end": 20,
+            "text": "tablet",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "unit_tablet_mismatch",
+            "message": "Possible omitted or introduced unit_tablet expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 14,
+                "end": 20,
+                "text": "tablet"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: tablet. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "tablet",
+                "start": 14,
+                "end": 20,
+                "text": "tablet",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.9768954429999894,
+          "pipeline_seconds": 1.9778113489999924
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.9780965839999993,
+      "process_peak_rss_mib_so_far": 1275.19140625
+    },
+    {
+      "id": "hi_10",
+      "category": "dosage",
+      "source": "hi",
+      "target": "kn",
+      "input": "खाने के बाद 1 tablet दिन में 2 बार लें।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಊಟದ ನಂತರ ದಿನಕ್ಕೆ 2 ಬಾರಿ 1 ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "tablet",
+            "start": 14,
+            "end": 20,
+            "text": "tablet",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "tablet",
+              "start": 14,
+              "end": 20,
+              "text": "tablet",
+              "review_status": "provisional"
+            },
+            "replacement": "गोली"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.8114070730000122,
+          "pipeline_seconds": 1.8126869120000038
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.8129741609999996,
+      "process_peak_rss_mib_so_far": 1275.19140625
+    },
+    {
+      "id": "kn_10",
+      "category": "dosage",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಊಟದ ನಂತರ 1 tablet ದಿನಕ್ಕೆ 2 ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "भोजन के बाद दिन में 2 बार 1 गोली लें।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "tablet",
+            "start": 11,
+            "end": 17,
+            "text": "tablet",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "tablet",
+              "start": 11,
+              "end": 17,
+              "text": "tablet",
+              "review_status": "provisional"
+            },
+            "replacement": "ಮಾತ್ರೆ"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.800283910999994,
+          "pipeline_seconds": 1.8017800909999977
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.8020570200000066,
+      "process_peak_rss_mib_so_far": 1277.390625
+    },
+    {
+      "id": "kn_10",
+      "category": "dosage",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಊಟದ ನಂತರ 1 tablet ದಿನಕ್ಕೆ 2 ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "भोजन के बाद दिन में 2 बार 1 गोली लें।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "tablet",
+            "start": 11,
+            "end": 17,
+            "text": "tablet",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.6943334730000004,
+          "pipeline_seconds": 1.6952774109999922
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.6955509929999977,
+      "process_peak_rss_mib_so_far": 1277.390625
+    },
+    {
+      "id": "hi_11",
+      "category": "dosage",
+      "source": "hi",
+      "target": "kn",
+      "input": "बोतल पर 5 ml लिखा है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಬಾಟಲಿಯಲ್ಲಿ 5 ಎಂಎಲ್ ಎಂದು ಬರೆಯಲಾಗಿದೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "unit_ml_mismatch",
+            "message": "Possible omitted or introduced unit_ml expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 10,
+                "end": 12,
+                "text": "ml"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4397054869999977,
+          "pipeline_seconds": 1.4406232669999923
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 0,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.4409011269999894,
+      "process_peak_rss_mib_so_far": 1277.390625
+    },
+    {
+      "id": "hi_11",
+      "category": "dosage",
+      "source": "hi",
+      "target": "kn",
+      "input": "बोतल पर 5 ml लिखा है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಬಾಟಲಿಯಲ್ಲಿ 5 ಎಂಎಲ್ ಎಂದು ಬರೆಯಲಾಗಿದೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "unit_ml_mismatch",
+            "message": "Possible omitted or introduced unit_ml expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 10,
+                "end": 12,
+                "text": "ml"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4576561140000024,
+          "pipeline_seconds": 1.458914613999994
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 0,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.4591855110000012,
+      "process_peak_rss_mib_so_far": 1277.390625
+    },
+    {
+      "id": "kn_11",
+      "category": "dosage",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಬಾಟಲಿಯ ಮೇಲೆ 5 ml ಎಂದು ಬರೆದಿದೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "बोतल पर 5 एमएल लिखा था।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "unit_ml_mismatch",
+            "message": "Possible omitted or introduced unit_ml expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 14,
+                "end": 16,
+                "text": "ml"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.196499062000001,
+          "pipeline_seconds": 1.197775594999996
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 0,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.1981252220000016,
+      "process_peak_rss_mib_so_far": 1277.390625
+    },
+    {
+      "id": "kn_11",
+      "category": "dosage",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಬಾಟಲಿಯ ಮೇಲೆ 5 ml ಎಂದು ಬರೆದಿದೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "बोतल पर 5 एमएल लिखा था।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "unit_ml_mismatch",
+            "message": "Possible omitted or introduced unit_ml expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 14,
+                "end": 16,
+                "text": "ml"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.1947173599999985,
+          "pipeline_seconds": 1.195579152999997
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 0,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.1959383680000002,
+      "process_peak_rss_mib_so_far": 1277.390625
+    },
+    {
+      "id": "hi_12",
+      "category": "allergy",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे penicillin से allergy है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನನಗೆ ಪೆನಿಕಿಲಿನ್ನಿಂದ ಅಲರ್ಜಿಯಿದೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "penicillin",
+            "start": 5,
+            "end": 15,
+            "text": "penicillin",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "allergy",
+            "start": 19,
+            "end": 26,
+            "text": "allergy",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: allergy. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "allergy",
+                "start": 19,
+                "end": 26,
+                "text": "allergy",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "medication_mismatch",
+            "message": "Possible omitted/introduced concept: penicillin. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "penicillin",
+                "start": 5,
+                "end": 15,
+                "text": "penicillin",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.6486713460000004,
+          "pipeline_seconds": 1.6495808700000083
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 2,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.6498566559999972,
+      "process_peak_rss_mib_so_far": 1277.390625
+    },
+    {
+      "id": "hi_12",
+      "category": "allergy",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे penicillin से allergy है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನನಗೆ ಪೆನಿಕಿಲಿನ್ನಿಂದ ಅಲರ್ಜಿ ಇದೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "penicillin",
+            "start": 5,
+            "end": 15,
+            "text": "penicillin",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "allergy",
+            "start": 19,
+            "end": 26,
+            "text": "allergy",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "allergy",
+              "start": 19,
+              "end": 26,
+              "text": "allergy",
+              "review_status": "provisional"
+            },
+            "replacement": "एलर्जी"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "medication_mismatch",
+            "message": "Possible omitted/introduced concept: penicillin. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "penicillin",
+                "start": 5,
+                "end": 15,
+                "text": "penicillin",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.557827708000005,
+          "pipeline_seconds": 1.5591502799999972
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.559415756000007,
+      "process_peak_rss_mib_so_far": 1277.390625
+    },
+    {
+      "id": "kn_12",
+      "category": "allergy",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ penicillin allergy ಇದೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मुझे पेनिसिलिन की एलर्जी है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "penicillin",
+            "start": 5,
+            "end": 15,
+            "text": "penicillin",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "allergy",
+            "start": 16,
+            "end": 23,
+            "text": "allergy",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "allergy",
+              "start": 16,
+              "end": 23,
+              "text": "allergy",
+              "review_status": "provisional"
+            },
+            "replacement": "ಅಲರ್ಜಿ"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.1708240369999885,
+          "pipeline_seconds": 1.172371197000004
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.1726536660000022,
+      "process_peak_rss_mib_so_far": 1277.92578125
+    },
+    {
+      "id": "kn_12",
+      "category": "allergy",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ penicillin allergy ಇದೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मुझे पेनिसिलिन एलर्जी है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "penicillin",
+            "start": 5,
+            "end": 15,
+            "text": "penicillin",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "allergy",
+            "start": 16,
+            "end": 23,
+            "text": "allergy",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.18454885700001,
+          "pipeline_seconds": 1.1854818160000065
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.185762730999997,
+      "process_peak_rss_mib_so_far": 1277.92578125
+    },
+    {
+      "id": "hi_13",
+      "category": "allergy",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे इस दवा से allergy नहीं है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನನಗೆ ಈ ಔಷಧದಿಂದ ಅಲರ್ಜಿ ಇಲ್ಲ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "medicine",
+            "start": 8,
+            "end": 11,
+            "text": "दवा",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "allergy",
+            "start": 15,
+            "end": 22,
+            "text": "allergy",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "medicine",
+                "start": 8,
+                "end": 11,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3081695850000017,
+          "pipeline_seconds": 1.3118781050000052
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.3121532400000007,
+      "process_peak_rss_mib_so_far": 1278.05078125
+    },
+    {
+      "id": "hi_13",
+      "category": "allergy",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे इस दवा से allergy नहीं है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನನಗೆ ಈ ಔಷಧದಿಂದ ಅಲರ್ಜಿ ಇಲ್ಲ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "medicine",
+            "start": 8,
+            "end": 11,
+            "text": "दवा",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "allergy",
+            "start": 15,
+            "end": 22,
+            "text": "allergy",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "allergy",
+              "start": 15,
+              "end": 22,
+              "text": "allergy",
+              "review_status": "provisional"
+            },
+            "replacement": "एलर्जी"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "medicine",
+                "start": 8,
+                "end": 11,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3137464330000057,
+          "pipeline_seconds": 1.3151539169999893
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.315432548000004,
+      "process_peak_rss_mib_so_far": 1278.05078125
+    },
+    {
+      "id": "kn_13",
+      "category": "allergy",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ ಈ ಔಷಧದಿಂದ allergy ಇಲ್ಲ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मुझे इस दवा की कोई एलर्जी नहीं है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "allergy",
+            "start": 15,
+            "end": 22,
+            "text": "allergy",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "allergy",
+              "start": 15,
+              "end": 22,
+              "text": "allergy",
+              "review_status": "provisional"
+            },
+            "replacement": "ಅಲರ್ಜಿ"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "medicine",
+                "start": 8,
+                "end": 11,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3353584799999965,
+          "pipeline_seconds": 1.3366942669999986
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.3370253979999944,
+      "process_peak_rss_mib_so_far": 1278.05078125
+    },
+    {
+      "id": "kn_13",
+      "category": "allergy",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ ಈ ಔಷಧದಿಂದ allergy ಇಲ್ಲ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मुझे इस दवा की एलर्जी नहीं है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "allergy",
+            "start": 15,
+            "end": 22,
+            "text": "allergy",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "medicine",
+                "start": 8,
+                "end": 11,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3169408629999992,
+          "pipeline_seconds": 1.3179244279999978
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.3181972889999969,
+      "process_peak_rss_mib_so_far": 1278.05078125
+    },
+    {
+      "id": "hi_14",
+      "category": "negation",
+      "source": "hi",
+      "target": "kn",
+      "input": "दवा मत बदलें।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಔಷಧಿಗಳನ್ನು ಬದಲಾಯಿಸಬೇಡಿ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "medicine",
+            "start": 0,
+            "end": 3,
+            "text": "दवा",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "medicine",
+                "start": 0,
+                "end": 3,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.0426050720000006,
+          "pipeline_seconds": 1.0441130780000094
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.044575199999997,
+      "process_peak_rss_mib_so_far": 1278.05078125
+    },
+    {
+      "id": "hi_14",
+      "category": "negation",
+      "source": "hi",
+      "target": "kn",
+      "input": "दवा मत बदलें।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಔಷಧಿಗಳನ್ನು ಬದಲಾಯಿಸಬೇಡಿ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "medicine",
+            "start": 0,
+            "end": 3,
+            "text": "दवा",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "medicine",
+                "start": 0,
+                "end": 3,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 0.9702137030000131,
+          "pipeline_seconds": 0.9714096630000029
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 0.9716618839999995,
+      "process_peak_rss_mib_so_far": 1278.05078125
+    },
+    {
+      "id": "kn_14",
+      "category": "negation",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಔಷಧವನ್ನು ಬದಲಾಯಿಸಬೇಡಿ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "दवा को न बदलें।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "negation_mismatch",
+            "message": "Possible omitted or introduced negation expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 16,
+                "end": 19,
+                "text": "ಬೇಡ"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "medicine",
+                "start": 0,
+                "end": 3,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 0.8329473860000007,
+          "pipeline_seconds": 0.8344047549999942
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": false,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 2
+      },
+      "wall_seconds": 0.8348258890000011,
+      "process_peak_rss_mib_so_far": 1278.05078125
+    },
+    {
+      "id": "kn_14",
+      "category": "negation",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಔಷಧವನ್ನು ಬದಲಾಯಿಸಬೇಡಿ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "दवा को न बदलें।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "negation_mismatch",
+            "message": "Possible omitted or introduced negation expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 16,
+                "end": 19,
+                "text": "ಬೇಡ"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "medicine",
+                "start": 0,
+                "end": 3,
+                "text": "दवा",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 0.8018870650000025,
+          "pipeline_seconds": 0.8027840349999877
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": false,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 2
+      },
+      "wall_seconds": 0.8030300449999999,
+      "process_peak_rss_mib_so_far": 1278.05078125
+    },
+    {
+      "id": "hi_15",
+      "category": "measurement",
+      "source": "hi",
+      "target": "kn",
+      "input": "मेरा blood pressure 120/80 mmHg है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನನ್ನ ರಕ್ತದೊತ್ತಡವು <ಐ. ಡಿ. 1> ಎಂ. ಎಂ. ಎಚ್. ಜಿ. ಆಗಿದೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "blood_pressure",
+            "start": 5,
+            "end": 19,
+            "text": "blood pressure",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "quantity_mismatch",
+            "message": "Numeric surface values differ; number words or relations may be unsupported.",
+            "source_spans": [
+              {
+                "start": 20,
+                "end": 23,
+                "text": "120",
+                "value": "120"
+              },
+              {
+                "start": 24,
+                "end": 26,
+                "text": "80",
+                "value": "80"
+              }
+            ],
+            "target_spans": [
+              {
+                "start": 26,
+                "end": 27,
+                "text": "1",
+                "value": "1"
+              }
+            ],
+            "requires_human_review": true
+          },
+          {
+            "code": "unit_mmhg_mismatch",
+            "message": "Possible omitted or introduced unit_mmhg expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 27,
+                "end": 31,
+                "text": "mmHg"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 3.053456011999998,
+          "pipeline_seconds": 3.054372910000012
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": false,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 2
+      },
+      "wall_seconds": 3.054691187000003,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_15",
+      "category": "measurement",
+      "source": "hi",
+      "target": "kn",
+      "input": "मेरा blood pressure 120/80 mmHg है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನನ್ನ ರಕ್ತದೊತ್ತಡವು 120/80 ಎಂಎಂಎಚ್ಜಿ ಆಗಿದೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "blood_pressure",
+            "start": 5,
+            "end": 19,
+            "text": "blood pressure",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "blood_pressure",
+              "start": 5,
+              "end": 19,
+              "text": "blood pressure",
+              "review_status": "provisional"
+            },
+            "replacement": "रक्तचाप"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "unit_mmhg_mismatch",
+            "message": "Possible omitted or introduced unit_mmhg expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 27,
+                "end": 31,
+                "text": "mmHg"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 3.114151812000003,
+          "pipeline_seconds": 3.1155074069999955
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 3.1161722589999954,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_15",
+      "category": "measurement",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನ್ನ blood pressure 120/80 mmHg ಇದೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मेरा रक्तचाप 120/80 एम. एम. एच. जी. है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "blood_pressure",
+            "start": 5,
+            "end": 19,
+            "text": "blood pressure",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "blood_pressure",
+              "start": 5,
+              "end": 19,
+              "text": "blood pressure",
+              "review_status": "provisional"
+            },
+            "replacement": "ರಕ್ತದೊತ್ತಡ"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "unit_mmhg_mismatch",
+            "message": "Possible omitted or introduced unit_mmhg expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 27,
+                "end": 31,
+                "text": "mmHg"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 3.475775103999993,
+          "pipeline_seconds": 3.477421864000007
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 3.4778032509999974,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_15",
+      "category": "measurement",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನ್ನ blood pressure 120/80 mmHg ಇದೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मेरा रक्तचाप 120/80 एम. एम. एच. जी. है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "blood_pressure",
+            "start": 5,
+            "end": 19,
+            "text": "blood pressure",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "unit_mmhg_mismatch",
+            "message": "Possible omitted or introduced unit_mmhg expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 27,
+                "end": 31,
+                "text": "mmHg"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 3.466543283000007,
+          "pipeline_seconds": 3.467587604000002
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 1,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": false,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 3.467906923000001,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_16",
+      "category": "test",
+      "source": "hi",
+      "target": "kn",
+      "input": "कल blood test और urine test है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನಾಳೆ ರಕ್ತ ಪರೀಕ್ಷೆ ಮತ್ತು ಮೂತ್ರ ಪರೀಕ್ಷೆ ನಡೆಯಲಿದೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "blood_test",
+            "start": 3,
+            "end": 13,
+            "text": "blood test",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "urine_test",
+            "start": 17,
+            "end": 27,
+            "text": "urine test",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.5228893439999922,
+          "pipeline_seconds": 1.5240858859999946
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.5244109759999986,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_16",
+      "category": "test",
+      "source": "hi",
+      "target": "kn",
+      "input": "कल blood test और urine test है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನಾಳೆ ರಕ್ತ ಪರೀಕ್ಷೆಗಳು ಮತ್ತು ಮೂತ್ರ ಪರೀಕ್ಷೆಗಳು ನಡೆಯುತ್ತವೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "blood_test",
+            "start": 3,
+            "end": 13,
+            "text": "blood test",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "urine_test",
+            "start": 17,
+            "end": 27,
+            "text": "urine test",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "blood_test",
+              "start": 3,
+              "end": 13,
+              "text": "blood test",
+              "review_status": "provisional"
+            },
+            "replacement": "रक्त जांच"
+          },
+          {
+            "span": {
+              "concept": "urine_test",
+              "start": 17,
+              "end": 27,
+              "text": "urine test",
+              "review_status": "provisional"
+            },
+            "replacement": "पेशाब की जांच"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: blood_test. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "blood_test",
+                "start": 3,
+                "end": 13,
+                "text": "blood test",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: urine_test. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "urine_test",
+                "start": 17,
+                "end": 27,
+                "text": "urine test",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.8254711040000018,
+          "pipeline_seconds": 1.826882114
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 2,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.827170455000001,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_16",
+      "category": "test",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನಾಳೆ blood test ಮತ್ತು urine test ಇದೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "कल रक्त परीक्षण और मूत्र परीक्षण होगा।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "blood_test",
+            "start": 5,
+            "end": 15,
+            "text": "blood test",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "urine_test",
+            "start": 22,
+            "end": 32,
+            "text": "urine test",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "blood_test",
+              "start": 5,
+              "end": 15,
+              "text": "blood test",
+              "review_status": "provisional"
+            },
+            "replacement": "ರಕ್ತ ಪರೀಕ್ಷೆ"
+          },
+          {
+            "span": {
+              "concept": "urine_test",
+              "start": 22,
+              "end": 32,
+              "text": "urine test",
+              "review_status": "provisional"
+            },
+            "replacement": "ಮೂತ್ರ ಪರೀಕ್ಷೆ"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: blood_test. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "blood_test",
+                "start": 5,
+                "end": 15,
+                "text": "blood test",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: urine_test. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "urine_test",
+                "start": 22,
+                "end": 32,
+                "text": "urine test",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3391163380000108,
+          "pipeline_seconds": 1.3404756609999993
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 2,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.3407612849999992,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_16",
+      "category": "test",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನಾಳೆ blood test ಮತ್ತು urine test ಇದೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "कल रक्त परीक्षण और मूत्र परीक्षण होगा।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "blood_test",
+            "start": 5,
+            "end": 15,
+            "text": "blood test",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "urine_test",
+            "start": 22,
+            "end": 32,
+            "text": "urine test",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: blood_test. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "blood_test",
+                "start": 5,
+                "end": 15,
+                "text": "blood test",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: urine_test. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "urine_test",
+                "start": 22,
+                "end": 32,
+                "text": "urine test",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.424100924000001,
+          "pipeline_seconds": 1.425066986999994
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 2,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.425348353000004,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_17",
+      "category": "condition",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे diabetes है और insulin लेता हूँ।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ನನಗೆ ಮಧುಮೇಹವಿದೆ ಮತ್ತು ಇನ್ಸುಲಿನ್ ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "diabetes",
+            "start": 5,
+            "end": 13,
+            "text": "diabetes",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "insulin",
+            "start": 20,
+            "end": 27,
+            "text": "insulin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: diabetes. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "diabetes",
+                "start": 5,
+                "end": 13,
+                "text": "diabetes",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.7951853029999967,
+          "pipeline_seconds": 1.7961510049999987
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.7964361989999986,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_17",
+      "category": "condition",
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे diabetes है और insulin लेता हूँ।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ನನಗೆ ಮಧುಮೇಹವಿದೆ ಮತ್ತು ಇನ್ಸುಲಿನ್ ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "diabetes",
+            "start": 5,
+            "end": 13,
+            "text": "diabetes",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "insulin",
+            "start": 20,
+            "end": 27,
+            "text": "insulin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "diabetes",
+              "start": 5,
+              "end": 13,
+              "text": "diabetes",
+              "review_status": "provisional"
+            },
+            "replacement": "मधुमेह"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: diabetes. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "diabetes",
+                "start": 5,
+                "end": 13,
+                "text": "diabetes",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.6994212970000007,
+          "pipeline_seconds": 1.700956454000007
+        }
+      },
+      "metrics": {
+        "term_hits": 1,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 1,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.7013474800000097,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_17",
+      "category": "condition",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ diabetes ಇದೆ ಮತ್ತು insulin ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "मुझे मधुमेह है और मैं इंसुलिन लेता हूं।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "diabetes",
+            "start": 5,
+            "end": 13,
+            "text": "diabetes",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "insulin",
+            "start": 24,
+            "end": 31,
+            "text": "insulin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "diabetes",
+              "start": 5,
+              "end": 13,
+              "text": "diabetes",
+              "review_status": "provisional"
+            },
+            "replacement": "ಮಧುಮೇಹ"
+          }
+        ],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.6563198510000063,
+          "pipeline_seconds": 1.657645598000002
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.6579385170000052,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_17",
+      "category": "condition",
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ diabetes ಇದೆ ಮತ್ತು insulin ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "मुझे मधुमेह है और मैं इंसुलिन लेता हूं।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "diabetes",
+            "start": 5,
+            "end": 13,
+            "text": "diabetes",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "insulin",
+            "start": 24,
+            "end": 31,
+            "text": "insulin",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.6997470729999975,
+          "pipeline_seconds": 1.7006851720000071
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 0
+      },
+      "wall_seconds": 1.7009573409999916,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_18",
+      "category": "date_frequency",
+      "source": "hi",
+      "target": "kn",
+      "input": "जांच की तारीख 25/11/2026 है।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ತನಿಖೆಯ ದಿನಾಂಕ 25/11/2026 ಆಗಿದೆ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "duration_mismatch",
+            "message": "Possible omitted or introduced duration expression; verify context and scope.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "start": 7,
+                "end": 10,
+                "text": "ದಿನ"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.7405098810000084,
+          "pipeline_seconds": 1.7413544720000118
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 0,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.7416265210000006,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_18",
+      "category": "date_frequency",
+      "source": "hi",
+      "target": "kn",
+      "input": "जांच की तारीख 25/11/2026 है।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ತನಿಖೆಯ ದಿನಾಂಕ 25/11/2026 ಆಗಿದೆ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "duration_mismatch",
+            "message": "Possible omitted or introduced duration expression; verify context and scope.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "start": 7,
+                "end": 10,
+                "text": "ದಿನ"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.7370783730000028,
+          "pipeline_seconds": 1.7386104400000022
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 0,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.7389148910000074,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_18",
+      "category": "date_frequency",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಪರೀಕ್ಷೆಯ ದಿನಾಂಕ 25/11/2026 ಆಗಿದೆ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "परीक्षा की तारीख 25/11/2026 है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "duration_mismatch",
+            "message": "Possible omitted or introduced duration expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 9,
+                "end": 12,
+                "text": "ದಿನ"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.7087772329999922,
+          "pipeline_seconds": 1.7100250430000017
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 0,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.7102964899999904,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_18",
+      "category": "date_frequency",
+      "source": "kn",
+      "target": "hi",
+      "input": "ಪರೀಕ್ಷೆಯ ದಿನಾಂಕ 25/11/2026 ಆಗಿದೆ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "परीक्षा की तारीख 25/11/2026 है।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "duration_mismatch",
+            "message": "Possible omitted or introduced duration expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 9,
+                "end": 12,
+                "text": "ದಿನ"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.8702262920000123,
+          "pipeline_seconds": 1.8711787780000009
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 0,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.8714466189999825,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_19",
+      "category": "antibiotic_education",
+      "source": "hi",
+      "target": "kn",
+      "input": "antibiotics वायरस पर काम नहीं करते।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಪ್ರತಿಜೀವಕಗಳು ವೈರಸ್ಗಳ ಮೇಲೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "antibiotic",
+            "start": 0,
+            "end": 11,
+            "text": "antibiotics",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "viral",
+            "start": 12,
+            "end": 17,
+            "text": "वायरस",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "negation_mismatch",
+            "message": "Possible omitted or introduced negation expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 25,
+                "end": 29,
+                "text": "नहीं"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: antibiotic. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "antibiotic",
+                "start": 0,
+                "end": 11,
+                "text": "antibiotics",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: viral. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "viral",
+                "start": 12,
+                "end": 17,
+                "text": "वायरस",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4435438229999988,
+          "pipeline_seconds": 1.444551323999974
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": false,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 2,
+        "warning_count": 3
+      },
+      "wall_seconds": 1.4448519280000198,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_19",
+      "category": "antibiotic_education",
+      "source": "hi",
+      "target": "kn",
+      "input": "antibiotics वायरस पर काम नहीं करते।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಪ್ರತಿಜೀವಕಗಳು ವೈರಸ್ಗಳ ಮೇಲೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "antibiotic",
+            "start": 0,
+            "end": 11,
+            "text": "antibiotics",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "viral",
+            "start": 12,
+            "end": 17,
+            "text": "वायरस",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "antibiotic",
+              "start": 0,
+              "end": 11,
+              "text": "antibiotics",
+              "review_status": "provisional"
+            },
+            "replacement": "एंटीबायोटिक"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "negation_mismatch",
+            "message": "Possible omitted or introduced negation expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 25,
+                "end": 29,
+                "text": "नहीं"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: antibiotic. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "antibiotic",
+                "start": 0,
+                "end": 11,
+                "text": "antibiotics",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: viral. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "viral",
+                "start": 12,
+                "end": 17,
+                "text": "वायरस",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.5235492079999915,
+          "pipeline_seconds": 1.525063493999994
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": false,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 2,
+        "warning_count": 3
+      },
+      "wall_seconds": 1.5254003269999998,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_19",
+      "category": "antibiotic_education",
+      "source": "kn",
+      "target": "hi",
+      "input": "antibiotics ವೈರಸ್ ಮೇಲೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "एंटीबायोटिक वायरस पर काम नहीं करता है।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "antibiotic",
+            "start": 0,
+            "end": 11,
+            "text": "antibiotics",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "viral",
+            "start": 12,
+            "end": 17,
+            "text": "ವೈರಸ್",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "antibiotic",
+              "start": 0,
+              "end": 11,
+              "text": "antibiotics",
+              "review_status": "provisional"
+            },
+            "replacement": "ಆಂಟಿಬಯೋಟಿಕ್"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "negation_mismatch",
+            "message": "Possible omitted or introduced negation expression; verify context and scope.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "start": 25,
+                "end": 29,
+                "text": "नहीं"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.442121582999988,
+          "pipeline_seconds": 1.4434463880000123
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": false,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.4437139689999867,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "kn_19",
+      "category": "antibiotic_education",
+      "source": "kn",
+      "target": "hi",
+      "input": "antibiotics ವೈರಸ್ ಮೇಲೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "एंटीबायोटिक्स वायरस पर काम नहीं करते हैं।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "antibiotic",
+            "start": 0,
+            "end": 11,
+            "text": "antibiotics",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "viral",
+            "start": 12,
+            "end": 17,
+            "text": "ವೈರಸ್",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "negation_mismatch",
+            "message": "Possible omitted or introduced negation expression; verify context and scope.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "start": 27,
+                "end": 31,
+                "text": "नहीं"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.5697680069999933,
+          "pipeline_seconds": 1.5707451499999934
+        }
+      },
+      "metrics": {
+        "term_hits": 2,
+        "term_total": 2,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": false,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 1
+      },
+      "wall_seconds": 1.571021266999992,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_20",
+      "category": "amr_education",
+      "source": "hi",
+      "target": "kn",
+      "input": "antibiotic resistance के बारे में डॉक्टर से पूछें।",
+      "mode": "baseline",
+      "result": {
+        "translation": "ಪ್ರತಿಜೀವಕ ಪ್ರತಿರೋಧದ ಬಗ್ಗೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ.",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "antibiotic",
+            "start": 0,
+            "end": 10,
+            "text": "antibiotic",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "resistance",
+            "start": 11,
+            "end": 21,
+            "text": "resistance",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "doctor",
+            "start": 34,
+            "end": 40,
+            "text": "डॉक्टर",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "frequency_mismatch",
+            "message": "Possible omitted or introduced frequency expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 25,
+                "end": 28,
+                "text": "बार"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: antibiotic. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "antibiotic",
+                "start": 0,
+                "end": 10,
+                "text": "antibiotic",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "doctor",
+                "start": 34,
+                "end": 40,
+                "text": "डॉक्टर",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: resistance. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "resistance",
+                "start": 11,
+                "end": 21,
+                "text": "resistance",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.9380094509999992,
+          "pipeline_seconds": 1.9389650929999789
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 3,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 3,
+        "warning_count": 4
+      },
+      "wall_seconds": 1.9392458579999925,
+      "process_peak_rss_mib_so_far": 1291.19921875
+    },
+    {
+      "id": "hi_20",
+      "category": "amr_education",
+      "source": "hi",
+      "target": "kn",
+      "input": "antibiotic resistance के बारे में डॉक्टर से पूछें।",
+      "mode": "glossary",
+      "result": {
+        "translation": "ಪ್ರತಿಜೀವಕ ಪ್ರತಿರೋಧದ ಬಗ್ಗೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ.",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "antibiotic",
+            "start": 0,
+            "end": 10,
+            "text": "antibiotic",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "resistance",
+            "start": 11,
+            "end": 21,
+            "text": "resistance",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "doctor",
+            "start": 34,
+            "end": 40,
+            "text": "डॉक्टर",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "antibiotic",
+              "start": 0,
+              "end": 10,
+              "text": "antibiotic",
+              "review_status": "provisional"
+            },
+            "replacement": "एंटीबायोटिक"
+          },
+          {
+            "span": {
+              "concept": "resistance",
+              "start": 11,
+              "end": 21,
+              "text": "resistance",
+              "review_status": "provisional"
+            },
+            "replacement": "प्रतिरोध"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "frequency_mismatch",
+            "message": "Possible omitted or introduced frequency expression; verify context and scope.",
+            "source_spans": [
+              {
+                "start": 25,
+                "end": 28,
+                "text": "बार"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: antibiotic. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "antibiotic",
+                "start": 0,
+                "end": 10,
+                "text": "antibiotic",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "doctor",
+                "start": 34,
+                "end": 40,
+                "text": "डॉक्टर",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: resistance. Alias coverage is provisional.",
+            "source_spans": [
+              {
+                "concept": "resistance",
+                "start": 11,
+                "end": 21,
+                "text": "resistance",
+                "review_status": "provisional"
+              }
+            ],
+            "target_spans": [],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.907749545999991,
+          "pipeline_seconds": 1.9093222949999813
+        }
+      },
+      "metrics": {
+        "term_hits": 0,
+        "term_total": 3,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 3,
+        "warning_count": 4
+      },
+      "wall_seconds": 1.9097537179999904,
+      "process_peak_rss_mib_so_far": 1291.46875
+    },
+    {
+      "id": "kn_20",
+      "category": "amr_education",
+      "source": "kn",
+      "target": "hi",
+      "input": "antibiotic resistance ಬಗ್ಗೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ.",
+      "mode": "glossary",
+      "result": {
+        "translation": "एंटीबायोटिक प्रतिरोध के बारे में डॉक्टर से पूछें।",
+        "mode": "glossary",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "antibiotic",
+            "start": 0,
+            "end": 10,
+            "text": "antibiotic",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "resistance",
+            "start": 11,
+            "end": 21,
+            "text": "resistance",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [
+          {
+            "span": {
+              "concept": "antibiotic",
+              "start": 0,
+              "end": 10,
+              "text": "antibiotic",
+              "review_status": "provisional"
+            },
+            "replacement": "ಆಂಟಿಬಯೋಟಿಕ್"
+          },
+          {
+            "span": {
+              "concept": "resistance",
+              "start": 11,
+              "end": 21,
+              "text": "resistance",
+              "review_status": "provisional"
+            },
+            "replacement": "ಪ್ರತಿರೋಧ"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "frequency_mismatch",
+            "message": "Possible omitted or introduced frequency expression; verify context and scope.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "start": 24,
+                "end": 27,
+                "text": "बार"
+              }
+            ],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "doctor",
+                "start": 33,
+                "end": 39,
+                "text": "डॉक्टर",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.9709063610000044,
+          "pipeline_seconds": 1.972242950000009
+        }
+      },
+      "metrics": {
+        "term_hits": 3,
+        "term_total": 3,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.972555405999998,
+      "process_peak_rss_mib_so_far": 1291.46875
+    },
+    {
+      "id": "kn_20",
+      "category": "amr_education",
+      "source": "kn",
+      "target": "hi",
+      "input": "antibiotic resistance ಬಗ್ಗೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ.",
+      "mode": "baseline",
+      "result": {
+        "translation": "एंटीबायोटिक प्रतिरोध के बारे में डॉक्टर से पूछें।",
+        "mode": "baseline",
+        "glossary_version": "0.1.0-candidate",
+        "matched_terms": [
+          {
+            "concept": "antibiotic",
+            "start": 0,
+            "end": 10,
+            "text": "antibiotic",
+            "review_status": "provisional"
+          },
+          {
+            "concept": "resistance",
+            "start": 11,
+            "end": 21,
+            "text": "resistance",
+            "review_status": "provisional"
+          }
+        ],
+        "assistance_changes": [],
+        "warnings": [
+          {
+            "code": "frequency_mismatch",
+            "message": "Possible omitted or introduced frequency expression; verify context and scope.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "start": 24,
+                "end": 27,
+                "text": "बार"
+              }
+            ],
+            "requires_human_review": true
+          },
+          {
+            "code": "concept_mismatch",
+            "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+            "source_spans": [],
+            "target_spans": [
+              {
+                "concept": "doctor",
+                "start": 33,
+                "end": 39,
+                "text": "डॉक्टर",
+                "review_status": "provisional"
+              }
+            ],
+            "requires_human_review": true
+          }
+        ],
+        "requires_human_review": true,
+        "review_status": "unreviewed",
+        "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.9121314530000006,
+          "pipeline_seconds": 1.9133627010000112
+        }
+      },
+      "metrics": {
+        "term_hits": 3,
+        "term_total": 3,
+        "quantity_surface_consistent": true,
+        "unit_surface_consistent": true,
+        "negation_surface_consistent": true,
+        "allergy_surface_consistent": true,
+        "potential_omissions": 0,
+        "warning_count": 2
+      },
+      "wall_seconds": 1.9137560510000071,
+      "process_peak_rss_mib_so_far": 1291.96484375
+    }
+  ],
+  "process_peak_rss_mib": 1291.96484375,
+  "summary": [
+    {
+      "group": "all",
+      "mode": "baseline",
+      "n": 40,
+      "term_hits": 34,
+      "term_total": 56,
+      "term_alias_recall": 0.6071428571428571,
+      "mean_pipeline_seconds": 1.5836465453999993,
+      "quantity_surface_consistent": 0.975,
+      "unit_surface_consistent": 0.875,
+      "negation_surface_consistent": 0.925,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 22,
+      "warning_count": 41
+    },
+    {
+      "group": "all",
+      "mode": "glossary",
+      "n": 40,
+      "term_hits": 36,
+      "term_total": 56,
+      "term_alias_recall": 0.6428571428571429,
+      "mean_pipeline_seconds": 1.5961285870249997,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 0.9,
+      "negation_surface_consistent": 0.925,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 20,
+      "warning_count": 37
+    },
+    {
+      "group": "category:allergy",
+      "mode": "baseline",
+      "n": 4,
+      "term_hits": 5,
+      "term_total": 8,
+      "term_alias_recall": 0.625,
+      "mean_pipeline_seconds": 1.3662163047500044,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 3,
+      "warning_count": 4
+    },
+    {
+      "group": "category:allergy",
+      "mode": "glossary",
+      "n": 4,
+      "term_hits": 6,
+      "term_total": 8,
+      "term_alias_recall": 0.75,
+      "mean_pipeline_seconds": 1.3458424152499973,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 2,
+      "warning_count": 3
+    },
+    {
+      "group": "category:amr_education",
+      "mode": "baseline",
+      "n": 2,
+      "term_hits": 3,
+      "term_total": 6,
+      "term_alias_recall": 0.5,
+      "mean_pipeline_seconds": 1.926163896999995,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 3,
+      "warning_count": 6
+    },
+    {
+      "group": "category:amr_education",
+      "mode": "glossary",
+      "n": 2,
+      "term_hits": 3,
+      "term_total": 6,
+      "term_alias_recall": 0.5,
+      "mean_pipeline_seconds": 1.9407826224999951,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 3,
+      "warning_count": 6
+    },
+    {
+      "group": "category:antibiotic_education",
+      "mode": "baseline",
+      "n": 2,
+      "term_hits": 2,
+      "term_total": 4,
+      "term_alias_recall": 0.5,
+      "mean_pipeline_seconds": 1.5076482369999837,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 0.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 2,
+      "warning_count": 4
+    },
+    {
+      "group": "category:antibiotic_education",
+      "mode": "glossary",
+      "n": 2,
+      "term_hits": 2,
+      "term_total": 4,
+      "term_alias_recall": 0.5,
+      "mean_pipeline_seconds": 1.4842549410000032,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 0.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 2,
+      "warning_count": 4
+    },
+    {
+      "group": "category:condition",
+      "mode": "baseline",
+      "n": 2,
+      "term_hits": 3,
+      "term_total": 4,
+      "term_alias_recall": 0.75,
+      "mean_pipeline_seconds": 1.748418088500003,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 1,
+      "warning_count": 1
+    },
+    {
+      "group": "category:condition",
+      "mode": "glossary",
+      "n": 2,
+      "term_hits": 3,
+      "term_total": 4,
+      "term_alias_recall": 0.75,
+      "mean_pipeline_seconds": 1.6793010260000045,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 1,
+      "warning_count": 1
+    },
+    {
+      "group": "category:conversation",
+      "mode": "baseline",
+      "n": 4,
+      "term_hits": 1,
+      "term_total": 4,
+      "term_alias_recall": 0.25,
+      "mean_pipeline_seconds": 1.1113919679999995,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 3,
+      "warning_count": 5
+    },
+    {
+      "group": "category:conversation",
+      "mode": "glossary",
+      "n": 4,
+      "term_hits": 1,
+      "term_total": 4,
+      "term_alias_recall": 0.25,
+      "mean_pipeline_seconds": 1.0977145822499992,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 3,
+      "warning_count": 5
+    },
+    {
+      "group": "category:date_frequency",
+      "mode": "baseline",
+      "n": 2,
+      "term_hits": 0,
+      "term_total": 0,
+      "term_alias_recall": null,
+      "mean_pipeline_seconds": 1.8062666250000063,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 0,
+      "warning_count": 2
+    },
+    {
+      "group": "category:date_frequency",
+      "mode": "glossary",
+      "n": 2,
+      "term_hits": 0,
+      "term_total": 0,
+      "term_alias_recall": null,
+      "mean_pipeline_seconds": 1.724317741500002,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 0,
+      "warning_count": 2
+    },
+    {
+      "group": "category:dosage",
+      "mode": "baseline",
+      "n": 4,
+      "term_hits": 1,
+      "term_total": 2,
+      "term_alias_recall": 0.5,
+      "mean_pipeline_seconds": 1.5773227949999935,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 0.25,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 1,
+      "warning_count": 4
+    },
+    {
+      "group": "category:dosage",
+      "mode": "glossary",
+      "n": 4,
+      "term_hits": 2,
+      "term_total": 2,
+      "term_alias_recall": 1.0,
+      "mean_pipeline_seconds": 1.5677893029999979,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 0.5,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 0,
+      "warning_count": 2
+    },
+    {
+      "group": "category:measurement",
+      "mode": "baseline",
+      "n": 2,
+      "term_hits": 2,
+      "term_total": 2,
+      "term_alias_recall": 1.0,
+      "mean_pipeline_seconds": 3.260980257000007,
+      "quantity_surface_consistent": 0.5,
+      "unit_surface_consistent": 0.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 0,
+      "warning_count": 3
+    },
+    {
+      "group": "category:measurement",
+      "mode": "glossary",
+      "n": 2,
+      "term_hits": 2,
+      "term_total": 2,
+      "term_alias_recall": 1.0,
+      "mean_pipeline_seconds": 3.2964646355000014,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 0.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 0,
+      "warning_count": 2
+    },
+    {
+      "group": "category:medication",
+      "mode": "baseline",
+      "n": 6,
+      "term_hits": 5,
+      "term_total": 8,
+      "term_alias_recall": 0.625,
+      "mean_pipeline_seconds": 1.6469320578333349,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 3,
+      "warning_count": 4
+    },
+    {
+      "group": "category:medication",
+      "mode": "glossary",
+      "n": 6,
+      "term_hits": 5,
+      "term_total": 8,
+      "term_alias_recall": 0.625,
+      "mean_pipeline_seconds": 1.7132426256666673,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 3,
+      "warning_count": 4
+    },
+    {
+      "group": "category:negation",
+      "mode": "baseline",
+      "n": 2,
+      "term_hits": 1,
+      "term_total": 2,
+      "term_alias_recall": 0.5,
+      "mean_pipeline_seconds": 0.9234485564999986,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 0.5,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 1,
+      "warning_count": 3
+    },
+    {
+      "group": "category:negation",
+      "mode": "glossary",
+      "n": 2,
+      "term_hits": 1,
+      "term_total": 2,
+      "term_alias_recall": 0.5,
+      "mean_pipeline_seconds": 0.9029072089999985,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 0.5,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 1,
+      "warning_count": 3
+    },
+    {
+      "group": "category:symptom",
+      "mode": "baseline",
+      "n": 8,
+      "term_hits": 9,
+      "term_total": 12,
+      "term_alias_recall": 0.75,
+      "mean_pipeline_seconds": 1.493692625375,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 3,
+      "warning_count": 3
+    },
+    {
+      "group": "category:symptom",
+      "mode": "glossary",
+      "n": 8,
+      "term_hits": 11,
+      "term_total": 12,
+      "term_alias_recall": 0.9166666666666666,
+      "mean_pipeline_seconds": 1.5371110498749996,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 1,
+      "warning_count": 1
+    },
+    {
+      "group": "category:test",
+      "mode": "baseline",
+      "n": 2,
+      "term_hits": 2,
+      "term_total": 4,
+      "term_alias_recall": 0.5,
+      "mean_pipeline_seconds": 1.4745764364999943,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 2,
+      "warning_count": 2
+    },
+    {
+      "group": "category:test",
+      "mode": "glossary",
+      "n": 2,
+      "term_hits": 0,
+      "term_total": 4,
+      "term_alias_recall": 0.0,
+      "mean_pipeline_seconds": 1.5836788874999996,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 1.0,
+      "negation_surface_consistent": 1.0,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 4,
+      "warning_count": 4
+    },
+    {
+      "group": "hi->kn",
+      "mode": "baseline",
+      "n": 20,
+      "term_hits": 12,
+      "term_total": 28,
+      "term_alias_recall": 0.42857142857142855,
+      "mean_pipeline_seconds": 1.5993246602499993,
+      "quantity_surface_consistent": 0.95,
+      "unit_surface_consistent": 0.85,
+      "negation_surface_consistent": 0.95,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 16,
+      "warning_count": 23
+    },
+    {
+      "group": "hi->kn",
+      "mode": "glossary",
+      "n": 20,
+      "term_hits": 12,
+      "term_total": 28,
+      "term_alias_recall": 0.42857142857142855,
+      "mean_pipeline_seconds": 1.6298528464999984,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 0.9,
+      "negation_surface_consistent": 0.95,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 16,
+      "warning_count": 21
+    },
+    {
+      "group": "kn->hi",
+      "mode": "baseline",
+      "n": 20,
+      "term_hits": 22,
+      "term_total": 28,
+      "term_alias_recall": 0.7857142857142857,
+      "mean_pipeline_seconds": 1.5679684305499995,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 0.9,
+      "negation_surface_consistent": 0.9,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 6,
+      "warning_count": 18
+    },
+    {
+      "group": "kn->hi",
+      "mode": "glossary",
+      "n": 20,
+      "term_hits": 24,
+      "term_total": 28,
+      "term_alias_recall": 0.8571428571428571,
+      "mean_pipeline_seconds": 1.5624043275500008,
+      "quantity_surface_consistent": 1.0,
+      "unit_surface_consistent": 0.9,
+      "negation_surface_consistent": 0.9,
+      "allergy_surface_consistent": 1.0,
+      "potential_omissions": 4,
+      "warning_count": 16
+    }
+  ]
+}

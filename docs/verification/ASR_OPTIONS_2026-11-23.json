@@ -1,0 +1,1676 @@
+{
+  "checkpoint_downloaded": false,
+  "models": [
+    {
+      "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+      "revision": "c42a17ebe0c461cb230664c2e46c42f381973a5b",
+      "gated": "auto",
+      "license": "mit",
+      "files": [
+        {
+          "name": ".gitattributes",
+          "bytes": 1600
+        },
+        {
+          "name": "README.md",
+          "bytes": 1980
+        },
+        {
+          "name": "indicconformer_stt_kn_hybrid_rnnt_large.nemo",
+          "bytes": 523192320
+        }
+      ],
+      "authenticated_file_metadata_access": "not permitted",
+      "http_status": 403
+    },
+    {
+      "model_id": "ai4bharat/indicconformer_stt_hi_hybrid_ctc_rnnt_large",
+      "revision": "deada84ce880997c56ee933aa21571d768264700",
+      "gated": "auto",
+      "license": "mit",
+      "files": [
+        {
+          "name": ".gitattributes",
+          "bytes": 1600
+        },
+        {
+          "name": "README.md",
+          "bytes": 1978
+        },
+        {
+          "name": "indicconformer_stt_hi_hybrid_rnnt_large.nemo",
+          "bytes": 523192320
+        }
+      ],
+      "authenticated_file_metadata_access": "not permitted",
+      "http_status": 403
+    },
+    {
+      "model_id": "ai4bharat/indic-conformer-600m-multilingual",
+      "revision": "2a77d305038dfc502fd9464e7d028b90381976cb",
+      "gated": "auto",
+      "license": "mit",
+      "files": [
+        {
+          "name": ".gitattributes",
+          "bytes": 18829
+        },
+        {
+          "name": "README.md",
+          "bytes": 3129
+        },
+        {
+          "name": "assets/Constant_1970_attr__value",
+          "bytes": 40955904
+        },
+        {
+          "name": "assets/ctc_decoder.onnx",
+          "bytes": 23095918
+        },
+        {
+          "name": "assets/encoder.onnx",
+          "bytes": 2976427
+        },
+        {
+          "name": "assets/joint_enc.onnx",
+          "bytes": 2628240
+        },
+        {
+          "name": "assets/joint_post_net_as.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_bn.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_brx.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_doi.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_gu.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_hi.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_kn.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_kok.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_ks.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_mai.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_ml.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_mni.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_mr.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_ne.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_or.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_pa.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_sa.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_sat.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_sd.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_ta.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_te.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_post_net_ur.onnx",
+          "bytes": 663185
+        },
+        {
+          "name": "assets/joint_pre_net.onnx",
+          "bytes": 2773
+        },
+        {
+          "name": "assets/joint_pred.onnx",
+          "bytes": 1645197
+        },
+        {
+          "name": "assets/language_masks.json",
+          "bytes": 862011
+        },
+        {
+          "name": "assets/layers.0.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.0.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.0.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.0.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.0.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.1.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.1.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.1.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.1.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.1.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.10.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.10.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.10.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.10.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.10.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.11.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.11.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.11.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.11.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.11.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.12.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.12.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.12.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.12.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.12.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.13.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.13.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.13.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.13.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.13.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.14.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.14.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.14.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.14.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.14.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.15.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.15.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.15.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.15.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.15.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.16.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.16.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.16.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.16.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.16.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.17.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.17.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.17.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.17.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.17.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.18.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.18.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.18.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.18.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.18.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.19.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.19.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.19.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.19.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.19.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.2.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.2.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.2.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.2.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.2.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.20.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.20.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.20.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.20.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.20.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.21.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.21.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.21.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.21.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.21.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.22.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.22.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.22.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.22.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.22.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.23.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.23.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.23.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.23.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.23.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.3.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.3.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.3.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.3.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.3.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.4.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.4.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.4.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.4.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.4.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.5.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.5.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.5.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.5.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.5.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.6.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.6.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.6.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.6.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.6.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.7.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.7.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.7.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.7.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.7.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.8.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.8.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.8.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.8.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.8.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.9.conv.pointwise_conv1.bias",
+          "bytes": 8192
+        },
+        {
+          "name": "assets/layers.9.conv.pointwise_conv1.weight",
+          "bytes": 8388608
+        },
+        {
+          "name": "assets/layers.9.conv.pointwise_conv2.weight",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/layers.9.feed_forward1.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/layers.9.feed_forward2.linear1.bias",
+          "bytes": 16384
+        },
+        {
+          "name": "assets/onnx__Conv_7995",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_7998",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8001",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8004",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8007",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8010",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8013",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8016",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8019",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8022",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8025",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8028",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8031",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8034",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8037",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8040",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8043",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8046",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8049",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8052",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8055",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8058",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8061",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__Conv_8064",
+          "bytes": 36864
+        },
+        {
+          "name": "assets/onnx__MatMul_8067",
+          "bytes": 10485760
+        },
+        {
+          "name": "assets/onnx__MatMul_8083",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8084",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8085",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8095",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8096",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8097",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8185",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8191",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8192",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8193",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8194",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8195",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8205",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8206",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8207",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8223",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8229",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8230",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8231",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8232",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8233",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8243",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8244",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8245",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8261",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8267",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8268",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8269",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8270",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8271",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8281",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8282",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8283",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8299",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8305",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8306",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8307",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8308",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8309",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8319",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8320",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8321",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8337",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8343",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8344",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8345",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8346",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8347",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8357",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8358",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8359",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8375",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8381",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8382",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8383",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8384",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8385",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8395",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8396",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8397",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8413",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8419",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8420",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8421",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8422",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8423",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8433",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8434",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8435",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8451",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8457",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8458",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8459",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8460",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8461",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8471",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8472",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8473",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8489",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8495",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8496",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8497",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8498",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8499",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8509",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8510",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8511",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8527",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8533",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8534",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8535",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8536",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8537",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8547",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8548",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8549",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8565",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8571",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8572",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8573",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8574",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8575",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8585",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8586",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8587",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8603",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8609",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8610",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8611",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8612",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8613",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8623",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8624",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8625",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8641",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8647",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8648",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8649",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8650",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8651",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8661",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8662",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8663",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8679",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8685",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8686",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8687",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8688",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8689",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8699",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8700",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8701",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8717",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8723",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8724",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8725",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8726",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8727",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8737",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8738",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8739",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8755",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8761",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8762",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8763",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8764",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8765",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8775",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8776",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8777",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8793",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8799",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8800",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8801",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8802",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8803",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8813",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8814",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8815",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8831",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8837",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8838",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8839",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8840",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8841",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8851",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8852",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8853",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8869",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8875",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8876",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8877",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8878",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8879",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8889",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8890",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8891",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8907",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8913",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8914",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8915",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8916",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8917",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8927",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8928",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8929",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8945",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8951",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8952",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8953",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8954",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8955",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8965",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8966",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8967",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8983",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_8989",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8990",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8991",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8992",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_8993",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9003",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9004",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9005",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9021",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9027",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_9028",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_9029",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_9030",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_9031",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9041",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9042",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9043",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9059",
+          "bytes": 4194304
+        },
+        {
+          "name": "assets/onnx__MatMul_9065",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/onnx__MatMul_9066",
+          "bytes": 16777216
+        },
+        {
+          "name": "assets/pre_encode.conv.0.weight",
+          "bytes": 9216
+        },
+        {
+          "name": "assets/pre_encode.conv.2.weight",
+          "bytes": 9216
+        },
+        {
+          "name": "assets/pre_encode.conv.3.weight",
+          "bytes": 262144
+        },
+        {
+          "name": "assets/pre_encode.conv.5.weight",
+          "bytes": 9216
+        },
+        {
+          "name": "assets/pre_encode.conv.6.weight",
+          "bytes": 262144
+        },
+        {
+          "name": "assets/preprocessor.ts",
+          "bytes": 91662
+        },
+        {
+          "name": "assets/rnnt_decoder.onnx",
+          "bytes": 40680145
+        },
+        {
+          "name": "assets/vocab.json",
+          "bytes": 96743
+        },
+        {
+          "name": "config.json",
+          "bytes": 241
+        },
+        {
+          "name": "model_onnx.py",
+          "bytes": 9638
+        },
+        {
+          "name": "model_onnx_1b_batched_rnnt.py",
+          "bytes": 15255
+        },
+        {
+          "name": "model_ts.py",
+          "bytes": 6171
+        }
+      ],
+      "authenticated_file_metadata_access": "not permitted",
+      "http_status": 403
+    }
+  ],
+  "nemo_fork_revision": "8dce88cf8e94963e2033c3137f7b9993b51db88a"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proposed custom ASHA utterance metadata",
+  "description": "Structural checks only; consent and native verification require separate evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "audio_id", "source_lang", "speaker_region", "verified_transcript",
+    "target_lang", "verified_translation", "clinical_category"
+  ],
+  "properties": {
+    "audio_id": {"type": "string", "pattern": "\\S"},
+    "source_lang": {"enum": ["hi", "kn"]},
+    "speaker_region": {"type": "string", "pattern": "\\S"},
+    "verified_transcript": {"type": "string", "pattern": "\\S"},
+    "target_lang": {"enum": ["hi", "kn"]},
+    "verified_translation": {"type": "string", "pattern": "\\S"},
+    "clinical_category": {"type": "string", "pattern": "\\S"}
+  },
+  "oneOf": [
+    {"properties": {"source_lang": {"const": "hi"}, "target_lang": {"const": "kn"}}},
+    {"properties": {"source_lang": {"const": "kn"}, "target_lang": {"const": "hi"}}}
+  ]
+}

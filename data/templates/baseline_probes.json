@@ -1,0 +1,19 @@
+{
+  "purpose": "Fictional Stage 1 smoke probes only; inputs and observations require native review. No verified target references or clinical accuracy claims.",
+  "cases": [
+    {"id": "hi_everyday", "category": "everyday", "source": "hi", "target": "kn", "text": "आज मौसम अच्छा है।", "review_focus": "Everyday meaning"},
+    {"id": "hi_symptom", "category": "symptom_duration", "source": "hi", "target": "kn", "text": "मुझे दो दिन से बुखार है।", "review_focus": "Fever and two-day duration"},
+    {"id": "hi_code_mixed", "category": "english_medical_terms", "source": "hi", "target": "kn", "text": "मेरा BP high है और मुझे headache है।", "review_focus": "BP, high blood pressure and headache"},
+    {"id": "hi_medicine", "category": "medicine_number_unit", "source": "hi", "target": "kn", "text": "मैं paracetamol 500 mg लेता हूँ।", "review_focus": "Drug identity, 500 and mg"},
+    {"id": "hi_dosage", "category": "dosage_timing", "source": "hi", "target": "kn", "text": "खाने के बाद 1 गोली दिन में 2 बार लें।", "review_focus": "After food, one tablet and twice daily"},
+    {"id": "hi_negation", "category": "negation", "source": "hi", "target": "kn", "text": "मुझे बुखार नहीं है।", "review_focus": "Absence of fever must stay negative"},
+    {"id": "hi_number_negation", "category": "numbers_and_negation", "source": "hi", "target": "kn", "text": "दर्द 3 दिन से है, 5 दिन से नहीं।", "review_focus": "Three days, explicitly not five days"},
+    {"id": "kn_everyday", "category": "everyday", "source": "kn", "target": "hi", "text": "ಇಂದು ಹವಾಮಾನ ಚೆನ್ನಾಗಿದೆ.", "review_focus": "Everyday meaning"},
+    {"id": "kn_symptom", "category": "symptom_duration", "source": "kn", "target": "hi", "text": "ನನಗೆ ಎರಡು ದಿನಗಳಿಂದ ಜ್ವರ ಇದೆ.", "review_focus": "Fever and two-day duration"},
+    {"id": "kn_code_mixed", "category": "english_medical_terms", "source": "kn", "target": "hi", "text": "ನನ್ನ BP high ಇದೆ ಮತ್ತು ನನಗೆ headache ಇದೆ.", "review_focus": "BP, high blood pressure and headache"},
+    {"id": "kn_medicine", "category": "medicine_number_unit", "source": "kn", "target": "hi", "text": "ನಾನು paracetamol 500 mg ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.", "review_focus": "Drug identity, 500 and mg"},
+    {"id": "kn_dosage", "category": "dosage_timing", "source": "kn", "target": "hi", "text": "ಊಟದ ನಂತರ 1 ಮಾತ್ರೆಯನ್ನು ದಿನಕ್ಕೆ 2 ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.", "review_focus": "After food, one tablet and twice daily"},
+    {"id": "kn_negation", "category": "negation", "source": "kn", "target": "hi", "text": "ನನಗೆ ಜ್ವರ ಇಲ್ಲ.", "review_focus": "Absence of fever must stay negative"},
+    {"id": "kn_number_negation", "category": "numbers_and_negation", "source": "kn", "target": "hi", "text": "ನೋವು 3 ದಿನಗಳಿಂದ ಇದೆ, 5 ದಿನಗಳಿಂದ ಅಲ್ಲ.", "review_focus": "Three days, explicitly not five days"}
+  ]
+}

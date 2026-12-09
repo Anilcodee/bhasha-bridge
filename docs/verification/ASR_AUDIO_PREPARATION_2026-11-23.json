@@ -1,0 +1,45 @@
+{
+  "speech_inference": false,
+  "fixture": "Generated non-speech sine signal for preprocessing verification only; not test speech or a transcript reference",
+  "python": "3.12.16",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "checks": [
+    {
+      "input_rate": 8000,
+      "input_channels": 2,
+      "output_rate": 16000,
+      "output_channels": 1,
+      "output_bits": 16,
+      "output_frames": 1600,
+      "status": "passed"
+    },
+    {
+      "input_rate": 16000,
+      "input_channels": 2,
+      "output_rate": 16000,
+      "output_channels": 1,
+      "output_bits": 16,
+      "output_frames": 1600,
+      "status": "passed"
+    },
+    {
+      "input_rate": 44100,
+      "input_channels": 2,
+      "output_rate": 16000,
+      "output_channels": 1,
+      "output_bits": 16,
+      "output_frames": 1600,
+      "status": "passed"
+    },
+    {
+      "input_rate": 48000,
+      "input_channels": 2,
+      "output_rate": 16000,
+      "output_channels": 1,
+      "output_bits": 16,
+      "output_frames": 1600,
+      "status": "passed"
+    }
+  ]
+}

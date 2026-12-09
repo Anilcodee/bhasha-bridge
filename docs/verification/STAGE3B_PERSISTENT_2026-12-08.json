@@ -1,0 +1,394 @@
+{
+  "worker_before": {
+    "service": "bhasha-asr",
+    "instance": "43b0c48c93164c749828e20b41701ff1",
+    "pid": 1183,
+    "loaded": false,
+    "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+    "language": "kn",
+    "decoder": "ctc"
+  },
+  "confirmation": "Programmatic integration test only; no native/clinical review",
+  "manifest_sha256": "96c0e85418e15ea094e5127dd1af93983ab8633fb8723f37f8b29bd544e71e8c",
+  "results": [
+    {
+      "id": "fleurs-kn-dev-1512",
+      "mode": "baseline",
+      "reference": "ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಫರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಫರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+      "turn": {
+        "turn_id": "bef890172518428b983a0e204f8bb241",
+        "revision": 1,
+        "state": "awaiting_translation_review",
+        "source": "kn",
+        "target": "hi",
+        "asr_transcript": " ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಪರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಪರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+        "transcript": " ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಪರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಪರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+        "timing": {
+          "load_seconds": 38.47447284500004,
+          "inference_seconds": 2.8899964509996607,
+          "audio_seconds": 23.58,
+          "preprocessing_seconds": 0.6947529730000497,
+          "recognition_wall_seconds": 42.06603505699968,
+          "translation_wall_seconds": 22.464270528999805
+        },
+        "translation": {
+          "translation": "इस नए वातावरण में अलग-अलग संसाधन और अलग-अलग प्रतिद्वंद्वी हैं, इस प्रकार नई आबादी के लिए पहले की आवश्यकता की तुलना में एक टिकाऊ प्रतिद्वंद्वी बनने के लिए अलग-अलग विशेषताओं या अनुकूलन की आवश्यकता होती है।",
+          "mode": "baseline",
+          "glossary_version": "0.1.0-candidate",
+          "checker_version": "2.5.0",
+          "matched_terms": [],
+          "assistance_changes": [],
+          "warnings": [
+            {
+              "code": "quantity_mismatch",
+              "message": "Numeric surface values differ; number words or relations may be unsupported.",
+              "source_spans": [],
+              "target_spans": [
+                {
+                  "start": 119,
+                  "end": 121,
+                  "text": "एक",
+                  "value": "1"
+                }
+              ],
+              "requires_human_review": true
+            }
+          ],
+          "requires_human_review": true,
+          "review_status": "unreviewed",
+          "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+          "timing": {
+            "load_seconds": 12.749560229000053,
+            "inference_seconds": 9.699280581000039,
+            "pipeline_seconds": 22.464244049000172
+          }
+        },
+        "reviewed_translation": null,
+        "review_status": "unreviewed",
+        "confirmation_scope": "User action required in the UI; not native or clinical validation"
+      },
+      "end_to_end_wall_seconds": 64.531082728,
+      "asr_errors": {
+        "wer": 0.09090909090909091,
+        "cer": 0.011299435028248588,
+        "word_errors": 2,
+        "reference_words": 22,
+        "character_errors": 2,
+        "reference_characters": 177,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      }
+    },
+    {
+      "id": "fleurs-kn-dev-1601",
+      "mode": "baseline",
+      "reference": "ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಬಲಿ ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+      "turn": {
+        "turn_id": "d0909b7e800840da8c29d7cea9d1e154",
+        "revision": 1,
+        "state": "awaiting_translation_review",
+        "source": "kn",
+        "target": "hi",
+        "asr_transcript": " ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+        "transcript": " ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.3147378379999282,
+          "audio_seconds": 12.78,
+          "preprocessing_seconds": 0.24854638899978454,
+          "recognition_wall_seconds": 1.5664602989995728,
+          "translation_wall_seconds": 5.050323928000125
+        },
+        "translation": {
+          "translation": "वैज्ञानिकों को चिंता है कि तेंदुए जानवरों का पीछा करते हैं और उन्हें जमीन पर कहीं भी गंध से खाने के लिए पाते हैं।",
+          "mode": "baseline",
+          "glossary_version": "0.1.0-candidate",
+          "checker_version": "2.5.0",
+          "matched_terms": [],
+          "assistance_changes": [],
+          "warnings": [],
+          "requires_human_review": true,
+          "review_status": "unreviewed",
+          "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+          "timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 5.048445246000028,
+            "pipeline_seconds": 5.050291575999836
+          }
+        },
+        "reviewed_translation": null,
+        "review_status": "unreviewed",
+        "confirmation_scope": "User action required in the UI; not native or clinical validation"
+      },
+      "end_to_end_wall_seconds": 6.617211362000035,
+      "asr_errors": {
+        "wer": 0.07142857142857142,
+        "cer": 0.022900763358778626,
+        "word_errors": 1,
+        "reference_words": 14,
+        "character_errors": 3,
+        "reference_characters": 131,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      }
+    },
+    {
+      "id": "fleurs-kn-dev-1519",
+      "mode": "baseline",
+      "reference": "ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ-ಗ್ಯಾಪ್ ಕೋರ್ಸ್‌ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+      "turn": {
+        "turn_id": "fb9415c1c5ca4cbaa85ad5dfce084073",
+        "revision": 1,
+        "state": "awaiting_translation_review",
+        "source": "kn",
+        "target": "hi",
+        "asr_transcript": " ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ ಗ್ಯಾಪ್ ಕೋರ್ಸ್ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+        "transcript": " ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ ಗ್ಯಾಪ್ ಕೋರ್ಸ್ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.1956685619998098,
+          "audio_seconds": 11.7,
+          "preprocessing_seconds": 0.22670927100034532,
+          "recognition_wall_seconds": 1.4283620260002863,
+          "translation_wall_seconds": 5.689207699000235
+        },
+        "translation": {
+          "translation": "कई मामलों में विदेश में एक साल के गैप पाठ्यक्रम में दाखिला लेने से आपके गृह देश में उच्च शिक्षा में लौटने के अवसर बढ़ सकते हैं।",
+          "mode": "baseline",
+          "glossary_version": "0.1.0-candidate",
+          "checker_version": "2.5.0",
+          "matched_terms": [],
+          "assistance_changes": [],
+          "warnings": [],
+          "requires_human_review": true,
+          "review_status": "unreviewed",
+          "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+          "timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 5.687060160999863,
+            "pipeline_seconds": 5.689190556000085
+          }
+        },
+        "reviewed_translation": null,
+        "review_status": "unreviewed",
+        "confirmation_scope": "User action required in the UI; not native or clinical validation"
+      },
+      "end_to_end_wall_seconds": 7.11799076699981,
+      "asr_errors": {
+        "wer": 0.21428571428571427,
+        "cer": 0.015267175572519083,
+        "word_errors": 3,
+        "reference_words": 14,
+        "character_errors": 2,
+        "reference_characters": 131,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      }
+    },
+    {
+      "id": "fleurs-kn-dev-1512",
+      "mode": "glossary",
+      "reference": "ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಫರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಫರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+      "turn": {
+        "turn_id": "c94080ab90b746789fba989042e5dd15",
+        "revision": 1,
+        "state": "awaiting_translation_review",
+        "source": "kn",
+        "target": "hi",
+        "asr_transcript": " ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಪರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಪರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+        "transcript": " ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಪರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಪರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 4.586419635999846,
+          "audio_seconds": 23.58,
+          "preprocessing_seconds": 0.4274778819999483,
+          "recognition_wall_seconds": 5.025954800000363,
+          "translation_wall_seconds": 9.693626345999746
+        },
+        "translation": {
+          "translation": "इस नए वातावरण में अलग-अलग संसाधन और अलग-अलग प्रतिद्वंद्वी हैं, इस प्रकार नई आबादी के लिए पहले की आवश्यकता की तुलना में एक टिकाऊ प्रतिद्वंद्वी बनने के लिए अलग-अलग विशेषताओं या अनुकूलन की आवश्यकता होती है।",
+          "mode": "glossary",
+          "glossary_version": "0.1.0-candidate",
+          "checker_version": "2.5.0",
+          "matched_terms": [],
+          "assistance_changes": [],
+          "warnings": [
+            {
+              "code": "quantity_mismatch",
+              "message": "Numeric surface values differ; number words or relations may be unsupported.",
+              "source_spans": [],
+              "target_spans": [
+                {
+                  "start": 119,
+                  "end": 121,
+                  "text": "एक",
+                  "value": "1"
+                }
+              ],
+              "requires_human_review": true
+            }
+          ],
+          "requires_human_review": true,
+          "review_status": "unreviewed",
+          "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+          "timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 9.690002074999938,
+            "pipeline_seconds": 9.693591198999911
+          }
+        },
+        "reviewed_translation": null,
+        "review_status": "unreviewed",
+        "confirmation_scope": "User action required in the UI; not native or clinical validation"
+      },
+      "end_to_end_wall_seconds": 14.719993110999894,
+      "asr_errors": {
+        "wer": 0.09090909090909091,
+        "cer": 0.011299435028248588,
+        "word_errors": 2,
+        "reference_words": 22,
+        "character_errors": 2,
+        "reference_characters": 177,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      }
+    },
+    {
+      "id": "fleurs-kn-dev-1601",
+      "mode": "glossary",
+      "reference": "ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಬಲಿ ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+      "turn": {
+        "turn_id": "02910a9882bc4268ba3c7ce0b72da721",
+        "revision": 1,
+        "state": "awaiting_translation_review",
+        "source": "kn",
+        "target": "hi",
+        "asr_transcript": " ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+        "transcript": " ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.4114027529999476,
+          "audio_seconds": 12.78,
+          "preprocessing_seconds": 0.2655672720002258,
+          "recognition_wall_seconds": 1.6833327100002862,
+          "translation_wall_seconds": 5.674201619000087
+        },
+        "translation": {
+          "translation": "वैज्ञानिकों को चिंता है कि तेंदुए जानवरों का पीछा करते हैं और उन्हें जमीन पर कहीं भी गंध से खाने के लिए पाते हैं।",
+          "mode": "glossary",
+          "glossary_version": "0.1.0-candidate",
+          "checker_version": "2.5.0",
+          "matched_terms": [],
+          "assistance_changes": [],
+          "warnings": [],
+          "requires_human_review": true,
+          "review_status": "unreviewed",
+          "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+          "timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 5.671651579999889,
+            "pipeline_seconds": 5.674183624999841
+          }
+        },
+        "reviewed_translation": null,
+        "review_status": "unreviewed",
+        "confirmation_scope": "User action required in the UI; not native or clinical validation"
+      },
+      "end_to_end_wall_seconds": 7.357840182000018,
+      "asr_errors": {
+        "wer": 0.07142857142857142,
+        "cer": 0.022900763358778626,
+        "word_errors": 1,
+        "reference_words": 14,
+        "character_errors": 3,
+        "reference_characters": 131,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      }
+    },
+    {
+      "id": "fleurs-kn-dev-1519",
+      "mode": "glossary",
+      "reference": "ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ-ಗ್ಯಾಪ್ ಕೋರ್ಸ್‌ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+      "turn": {
+        "turn_id": "c1cb3002340e4a3a925f6ab01dd519de",
+        "revision": 1,
+        "state": "awaiting_translation_review",
+        "source": "kn",
+        "target": "hi",
+        "asr_transcript": " ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ ಗ್ಯಾಪ್ ಕೋರ್ಸ್ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+        "transcript": " ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ ಗ್ಯಾಪ್ ಕೋರ್ಸ್ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+        "timing": {
+          "load_seconds": 0.0,
+          "inference_seconds": 1.2908869469997626,
+          "audio_seconds": 11.7,
+          "preprocessing_seconds": 0.22561853799970777,
+          "recognition_wall_seconds": 1.521722666000187,
+          "translation_wall_seconds": 7.023662435000006
+        },
+        "translation": {
+          "translation": "कई मामलों में विदेश में एक साल के गैप पाठ्यक्रम में दाखिला लेने से आपके गृह देश में उच्च शिक्षा में लौटने के अवसर बढ़ सकते हैं।",
+          "mode": "glossary",
+          "glossary_version": "0.1.0-candidate",
+          "checker_version": "2.5.0",
+          "matched_terms": [],
+          "assistance_changes": [],
+          "warnings": [],
+          "requires_human_review": true,
+          "review_status": "unreviewed",
+          "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+          "timing": {
+            "load_seconds": 0.0,
+            "inference_seconds": 7.021069060999707,
+            "pipeline_seconds": 7.023637887999939
+          }
+        },
+        "reviewed_translation": null,
+        "review_status": "unreviewed",
+        "confirmation_scope": "User action required in the UI; not native or clinical validation"
+      },
+      "end_to_end_wall_seconds": 8.545647974000076,
+      "asr_errors": {
+        "wer": 0.21428571428571427,
+        "cer": 0.015267175572519083,
+        "word_errors": 3,
+        "reference_words": 14,
+        "character_errors": 2,
+        "reference_characters": 131,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      }
+    }
+  ],
+  "worker_after": {
+    "service": "bhasha-asr",
+    "instance": "43b0c48c93164c749828e20b41701ff1",
+    "pid": 1183,
+    "loaded": true,
+    "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+    "language": "kn",
+    "decoder": "ctc"
+  },
+  "model_info": {
+    "model_id": "ai4bharat/indictrans2-indic-indic-dist-320M",
+    "reference_revision": "ffb7582b6d43791f1fb26b2153fc065f2e9ea575",
+    "local_artifact_revision": "ffb7582b6d43791f1fb26b2153fc065f2e9ea575",
+    "provenance_scope": "Local download manifest; no per-request rehash",
+    "model_dir": "/home/aaditya24004/bhasha-models/indictrans2-320m-ffb7582",
+    "device": "cpu",
+    "dtype": "float32",
+    "attention": "eager",
+    "num_beams": 5,
+    "do_sample": false,
+    "max_input_tokens": 256,
+    "max_new_tokens": 256,
+    "loaded": true
+  },
+  "process_self_peak_rss_mib": 1325.8046875,
+  "peak_sampled_combined_rss_mib": 3016.5546875,
+  "min_sampled_wsl_available_mib": 4987.5,
+  "max_sampled_wsl_used_mib": 2620.37109375,
+  "wsl_total_mib": 7607.87109375,
+  "memory_samples": 1055,
+  "memory_method": "100 ms simultaneous /proc statm RSS sum of worker + evaluator (shared pages counted twice); /proc MemTotal-MemAvailable separately",
+  "clinical_metrics": {
+    "critical_term_accuracy": null,
+    "numeric_retention": null,
+    "negation_retention": null,
+    "reason": "No suitable consented healthcare audio/reviewed critical-fact references yet"
+  }
+}

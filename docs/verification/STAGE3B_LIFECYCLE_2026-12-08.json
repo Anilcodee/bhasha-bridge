@@ -1,0 +1,74 @@
+{
+  "model_inference": false,
+  "port": 5056,
+  "cases": [
+    {
+      "preexisting_worker": false,
+      "startup_health": {
+        "asr": {
+          "configured": true,
+          "decoder": "ctc",
+          "instance": "18665f2433df4cb9950e6ea8ff389f26",
+          "language": "kn",
+          "loaded": false,
+          "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+          "pid": 1753,
+          "service": "bhasha-asr"
+        },
+        "inference_ready": false,
+        "providers": {
+          "asr": "configured",
+          "mt": "configured",
+          "tts": "unconfigured"
+        },
+        "service": "bhasha-bridge",
+        "speech_text_ready": false,
+        "stage": "kannada_speech_text",
+        "status": "ok",
+        "translation": {
+          "configured": true,
+          "last_error": null,
+          "loaded": false
+        },
+        "translation_ready": false
+      },
+      "shutdown_only_owned_children": true,
+      "final_socket_removed": true,
+      "no_model_loaded": true
+    },
+    {
+      "preexisting_worker": true,
+      "startup_health": {
+        "asr": {
+          "configured": true,
+          "decoder": "ctc",
+          "instance": "44610d8309584a96960297f03d956f56",
+          "language": "kn",
+          "loaded": false,
+          "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+          "pid": 1756,
+          "service": "bhasha-asr"
+        },
+        "inference_ready": false,
+        "providers": {
+          "asr": "configured",
+          "mt": "configured",
+          "tts": "unconfigured"
+        },
+        "service": "bhasha-bridge",
+        "speech_text_ready": false,
+        "stage": "kannada_speech_text",
+        "status": "ok",
+        "translation": {
+          "configured": true,
+          "last_error": null,
+          "loaded": false
+        },
+        "translation_ready": false
+      },
+      "shutdown_only_owned_children": true,
+      "final_socket_removed": true,
+      "no_model_loaded": true
+    }
+  ]
+}

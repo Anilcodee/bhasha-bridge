@@ -1,0 +1,35 @@
+{
+  "status": "real_offline_inference_completed",
+  "review_status": "unreviewed_offline_technical_probe",
+  "wav": "/home/aaditya24004/bhasha-asr-audio/fleurs-kn-dev/8405789206067583686-pcm16.wav",
+  "asr_transcript": " ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ ಗ್ಯಾಪ್ ಕೋರ್ಸ್ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+  "asr": {
+    "load_seconds": 39.43895200599991,
+    "inference_seconds": 1.309262618000048,
+    "audio_seconds": 11.7,
+    "preprocessing_seconds": 0.3381418229996598,
+    "language": "kn",
+    "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+    "decoder": "ctc",
+    "device": "cpu"
+  },
+  "translation": {
+    "translation": "कई मामलों में विदेश में एक साल के गैप पाठ्यक्रम में दाखिला लेने से आपके गृह देश में उच्च शिक्षा में लौटने के अवसर बढ़ सकते हैं।",
+    "mode": "baseline",
+    "glossary_version": "0.1.0-candidate",
+    "checker_version": "2.5.0",
+    "matched_terms": [],
+    "assistance_changes": [],
+    "warnings": [],
+    "requires_human_review": true,
+    "review_status": "unreviewed",
+    "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+    "timing": {
+      "load_seconds": 13.013048071000412,
+      "inference_seconds": 7.029462223999872,
+      "pipeline_seconds": 20.063697692999995
+    }
+  },
+  "end_to_end_wall_seconds": 64.06225854799959,
+  "process_architecture": "Sequential isolated ASR subprocess exits before MT model loads"
+}

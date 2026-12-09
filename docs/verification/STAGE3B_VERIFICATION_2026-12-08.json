@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-08",
+  "checks": {
+    "windows_unit": {
+      "discovered": 93,
+      "passed": 91,
+      "skipped": 2,
+      "log_sha256": "3935f8fabf6ebd4c4fa67e2be26c93720a3d0f86a78e26e20d4c0b4a43e280ed"
+    },
+    "asr_unit": {
+      "discovered": 93,
+      "passed": 93,
+      "skipped": 0,
+      "log_sha256": "98b080d174d4347835d8bd7d60bea2330bf2ead922805a218e22df2f11c1f9fd"
+    },
+    "translation_unit": {
+      "discovered": 93,
+      "passed": 93,
+      "skipped": 0,
+      "log_sha256": "614d3149e37c98b7491696ca9b067615620d1a9c7435b22f65b344186eeb0faa"
+    },
+    "real_asr": {
+      "discovered": 2,
+      "passed": 2,
+      "skipped": 0,
+      "log_sha256": "ba4c8aa3cfbebb582074c9fff5e4489c75150051e15eee80469cdf789cd5da8e"
+    },
+    "real_translation": {
+      "discovered": 4,
+      "passed": 4,
+      "skipped": 0,
+      "log_sha256": "db1a837c72af50bb4465ebfdb53f732c21bc10066d43979005c4f0e1e95540b0"
+    },
+    "real_live_speech": {
+      "discovered": 2,
+      "passed": 2,
+      "skipped": 0,
+      "log_sha256": "da12b15064cccd8e7fc726bcce27af75b9c1046f5368f53e76dc7d0361c93ee5"
+    },
+    "recorder_node": {
+      "passed": 7,
+      "failed": 0,
+      "log_sha256": "3129323b29f7a4a709b0c35daff63f7f27fe02d51c2096868d8ca085abc05d99"
+    }
+  },
+  "preserved_artifact_hashes": {
+    "data/evaluation/stage2.v1.json": "49618f8af2825f87389ac56166475f22413a71ab7a2b4d63320a094c23627ead",
+    "docs/verification/STAGE2_PAIRED_2026-11-22.json": "0125cb340c53a1a53e06d59dd8b37e59f53d6b68a8a738ef229d900db1d3c8e5",
+    "docs/review/stage25/translation_review.csv": "d9f58697999ea5f186372fcad448f3d9fb5c14a977bcf322f4a68ace3a613acc",
+    "src/bhasha_bridge/glossary/medical.v1.json": "520879769c9796556ca4d5b583ada1b64de9877b4a62b950972cf34f1ae6bc64"
+  },
+  "preserved_stage3a_result_sha256": "07d903950ec0cc9a182afba53edd2b8d8172c95388b2b169ba0b2dafd642fb8a",
+  "evidence_sha256": {
+    "docs\\verification\\STAGE3B_LIFECYCLE_2026-12-08.json": "fa846a9ec7c4c854e02de3dcd26dd602c368d21945f51e16c04a0cf66129744c",
+    "docs\\verification\\STAGE3B_LIVE_HTTP_2026-12-08.json": "f6ea8210e7b4401340a8442d02459b85b9560cadbe71d06e8740cdc28b3b1d01",
+    "docs\\verification\\STAGE3B_OFFLINE_2026-12-08.json": "400b20c9eb546061762a972139bb387fd2413175f9bfdde436f16088bf61de77",
+    "docs\\verification\\STAGE3B_PERSISTENT_2026-12-08.json": "530ca834afb1126ef1d1e2e72d785647a53c734a0fbaf91b9a3c1e171bc03051"
+  },
+  "browser_checks": {
+    "licensed_wav_upload": true,
+    "input_preview_play_pause": true,
+    "actual_kannada_transcript": true,
+    "no_translation_before_confirmation": true,
+    "actual_hindi_both_modes": true,
+    "review_click_and_edit_invalidation": true,
+    "mode_change_clears_translation": true,
+    "final_page_reloaded_after_relaunch": true,
+    "scope": "Observed local technical UI actions, not native/clinical judgments"
+  },
+  "recording_kit": {
+    "scenarios": 18,
+    "actual_healthcare_recordings": 0,
+    "consent_status": "not_obtained",
+    "planned_date": "2026-12-09",
+    "reference_status": "draft_pending_native_check"
+  },
+  "limitations": [
+    "Actual consenting-speaker microphone acceptance pending",
+    "No healthcare ASR/critical-fact results",
+    "CPU timing variability",
+    "No Hindi ASR or TTS",
+    "No clinical validation"
+  ]
+}

@@ -1,0 +1,9 @@
+# Isolated Linux x86_64 / Python 3.12 baseline. Not installed in Windows .venv.
+# Install CPU torch from its official CPU index first (see translation guide).
+# Real pinned IndicTrans2 inference and Flask integration passed on 2026-11-22.
+# Full installed versions: model-cpu-py312.lock.txt; see docs/BASELINE_RESULTS.md.
+torch==2.6.0
+transformers==4.51.3
+IndicTransToolkit==1.1.1
+numpy==2.2.6
+sentencepiece==0.2.1

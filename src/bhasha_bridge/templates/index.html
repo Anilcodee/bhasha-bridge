@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bhasha Bridge | Local interpretation research</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">ASHA communication research</p>
+      <h1>Bhasha Bridge</h1>
+      <p class="intro">Hindi <span aria-hidden="true">&harr;</span> Kannada interpretation,
+        with English clinical code-mixing.</p>
+      <aside role="status">
+        {% if speech_configured %}
+        <strong>Kannada speech to Hindi text research prototype.</strong>
+        <p>Use a short fictional, consented recording or licensed public WAV. Confirm the Kannada transcript before translation, then review the Hindi text. No spoken output or clinical validation.</p>
+        {% elif translation_configured %}
+        <strong>Text translation baseline. Speech controls remain unavailable.</strong>
+        <p>Enter a short fictional utterance and review the translated text. Medical terms,
+          numbers and negation require human verification. No microphone audio is captured.</p>
+        {% else %}
+        <strong>Scaffold only. Speech and translation are unavailable.</strong>
+        <p>The planned workflow will show recognized and translated text for confirmation
+          before spoken output. No microphone audio is captured by this page.</p>
+        {% endif %}
+      </aside>
+      <section aria-labelledby="planned-turn">
+        <h2 id="planned-turn">{{ 'Text translation' if translation_configured else 'Planned conversation turn' }}</h2>
+        <fieldset {% if not translation_configured %}disabled{% endif %} aria-describedby="planned-note">
+          <legend>{{ 'Hindi / Kannada baseline' if translation_configured else 'Interpretation controls (not implemented)' }}</legend>
+          <label for="direction">Direction</label>
+          <select id="direction" name="direction">
+            <option value="hi-kn">Hindi to Kannada</option>
+            <option value="kn-hi">Kannada to Hindi</option>
+          </select>
+          {% if translation_configured %}
+          <label for="mode">Translation mode</label>
+          <select id="mode"><option value="baseline">Baseline (unmodified)</option><option value="glossary">Glossary assistance (provisional experiment)</option></select>
+          {% endif %}
+          <label for="recognized">{{ 'Source text' if translation_configured else 'Recognized text' }}</label>
+          <textarea id="recognized" rows="2" maxlength="2000" placeholder="{{ 'Enter a short utterance.' if translation_configured else 'Recognized speech will appear here.' }}"></textarea>
+          <label for="translated">Translated text</label>
+          <textarea id="translated" rows="2" readonly placeholder="Translation will appear here for review."></textarea>
+          <div class="actions">
+            {% if translation_configured %}<button id="translate-button" type="button">Translate text</button>{% endif %}
+            {% if not speech_configured %}<button type="button" disabled>Record turn</button>
+            <button type="button" disabled>Confirm text</button>{% endif %}
+            <button type="button" disabled>Play translation</button>
+          </div>
+        </fieldset>
+        <p id="planned-note">{{ 'The first text request loads IndicTrans2. Text translation works independently of speech. Playback is not implemented.' if translation_configured else 'All controls are inactive in this initial scaffold.' }}</p>
+        {% if translation_configured %}<p id="translation-status" role="status" aria-live="polite"></p>
+        <ul id="clinical-warnings" aria-label="Heuristic consistency warnings"></ul>
+        <details><summary>Matched provisional glossary terms</summary><p id="matched-terms"></p></details>
+        <label><input type="checkbox" id="human-reviewed" disabled> I reviewed this text (local indicator only; not clinical validation)</label>{% endif %}
+      </section>
+      {% if speech_configured %}
+      <section id="speech-section" aria-labelledby="speech-title">
+        <h2 id="speech-title">Kannada speech → Hindi text</h2>
+        <p>Short complete turns, preferably 5–10 seconds (maximum 30). This is not streaming recognition. Microphone audio stays in memory; it is not automatically saved. Audio is released after processing. Save an agreed research WAV before choosing Transcribe.</p>
+        <fieldset>
+          <legend>1. Record or choose a WAV</legend>
+          <label for="audio-kind">Audio permission basis</label>
+          <select id="audio-kind"><option value="fictional-consented">Fictional scenario, speaker consent obtained</option><option value="licensed-public">Appropriately licensed public recording (for example, FLEURS)</option></select>
+          <label><input id="audio-permission" type="checkbox"> I have the appropriate permission. This contains no real patient information.</label>
+          <div class="actions"><button id="record-start" type="button">Record Kannada speech</button><button id="record-stop" type="button" disabled>Stop recording</button></div>
+          <label for="speech-wav">Or upload an integer PCM WAV</label>
+          <input id="speech-wav" type="file" accept=".wav,audio/wav,audio/x-wav">
+          <p id="recording-state" role="status" aria-live="polite">No audio selected.</p>
+          <audio id="speech-preview" controls hidden aria-label="Preview selected audio"></audio>
+          <a id="save-recording" hidden download="fictional-kannada.wav">Save WAV explicitly (optional)</a>
+          <div class="actions"><button id="speech-discard" type="button" disabled>Discard turn and audio</button><button id="speech-transcribe" type="button" disabled>Transcribe Kannada audio</button></div>
+        </fieldset>
+        <fieldset>
+          <legend>2. Check and confirm the Kannada transcript</legend>
+          <details><summary>Original ASR output (unverified)</summary><pre id="asr-original" lang="kn"></pre></details>
+          <label for="speech-transcript">Kannada transcript — correct recognition errors</label>
+          <textarea id="speech-transcript" lang="kn" rows="3" maxlength="2000" disabled></textarea>
+          <label for="speech-mode">Translation mode</label>
+          <select id="speech-mode"><option value="baseline">Baseline (unmodified)</option><option value="glossary">Glossary assistance (provisional experiment)</option></select>
+          <button id="speech-confirm" type="button" disabled>Confirm Kannada transcript and translate to Hindi</button>
+        </fieldset>
+        <fieldset>
+          <legend>3. Review the Hindi text</legend>
+          <label for="speech-translation">Hindi text — review and correct before communication</label>
+          <textarea id="speech-translation" lang="hi" rows="3" maxlength="4000" disabled></textarea>
+          <details><summary>Original model translation (unverified)</summary><pre id="speech-model-translation" lang="hi"></pre></details>
+          <ul id="speech-warnings" aria-label="Speech translation heuristic warnings"></ul>
+          <p id="speech-matches"></p>
+          <p>Warnings refer to the original generated translation. Manual edits require your own review. No warnings does not establish clinical safety.</p>
+          <button id="speech-review" type="button" disabled>Mark this Hindi text as reviewed by me</button>
+        </fieldset>
+        <p id="speech-status" role="status" aria-live="polite">Ready for a local audio turn. Both models load lazily on first use.</p>
+      </section>
+      {% endif %}
+      <footer>Planned as a communication aid. Outputs require human review; clinical validation
+        has not been performed.</footer>
+    </main>
+    {% if translation_configured %}<script src="{{ url_for('static', filename='translation.js') }}" defer></script>{% endif %}
+    {% if speech_configured %}<script src="{{ url_for('static', filename='speech.js') }}" defer></script>{% endif %}
+  </body>
+</html>

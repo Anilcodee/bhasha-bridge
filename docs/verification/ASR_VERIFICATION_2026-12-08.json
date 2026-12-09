@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-08",
+  "checks": {
+    "windows_unit": {
+      "passed": 71,
+      "log_sha256": "e5ede90d28bae7ffccf8a551f234f59db7ba189d6cf77dbdac043e3a2d70c818"
+    },
+    "asr_unit": {
+      "passed": 71,
+      "log_sha256": "30ca38bc64daf2342c836780115abade3f728becbb1b92d615cc4474e27435ec"
+    },
+    "translation_unit": {
+      "passed": 71,
+      "log_sha256": "af461da7de8d601c2a788a72b60b7b75675f22802d35f5b1a112415092dc25dc"
+    },
+    "real_asr": {
+      "passed": 2,
+      "log_sha256": "22814ac10e98a032dbf87cfd3cedf0d2c4fab746ed51307b2ff90debfdba609a"
+    },
+    "real_translation": {
+      "passed": 4,
+      "log_sha256": "59e877cb83a7dec2200788da0f50e67d9ccf8ee1c3c3f145a7052249178a11a5"
+    }
+  },
+  "cli": {
+    "actual_transcript": " ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ ಗ್ಯಾಪ್ ಕೋರ್ಸ್ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+    "metadata": {
+      "load_seconds": 20.655739911999945,
+      "inference_seconds": 0.949856834000002,
+      "audio_seconds": 11.7,
+      "language": "kn",
+      "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+      "decoder": "ctc",
+      "device": "cpu"
+    },
+    "matches_evaluation_clip": "fleurs-kn-dev-1519"
+  },
+  "compatibility": {
+    "resolved_error": "PyArrow 26.0.1 ImportError: requires NumPy 2.0 or newer, found 1.26.4",
+    "resolution": "Pin PyArrow 16.1.0 in ASR only",
+    "nemo_import": "passed",
+    "real_cpu_ctc_restore": "passed",
+    "vendor_or_weight_patches": false
+  },
+  "preserved_artifact_hashes": {
+    "data/evaluation/stage2.v1.json": "49618f8af2825f87389ac56166475f22413a71ab7a2b4d63320a094c23627ead",
+    "docs/verification/STAGE2_PAIRED_2026-11-22.json": "0125cb340c53a1a53e06d59dd8b37e59f53d6b68a8a738ef229d900db1d3c8e5",
+    "docs/review/stage25/translation_review.csv": "d9f58697999ea5f186372fcad448f3d9fb5c14a977bcf322f4a68ace3a613acc",
+    "src/bhasha_bridge/glossary/medical.v1.json": "520879769c9796556ca4d5b583ada1b64de9877b4a62b950972cf34f1ae6bc64"
+  },
+  "evaluation_sha256": "07d903950ec0cc9a182afba53edd2b8d8172c95388b2b169ba0b2dafd642fb8a",
+  "limitations": [
+    "Three general-domain development clips only",
+    "Publisher references, no independent native or clinical adjudication",
+    "No Hindi ASR, microphone, Flask audio route or TTS"
+  ]
+}

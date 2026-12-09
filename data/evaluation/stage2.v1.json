@@ -1,0 +1,752 @@
+{
+  "version": "1.0.0",
+  "split": "frozen_synthetic_diagnostic",
+  "provenance": "AI-authored synthetic examples, not real patient data; no gold references; native/clinical review pending",
+  "education_source": "https://www.cdc.gov/antibiotic-use/about/index.html (English educational idea only; does not verify these translations)",
+  "cases": [
+    {
+      "id": "hi_01",
+      "source": "hi",
+      "target": "kn",
+      "text": "मुझे डॉक्टर से बात करनी है।",
+      "reference_translation": null,
+      "concepts": [
+        "doctor"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "doctor"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "conversation"
+    },
+    {
+      "id": "kn_01",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನಾನು ವೈದ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಬೇಕು.",
+      "reference_translation": null,
+      "concepts": [
+        "doctor"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "doctor"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "conversation"
+    },
+    {
+      "id": "hi_02",
+      "source": "hi",
+      "target": "kn",
+      "text": "अगली जांच कब है?",
+      "reference_translation": null,
+      "concepts": [
+        "follow_up"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "follow_up"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "conversation"
+    },
+    {
+      "id": "kn_02",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಮುಂದಿನ ಮರುಪರಿಶೀಲನೆ ಯಾವಾಗ?",
+      "reference_translation": null,
+      "concepts": [
+        "follow_up"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "follow_up"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "conversation"
+    },
+    {
+      "id": "hi_03",
+      "source": "hi",
+      "target": "kn",
+      "text": "मुझे आज fever और cough है।",
+      "reference_translation": null,
+      "concepts": [
+        "fever",
+        "cough"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "fever",
+          "cough"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "symptom"
+    },
+    {
+      "id": "kn_03",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನಗೆ ಇಂದು fever ಮತ್ತು cough ಇದೆ.",
+      "reference_translation": null,
+      "concepts": [
+        "fever",
+        "cough"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "fever",
+          "cough"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "symptom"
+    },
+    {
+      "id": "hi_04",
+      "source": "hi",
+      "target": "kn",
+      "text": "मुझे headache है लेकिन बुखार नहीं है।",
+      "reference_translation": null,
+      "concepts": [
+        "headache",
+        "fever"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "headache",
+          "fever"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "symptom"
+    },
+    {
+      "id": "kn_04",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನಗೆ headache ಇದೆ ಆದರೆ ಜ್ವರ ಇಲ್ಲ.",
+      "reference_translation": null,
+      "concepts": [
+        "headache",
+        "fever"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "headache",
+          "fever"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "symptom"
+    },
+    {
+      "id": "hi_05",
+      "source": "hi",
+      "target": "kn",
+      "text": "पेट दर्द 3 दिन से है।",
+      "reference_translation": null,
+      "concepts": [
+        "stomach_pain"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "stomach_pain"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "symptom"
+    },
+    {
+      "id": "kn_05",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಹೊಟ್ಟೆ ನೋವು 3 ದಿನಗಳಿಂದ ಇದೆ.",
+      "reference_translation": null,
+      "concepts": [
+        "stomach_pain"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "stomach_pain"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "symptom"
+    },
+    {
+      "id": "hi_06",
+      "source": "hi",
+      "target": "kn",
+      "text": "कल रात vomiting हुई थी।",
+      "reference_translation": null,
+      "concepts": [
+        "vomiting"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "vomiting"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "symptom"
+    },
+    {
+      "id": "kn_06",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನಿನ್ನೆ ರಾತ್ರಿ vomiting ಆಗಿತ್ತು.",
+      "reference_translation": null,
+      "concepts": [
+        "vomiting"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "vomiting"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "symptom"
+    },
+    {
+      "id": "hi_07",
+      "source": "hi",
+      "target": "kn",
+      "text": "मैं paracetamol 500 mg लेता हूँ।",
+      "reference_translation": null,
+      "concepts": [
+        "paracetamol"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "paracetamol"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "medication"
+    },
+    {
+      "id": "kn_07",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನಾನು paracetamol 500 mg ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+      "reference_translation": null,
+      "concepts": [
+        "paracetamol"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "paracetamol"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "medication"
+    },
+    {
+      "id": "hi_08",
+      "source": "hi",
+      "target": "kn",
+      "text": "मेरी दवा का नाम metformin है।",
+      "reference_translation": null,
+      "concepts": [
+        "medicine",
+        "metformin"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "medicine",
+          "metformin"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "medication"
+    },
+    {
+      "id": "kn_08",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನ್ನ ಔಷಧದ ಹೆಸರು metformin.",
+      "reference_translation": null,
+      "concepts": [
+        "medicine",
+        "metformin"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "medicine",
+          "metformin"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "medication"
+    },
+    {
+      "id": "hi_09",
+      "source": "hi",
+      "target": "kn",
+      "text": "क्या यह amoxicillin है?",
+      "reference_translation": null,
+      "concepts": [
+        "amoxicillin"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "amoxicillin"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "medication"
+    },
+    {
+      "id": "kn_09",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಇದು amoxicillin ಆಗಿದೆಯೇ?",
+      "reference_translation": null,
+      "concepts": [
+        "amoxicillin"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "amoxicillin"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "medication"
+    },
+    {
+      "id": "hi_10",
+      "source": "hi",
+      "target": "kn",
+      "text": "खाने के बाद 1 tablet दिन में 2 बार लें।",
+      "reference_translation": null,
+      "concepts": [
+        "tablet"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "tablet"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "dosage"
+    },
+    {
+      "id": "kn_10",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಊಟದ ನಂತರ 1 tablet ದಿನಕ್ಕೆ 2 ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "reference_translation": null,
+      "concepts": [
+        "tablet"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "tablet"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "dosage"
+    },
+    {
+      "id": "hi_11",
+      "source": "hi",
+      "target": "kn",
+      "text": "बोतल पर 5 ml लिखा है।",
+      "reference_translation": null,
+      "concepts": [],
+      "expected_critical_information": {
+        "concepts": [],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "dosage"
+    },
+    {
+      "id": "kn_11",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಬಾಟಲಿಯ ಮೇಲೆ 5 ml ಎಂದು ಬರೆದಿದೆ.",
+      "reference_translation": null,
+      "concepts": [],
+      "expected_critical_information": {
+        "concepts": [],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "dosage"
+    },
+    {
+      "id": "hi_12",
+      "source": "hi",
+      "target": "kn",
+      "text": "मुझे penicillin से allergy है।",
+      "reference_translation": null,
+      "concepts": [
+        "penicillin",
+        "allergy"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "penicillin",
+          "allergy"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "allergy"
+    },
+    {
+      "id": "kn_12",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನಗೆ penicillin allergy ಇದೆ.",
+      "reference_translation": null,
+      "concepts": [
+        "penicillin",
+        "allergy"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "penicillin",
+          "allergy"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "allergy"
+    },
+    {
+      "id": "hi_13",
+      "source": "hi",
+      "target": "kn",
+      "text": "मुझे इस दवा से allergy नहीं है।",
+      "reference_translation": null,
+      "concepts": [
+        "medicine",
+        "allergy"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "medicine",
+          "allergy"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "allergy"
+    },
+    {
+      "id": "kn_13",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನಗೆ ಈ ಔಷಧದಿಂದ allergy ಇಲ್ಲ.",
+      "reference_translation": null,
+      "concepts": [
+        "medicine",
+        "allergy"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "medicine",
+          "allergy"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "allergy"
+    },
+    {
+      "id": "hi_14",
+      "source": "hi",
+      "target": "kn",
+      "text": "दवा मत बदलें।",
+      "reference_translation": null,
+      "concepts": [
+        "medicine"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "medicine"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "negation"
+    },
+    {
+      "id": "kn_14",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಔಷಧವನ್ನು ಬದಲಾಯಿಸಬೇಡಿ.",
+      "reference_translation": null,
+      "concepts": [
+        "medicine"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "medicine"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "negation"
+    },
+    {
+      "id": "hi_15",
+      "source": "hi",
+      "target": "kn",
+      "text": "मेरा blood pressure 120/80 mmHg है।",
+      "reference_translation": null,
+      "concepts": [
+        "blood_pressure"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "blood_pressure"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "measurement"
+    },
+    {
+      "id": "kn_15",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನ್ನ blood pressure 120/80 mmHg ಇದೆ.",
+      "reference_translation": null,
+      "concepts": [
+        "blood_pressure"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "blood_pressure"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "measurement"
+    },
+    {
+      "id": "hi_16",
+      "source": "hi",
+      "target": "kn",
+      "text": "कल blood test और urine test है।",
+      "reference_translation": null,
+      "concepts": [
+        "blood_test",
+        "urine_test"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "blood_test",
+          "urine_test"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "test"
+    },
+    {
+      "id": "kn_16",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನಾಳೆ blood test ಮತ್ತು urine test ಇದೆ.",
+      "reference_translation": null,
+      "concepts": [
+        "blood_test",
+        "urine_test"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "blood_test",
+          "urine_test"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "test"
+    },
+    {
+      "id": "hi_17",
+      "source": "hi",
+      "target": "kn",
+      "text": "मुझे diabetes है और insulin लेता हूँ।",
+      "reference_translation": null,
+      "concepts": [
+        "diabetes",
+        "insulin"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "diabetes",
+          "insulin"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "condition"
+    },
+    {
+      "id": "kn_17",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನಗೆ diabetes ಇದೆ ಮತ್ತು insulin ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+      "reference_translation": null,
+      "concepts": [
+        "diabetes",
+        "insulin"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "diabetes",
+          "insulin"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "condition"
+    },
+    {
+      "id": "hi_18",
+      "source": "hi",
+      "target": "kn",
+      "text": "जांच की तारीख 25/11/2026 है।",
+      "reference_translation": null,
+      "concepts": [],
+      "expected_critical_information": {
+        "concepts": [],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "date_frequency"
+    },
+    {
+      "id": "kn_18",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಪರೀಕ್ಷೆಯ ದಿನಾಂಕ 25/11/2026 ಆಗಿದೆ.",
+      "reference_translation": null,
+      "concepts": [],
+      "expected_critical_information": {
+        "concepts": [],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "date_frequency"
+    },
+    {
+      "id": "hi_19",
+      "source": "hi",
+      "target": "kn",
+      "text": "antibiotics वायरस पर काम नहीं करते।",
+      "reference_translation": null,
+      "concepts": [
+        "antibiotic",
+        "viral"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "antibiotic",
+          "viral"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "antibiotic_education"
+    },
+    {
+      "id": "kn_19",
+      "source": "kn",
+      "target": "hi",
+      "text": "antibiotics ವೈರಸ್ ಮೇಲೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.",
+      "reference_translation": null,
+      "concepts": [
+        "antibiotic",
+        "viral"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "antibiotic",
+          "viral"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "antibiotic_education"
+    },
+    {
+      "id": "hi_20",
+      "source": "hi",
+      "target": "kn",
+      "text": "antibiotic resistance के बारे में डॉक्टर से पूछें।",
+      "reference_translation": null,
+      "concepts": [
+        "antibiotic",
+        "resistance",
+        "doctor"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "antibiotic",
+          "resistance",
+          "doctor"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "amr_education"
+    },
+    {
+      "id": "kn_20",
+      "source": "kn",
+      "target": "hi",
+      "text": "antibiotic resistance ಬಗ್ಗೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ.",
+      "reference_translation": null,
+      "concepts": [
+        "antibiotic",
+        "resistance",
+        "doctor"
+      ],
+      "expected_critical_information": {
+        "concepts": [
+          "antibiotic",
+          "resistance",
+          "doctor"
+        ],
+        "note": "Retain stated quantities/units, polarity and temporal relations; no gold target spans"
+      },
+      "clinical_review_status": "unreviewed_synthetic",
+      "category": "amr_education"
+    }
+  ]
+}

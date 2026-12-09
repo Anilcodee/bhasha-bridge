@@ -1,0 +1,29 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #13333c; background: #f4f8f8; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 780px; margin: 0 auto; padding: 48px 24px; }
+.eyebrow { color: #076b68; font-size: .85rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+h1 { margin: 8px 0; font-size: clamp(2rem, 6vw, 3rem); }
+.intro { font-size: 1.15rem; line-height: 1.6; }
+aside { margin: 28px 0; padding: 20px; background: #e4f1f0; border-left: 4px solid #087e78; }
+aside p { margin-bottom: 0; line-height: 1.6; }
+fieldset { border: 1px solid #bbcdd1; border-radius: 8px; padding: 20px; background: white; }
+legend { padding: 0 8px; }
+label { display: block; margin: 14px 0 6px; font-weight: 600; }
+select, textarea, button { font: inherit; }
+select, textarea { width: 100%; padding: 10px; border: 1px solid #bbcdd1; border-radius: 4px; }
+textarea { resize: vertical; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+button { padding: 10px 14px; border: 1px solid #bbcdd1; border-radius: 4px; }
+#translate-button:not(:disabled) { background: #076b68; color: white; border-color: #076b68; cursor: pointer; }
+#translation-status { line-height: 1.6; }
+#speech-section { margin-top: 40px; }
+#speech-section fieldset { margin: 20px 0; }
+#speech-section button:not(:disabled) { background: #076b68; color: white; cursor: pointer; }
+#speech-section audio { width: 100%; margin: 12px 0; }
+#speech-section pre { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.7; }
+#speech-section p, #speech-status { line-height: 1.6; }
+input[type="checkbox"] { width: 1.1em; height: 1.1em; }
+:focus-visible { outline: 3px solid #087e78; outline-offset: 3px; }
+:disabled { color: #52646a; background: #f1f4f4; opacity: 1; cursor: not-allowed; }
+footer { margin-top: 36px; border-top: 1px solid #bbcdd1; padding-top: 20px; line-height: 1.6; }

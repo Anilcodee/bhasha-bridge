@@ -1,0 +1,11 @@
+{
+  "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+  "revision": "c42a17ebe0c461cb230664c2e46c42f381973a5b",
+  "filename": "indicconformer_stt_kn_hybrid_rnnt_large.nemo",
+  "bytes": 523192320,
+  "sha256": "c3c461b6382097c72164b64e9af4b126f7932d9ff35b0cf9523fc4eb2873c852",
+  "authenticated_access": "permitted",
+  "reused_verified_file": false,
+  "license": "mit",
+  "local_path": "/home/aaditya24004/bhasha-asr-models/kn-c42a17e/indicconformer_stt_kn_hybrid_rnnt_large.nemo"
+}

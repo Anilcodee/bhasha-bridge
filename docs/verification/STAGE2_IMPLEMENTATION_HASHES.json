@@ -1,0 +1,8 @@
+{
+  "src\\bhasha_bridge\\glossary\\__init__.py": "93041f7ba095dd4fad80bff7b2f7b03a4c432218e5326b467346739e97b66c27",
+  "src\\bhasha_bridge\\glossary\\medical.v1.json": "520879769c9796556ca4d5b583ada1b64de9877b4a62b950972cf34f1ae6bc64",
+  "src\\bhasha_bridge\\safeguards.py": "6592bf664527b926a47927f09337831a4ad86a26ec35bd6f96f8d4051fe2e89d",
+  "src\\bhasha_bridge\\pipeline.py": "274ba1b2657cc036ebeafb4110efc4334569f1c01134cd78ada8a91c9da8106c",
+  "scripts\\evaluate_stage2.py": "c3f252658b8bc6414b70f1606553cdb7c7daacd4b746e65778df842fe7ce372b",
+  "data\\evaluation\\stage2.v1.json": "49618f8af2825f87389ac56166475f22413a71ab7a2b4d63320a094c23627ead"
+}

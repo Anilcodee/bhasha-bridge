@@ -1,0 +1,79 @@
+{
+  "model_id": "ai4bharat/indictrans2-indic-indic-dist-320M",
+  "revision": "ffb7582b6d43791f1fb26b2153fc065f2e9ea575",
+  "license": "mit",
+  "retrieved_at_utc": "2026-11-22T10:22:20.707257+00:00",
+  "weights_sha256_verified_against_hub": true,
+  "files": [
+    {
+      "name": "LICENSE",
+      "bytes": 1128,
+      "sha256": "383258420065a19d9fef0daf00d10792d3f8a5ccf783d94a91f5d6755386615b"
+    },
+    {
+      "name": "README.md",
+      "bytes": 4269,
+      "sha256": "f44d79aef343dd7cd4b50670235cff89700b00a2f6e68f3dae3400e497f18d8e"
+    },
+    {
+      "name": "config.json",
+      "bytes": 1382,
+      "sha256": "26b4ea9e28ec600085f3b872506c31e61edac3b0523158806cf61c41332d6323"
+    },
+    {
+      "name": "configuration_indictrans.py",
+      "bytes": 14155,
+      "sha256": "d7e4ce84efacc18981228f5071b00dba6e3bf165f8ea7bcc8ecdada8942e1a52"
+    },
+    {
+      "name": "dict.SRC.json",
+      "bytes": 3391208,
+      "sha256": "3d3b180702520742dec423a5a7f7b4e3dad399d69e40ca7df294a1567884bed5"
+    },
+    {
+      "name": "dict.TGT.json",
+      "bytes": 3390440,
+      "sha256": "f7817850c9e4b99c59fad57d0611c7720f1921f215e6f247cf25d52eff7f1146"
+    },
+    {
+      "name": "generation_config.json",
+      "bytes": 168,
+      "sha256": "8eed3ca41af1a8bcfc433db9444d8967d3fdf500239ad70adda780b701d2f3b2"
+    },
+    {
+      "name": "model.SRC",
+      "bytes": 3256903,
+      "sha256": "ac9257c8e76b8b607705b959cc3d075656ea33032f7a974e467b8941df6e98d4"
+    },
+    {
+      "name": "model.TGT",
+      "bytes": 3256903,
+      "sha256": "ac9257c8e76b8b607705b959cc3d075656ea33032f7a974e467b8941df6e98d4"
+    },
+    {
+      "name": "model.safetensors",
+      "bytes": 1283534352,
+      "sha256": "3d1b4fc8060f43405031d3f5730e760375591cfdb9bc600755b8773229219f86"
+    },
+    {
+      "name": "modeling_indictrans.py",
+      "bytes": 79782,
+      "sha256": "5bfe8befd063b9e2ebf6f0d4f993317df3e250d096f394d8ac48957f64354d6a"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 96,
+      "sha256": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793"
+    },
+    {
+      "name": "tokenization_indictrans.py",
+      "bytes": 8044,
+      "sha256": "35396cf65b9fdc21379f8bc12cd658eec32fbe5de87a25fa5f4df190c5ffc4e3"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 1109,
+      "sha256": "a6bccdb273564be33d9a648af19e89e44b7011716f72c45071b0e93a012f518b"
+    }
+  ]
+}

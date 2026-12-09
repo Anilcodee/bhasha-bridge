@@ -1,0 +1,47 @@
+# Local environments and Python build/cache artifacts
+.venv/
+.venv-model*/
+.venv-py*/
+.cache/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets and local artifacts
+.env
+.env.*
+!.env.example
+instance/
+tmp/
+models/
+checkpoints/
+artifacts/
+data/raw/
+data/processed/
+data/consent/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.webm
+*.m4a
+*.mp4
+*.safetensors
+*.ckpt
+*.nemo
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Editor/OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

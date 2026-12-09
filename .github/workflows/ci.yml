@@ -1,0 +1,36 @@
+name: Scaffold checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scaffold:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12', '3.13', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install lightweight scaffold
+        run: python -m pip install -e .
+      - name: Run model-free checks
+        run: python -m unittest discover -s tests -v
+      - name: Compile Python
+        run: python -m compileall -q src tests scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check model-free recorder behavior
+        run: node --test tests/test_speech_frontend.cjs
+      - name: Check dependencies
+        run: python -m pip check
+      - name: Check whitespace
+        run: git diff --check

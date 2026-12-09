@@ -1,0 +1,31 @@
+{
+  "verification_date": "2026-11-22",
+  "endpoint": "http://127.0.0.1:5055/health",
+  "windows_http_status": 200,
+  "browser": "Windows Codex in-app browser",
+  "observed_hi_kn_input": "मुझे बुखार नहीं है।",
+  "observed_hi_kn_output": "ನನಗೆ ಜ್ವರವಿಲ್ಲ.",
+  "observed_kn_hi_input": "ನನಗೆ ಜ್ವರ ಇಲ್ಲ.",
+  "observed_kn_hi_output": "मुझे बुखार नहीं है।",
+  "first_browser_load_seconds": 12.5,
+  "first_browser_inference_seconds": 1.73,
+  "second_browser_inference_seconds": 2.08,
+  "second_browser_model_reload": false,
+  "health": {
+    "inference_ready": false,
+    "providers": {
+      "asr": "unconfigured",
+      "mt": "ready",
+      "tts": "unconfigured"
+    },
+    "service": "bhasha-bridge",
+    "stage": "text_baseline",
+    "status": "ok",
+    "translation": {
+      "configured": true,
+      "last_error": null,
+      "loaded": true
+    },
+    "translation_ready": true
+  }
+}

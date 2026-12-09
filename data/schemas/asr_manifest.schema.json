@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Actual licensed/consented local ASR references, one language per run",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["id", "language", "wav", "reference", "reference_status", "audio_provenance", "license_or_consent"],
+    "properties": {
+      "id": {"type": "string", "minLength": 1},
+      "language": {"enum": ["hi", "kn"]},
+      "wav": {"type": "string", "minLength": 1},
+      "reference": {"type": "string", "minLength": 1},
+      "reference_status": {"const": "verified"},
+      "audio_provenance": {"type": "string", "minLength": 1},
+      "license_or_consent": {"type": "string", "minLength": 1}
+    }
+  }
+}

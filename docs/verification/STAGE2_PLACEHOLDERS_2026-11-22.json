@@ -1,0 +1,23 @@
+{
+  "public_placeholder_mode_enabled": false,
+  "results": [
+    {
+      "source": "hi",
+      "target": "kn",
+      "input": "मुझे ORS चाहिए।",
+      "protected_input": "मुझे BBTERM0000ZZ चाहिए।",
+      "raw_output": "ನನಗೆ ಬಿ. ಬಿ. ಟಿ. ಆರ್. ಎಂ. 00ZZ ಬೇಕು.",
+      "restoration": "rejected",
+      "error": "Placeholder lost, duplicated or corrupted; translation rejected"
+    },
+    {
+      "source": "kn",
+      "target": "hi",
+      "input": "ನನಗೆ CBC ಪರೀಕ್ಷೆ ಬೇಕು.",
+      "protected_input": "ನನಗೆ BBTERM0000ZZ ಪರೀಕ್ಷೆ ಬೇಕು.",
+      "raw_output": "मुझे बी. बी. टी. आर. एम. 00ZZ परीक्षण की आवश्यकता है।",
+      "restoration": "rejected",
+      "error": "Placeholder lost, duplicated or corrupted; translation rejected"
+    }
+  ]
+}

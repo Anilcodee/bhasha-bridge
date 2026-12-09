@@ -1,0 +1,1763 @@
+{
+  "dataset_sha256": "49618f8af2825f87389ac56166475f22413a71ab7a2b4d63320a094c23627ead",
+  "recorded_results_sha256": "0125cb340c53a1a53e06d59dd8b37e59f53d6b68a8a738ef229d900db1d3c8e5",
+  "checker_version": "2.5.0",
+  "cases": 40,
+  "outputs": 80,
+  "directions": {
+    "hi->kn": 20,
+    "kn->hi": 20
+  },
+  "changed_output_count": 10,
+  "changed_example_ids": [
+    "kn_03",
+    "hi_06",
+    "kn_06",
+    "hi_10",
+    "hi_12",
+    "kn_12",
+    "kn_13",
+    "hi_15",
+    "hi_16",
+    "kn_19"
+  ],
+  "human_reviewed_cases": 0,
+  "human_accuracy": null,
+  "warning_precision": null,
+  "original_warning_counts": {
+    "baseline": {
+      "concept_mismatch": 23,
+      "duration_mismatch": 4,
+      "medication_mismatch": 3,
+      "unit_tablet_mismatch": 1,
+      "unit_ml_mismatch": 2,
+      "negation_mismatch": 3,
+      "quantity_mismatch": 1,
+      "unit_mmhg_mismatch": 2,
+      "frequency_mismatch": 2
+    },
+    "glossary": {
+      "concept_mismatch": 21,
+      "duration_mismatch": 4,
+      "medication_mismatch": 3,
+      "unit_ml_mismatch": 2,
+      "negation_mismatch": 3,
+      "unit_mmhg_mismatch": 2,
+      "frequency_mismatch": 2
+    }
+  },
+  "replayed_warning_counts": {
+    "baseline": {
+      "concept_mismatch": 23,
+      "duration_mismatch": 4,
+      "medication_mismatch": 3,
+      "unit_tablet_mismatch": 1,
+      "unit_ml_mismatch": 2,
+      "quantity_mismatch": 1,
+      "unit_mmhg_mismatch": 2,
+      "unresolved_marker": 1,
+      "frequency_mismatch": 2
+    },
+    "glossary": {
+      "concept_mismatch": 21,
+      "duration_mismatch": 4,
+      "medication_mismatch": 3,
+      "unit_ml_mismatch": 2,
+      "unit_mmhg_mismatch": 2,
+      "frequency_mismatch": 2
+    }
+  },
+  "replay": [
+    {
+      "example_id": "hi_01",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "doctor",
+              "start": 5,
+              "end": 11,
+              "text": "डॉक्टर",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_01",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "doctor",
+              "start": 5,
+              "end": 11,
+              "text": "डॉक्टर",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_01",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "doctor",
+              "start": 5,
+              "end": 11,
+              "text": "डॉक्टर",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_01",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "doctor",
+              "start": 5,
+              "end": 11,
+              "text": "डॉक्टर",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_02",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "duration_mismatch",
+          "message": "Possible omitted or introduced duration expression; verify context and scope.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "start": 3,
+              "end": 6,
+              "text": "ದಿನ"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_02",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "duration_mismatch",
+          "message": "Possible omitted or introduced duration expression; verify context and scope.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "start": 3,
+              "end": 6,
+              "text": "ದಿನ"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_02",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "duration_mismatch",
+          "message": "Possible omitted or introduced duration expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 3,
+              "end": 6,
+              "text": "ದಿನ"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: follow_up. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "follow_up",
+              "start": 7,
+              "end": 18,
+              "text": "ಮರುಪರಿಶೀಲನೆ",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_02",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "duration_mismatch",
+          "message": "Possible omitted or introduced duration expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 3,
+              "end": 6,
+              "text": "ದಿನ"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: follow_up. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "follow_up",
+              "start": 7,
+              "end": 18,
+              "text": "ಮರುಪರಿಶೀಲನೆ",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_03",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_03",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_03",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: cough. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "cough",
+              "start": 22,
+              "end": 27,
+              "text": "cough",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_03",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_04",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_04",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_04",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_04",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_05",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_05",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_05",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_05",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_06",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: vomiting. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "vomiting",
+              "start": 7,
+              "end": 15,
+              "text": "vomiting",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_06",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: vomiting. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "vomiting",
+              "start": 7,
+              "end": 15,
+              "text": "vomiting",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_06",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: vomiting. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "vomiting",
+              "start": 14,
+              "end": 22,
+              "text": "vomiting",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_06",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_07",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_07",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_07",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_07",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_08",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "medicine",
+              "start": 5,
+              "end": 8,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_08",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "medicine",
+              "start": 5,
+              "end": 8,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_08",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "medicine",
+              "start": 5,
+              "end": 8,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_08",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "medicine",
+              "start": 5,
+              "end": 8,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_09",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "medication_mismatch",
+          "message": "Possible omitted/introduced concept: amoxicillin. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "amoxicillin",
+              "start": 8,
+              "end": 19,
+              "text": "amoxicillin",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_09",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "medication_mismatch",
+          "message": "Possible omitted/introduced concept: amoxicillin. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "amoxicillin",
+              "start": 8,
+              "end": 19,
+              "text": "amoxicillin",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_09",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "medication_mismatch",
+          "message": "Possible omitted/introduced concept: amoxicillin. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "amoxicillin",
+              "start": 4,
+              "end": 15,
+              "text": "amoxicillin",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_09",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "medication_mismatch",
+          "message": "Possible omitted/introduced concept: amoxicillin. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "amoxicillin",
+              "start": 4,
+              "end": 15,
+              "text": "amoxicillin",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_10",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "unit_tablet_mismatch",
+          "message": "Possible omitted or introduced unit_tablet expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 14,
+              "end": 20,
+              "text": "tablet"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: tablet. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "tablet",
+              "start": 14,
+              "end": 20,
+              "text": "tablet",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_10",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_10",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_10",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_11",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "unit_ml_mismatch",
+          "message": "Possible omitted or introduced unit_ml expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 10,
+              "end": 12,
+              "text": "ml"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_11",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "unit_ml_mismatch",
+          "message": "Possible omitted or introduced unit_ml expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 10,
+              "end": 12,
+              "text": "ml"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_11",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "unit_ml_mismatch",
+          "message": "Possible omitted or introduced unit_ml expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 14,
+              "end": 16,
+              "text": "ml"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_11",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "unit_ml_mismatch",
+          "message": "Possible omitted or introduced unit_ml expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 14,
+              "end": 16,
+              "text": "ml"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_12",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: allergy. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "allergy",
+              "start": 19,
+              "end": 26,
+              "text": "allergy",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "medication_mismatch",
+          "message": "Possible omitted/introduced concept: penicillin. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "penicillin",
+              "start": 5,
+              "end": 15,
+              "text": "penicillin",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_12",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "medication_mismatch",
+          "message": "Possible omitted/introduced concept: penicillin. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "penicillin",
+              "start": 5,
+              "end": 15,
+              "text": "penicillin",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_12",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_12",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_13",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "medicine",
+              "start": 8,
+              "end": 11,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_13",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "medicine",
+              "start": 8,
+              "end": 11,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_13",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "medicine",
+              "start": 8,
+              "end": 11,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_13",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "medicine",
+              "start": 8,
+              "end": 11,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_14",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "medicine",
+              "start": 0,
+              "end": 3,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_14",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "medicine",
+              "start": 0,
+              "end": 3,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_14",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "medicine",
+              "start": 0,
+              "end": 3,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": [
+        "negation_mismatch"
+      ]
+    },
+    {
+      "example_id": "kn_14",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: medicine. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "medicine",
+              "start": 0,
+              "end": 3,
+              "text": "दवा",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": [
+        "negation_mismatch"
+      ]
+    },
+    {
+      "example_id": "hi_15",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "quantity_mismatch",
+          "message": "Numeric surface values differ; number words or relations may be unsupported.",
+          "source_spans": [
+            {
+              "start": 20,
+              "end": 23,
+              "text": "120",
+              "value": "120"
+            },
+            {
+              "start": 24,
+              "end": 26,
+              "text": "80",
+              "value": "80"
+            }
+          ],
+          "target_spans": [
+            {
+              "start": 26,
+              "end": 27,
+              "text": "1",
+              "value": "1"
+            }
+          ],
+          "requires_human_review": true
+        },
+        {
+          "code": "unit_mmhg_mismatch",
+          "message": "Possible omitted or introduced unit_mmhg expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 27,
+              "end": 31,
+              "text": "mmHg"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "unresolved_marker",
+          "message": "Possible unresolved model/protection marker. Do not infer its intended value.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "start": 18,
+              "end": 28,
+              "text": "<ಐ. ಡಿ. 1>"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [
+        "unresolved_marker"
+      ],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_15",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "unit_mmhg_mismatch",
+          "message": "Possible omitted or introduced unit_mmhg expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 27,
+              "end": 31,
+              "text": "mmHg"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_15",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "unit_mmhg_mismatch",
+          "message": "Possible omitted or introduced unit_mmhg expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 27,
+              "end": 31,
+              "text": "mmHg"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_15",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "unit_mmhg_mismatch",
+          "message": "Possible omitted or introduced unit_mmhg expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 27,
+              "end": 31,
+              "text": "mmHg"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_16",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_16",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: blood_test. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "blood_test",
+              "start": 3,
+              "end": 13,
+              "text": "blood test",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: urine_test. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "urine_test",
+              "start": 17,
+              "end": 27,
+              "text": "urine test",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_16",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: blood_test. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "blood_test",
+              "start": 5,
+              "end": 15,
+              "text": "blood test",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: urine_test. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "urine_test",
+              "start": 22,
+              "end": 32,
+              "text": "urine test",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_16",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: blood_test. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "blood_test",
+              "start": 5,
+              "end": 15,
+              "text": "blood test",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: urine_test. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "urine_test",
+              "start": 22,
+              "end": 32,
+              "text": "urine test",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_17",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: diabetes. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "diabetes",
+              "start": 5,
+              "end": 13,
+              "text": "diabetes",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_17",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: diabetes. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "diabetes",
+              "start": 5,
+              "end": 13,
+              "text": "diabetes",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_17",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_17",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_18",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "duration_mismatch",
+          "message": "Possible omitted or introduced duration expression; verify context and scope.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "start": 7,
+              "end": 10,
+              "text": "ದಿನ"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_18",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "duration_mismatch",
+          "message": "Possible omitted or introduced duration expression; verify context and scope.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "start": 7,
+              "end": 10,
+              "text": "ದಿನ"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_18",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "duration_mismatch",
+          "message": "Possible omitted or introduced duration expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 9,
+              "end": 12,
+              "text": "ದಿನ"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_18",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "duration_mismatch",
+          "message": "Possible omitted or introduced duration expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 9,
+              "end": 12,
+              "text": "ದಿನ"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_19",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: antibiotic. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "antibiotic",
+              "start": 0,
+              "end": 11,
+              "text": "antibiotics",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: viral. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "viral",
+              "start": 12,
+              "end": 17,
+              "text": "वायरस",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": [
+        "negation_mismatch"
+      ]
+    },
+    {
+      "example_id": "hi_19",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: antibiotic. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "antibiotic",
+              "start": 0,
+              "end": 11,
+              "text": "antibiotics",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: viral. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "viral",
+              "start": 12,
+              "end": 17,
+              "text": "वायरस",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": [
+        "negation_mismatch"
+      ]
+    },
+    {
+      "example_id": "kn_19",
+      "mode": "baseline",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": [
+        "negation_mismatch"
+      ]
+    },
+    {
+      "example_id": "kn_19",
+      "mode": "glossary",
+      "warnings": [],
+      "added_codes": [],
+      "removed_codes": [
+        "negation_mismatch"
+      ]
+    },
+    {
+      "example_id": "hi_20",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "frequency_mismatch",
+          "message": "Possible omitted or introduced frequency expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 25,
+              "end": 28,
+              "text": "बार"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: antibiotic. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "antibiotic",
+              "start": 0,
+              "end": 10,
+              "text": "antibiotic",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "doctor",
+              "start": 34,
+              "end": 40,
+              "text": "डॉक्टर",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: resistance. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "resistance",
+              "start": 11,
+              "end": 21,
+              "text": "resistance",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "hi_20",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "frequency_mismatch",
+          "message": "Possible omitted or introduced frequency expression; verify context and scope.",
+          "source_spans": [
+            {
+              "start": 25,
+              "end": 28,
+              "text": "बार"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: antibiotic. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "antibiotic",
+              "start": 0,
+              "end": 10,
+              "text": "antibiotic",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "doctor",
+              "start": 34,
+              "end": 40,
+              "text": "डॉक्टर",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: resistance. Alias coverage is provisional.",
+          "source_spans": [
+            {
+              "concept": "resistance",
+              "start": 11,
+              "end": 21,
+              "text": "resistance",
+              "review_status": "provisional"
+            }
+          ],
+          "target_spans": [],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_20",
+      "mode": "baseline",
+      "warnings": [
+        {
+          "code": "frequency_mismatch",
+          "message": "Possible omitted or introduced frequency expression; verify context and scope.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "start": 24,
+              "end": 27,
+              "text": "बार"
+            }
+          ],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "doctor",
+              "start": 33,
+              "end": 39,
+              "text": "डॉक्टर",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    },
+    {
+      "example_id": "kn_20",
+      "mode": "glossary",
+      "warnings": [
+        {
+          "code": "frequency_mismatch",
+          "message": "Possible omitted or introduced frequency expression; verify context and scope.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "start": 24,
+              "end": 27,
+              "text": "बार"
+            }
+          ],
+          "requires_human_review": true
+        },
+        {
+          "code": "concept_mismatch",
+          "message": "Possible omitted/introduced concept: doctor. Alias coverage is provisional.",
+          "source_spans": [],
+          "target_spans": [
+            {
+              "concept": "doctor",
+              "start": 33,
+              "end": 39,
+              "text": "डॉक्टर",
+              "review_status": "provisional"
+            }
+          ],
+          "requires_human_review": true
+        }
+      ],
+      "added_codes": [],
+      "removed_codes": []
+    }
+  ]
+}

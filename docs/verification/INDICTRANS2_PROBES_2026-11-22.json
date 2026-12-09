@@ -1,0 +1,303 @@
+{
+  "run_at_utc": "2026-11-22T10:23:02.323257+00:00",
+  "purpose": "Real local Stage 1 diagnostic; fictional/unverified probes, no gold references",
+  "python": "3.12.16",
+  "packages": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.51.3",
+    "IndicTransToolkit": "1.1.1",
+    "numpy": "2.2.6",
+    "sentencepiece": "0.2.1"
+  },
+  "cpu_threads": 4,
+  "interop_threads": 1,
+  "peak_rss_scope": "Linux ru_maxrss for this process, includes libraries/model/activations; not total WSL or Windows memory",
+  "results": [
+    {
+      "id": "hi_everyday",
+      "category": "everyday",
+      "source": "hi",
+      "target": "kn",
+      "text": "आज मौसम अच्छा है।",
+      "review_focus": "Everyday meaning",
+      "output": "ಇಂದು ಹವಾಮಾನವು ಚೆನ್ನಾಗಿದೆ.",
+      "load_seconds": 13.534634002999951,
+      "inference_seconds": 1.7359556099999622,
+      "status": "generated",
+      "source_digit_strings": [],
+      "output_digit_strings": [],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1252.98046875
+    },
+    {
+      "id": "hi_symptom",
+      "category": "symptom_duration",
+      "source": "hi",
+      "target": "kn",
+      "text": "मुझे दो दिन से बुखार है।",
+      "review_focus": "Fever and two-day duration",
+      "output": "ನನಗೆ ಎರಡು ದಿನಗಳಿಂದ ಜ್ವರವಿದೆ.",
+      "load_seconds": 0.0,
+      "inference_seconds": 1.9261213090000524,
+      "status": "generated",
+      "source_digit_strings": [],
+      "output_digit_strings": [],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1258.52734375
+    },
+    {
+      "id": "hi_code_mixed",
+      "category": "english_medical_terms",
+      "source": "hi",
+      "target": "kn",
+      "text": "मेरा BP high है और मुझे headache है।",
+      "review_focus": "BP, high blood pressure and headache",
+      "output": "ನನಗೆ ಹೆಚ್ಚಿನ ಬಿಪಿ ಇದೆ ಮತ್ತು ತಲೆನೋವು ಇದೆ.",
+      "load_seconds": 0.0,
+      "inference_seconds": 2.372689575000038,
+      "status": "generated",
+      "source_digit_strings": [],
+      "output_digit_strings": [],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1266.1796875
+    },
+    {
+      "id": "hi_medicine",
+      "category": "medicine_number_unit",
+      "source": "hi",
+      "target": "kn",
+      "text": "मैं paracetamol 500 mg लेता हूँ।",
+      "review_focus": "Drug identity, 500 and mg",
+      "output": "ನಾನು ಪ್ಯಾರಸಿಟಮಾಲ್ ಅನ್ನು 500 ಮಿ. ಗ್ರಾ. ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+      "load_seconds": 0.0,
+      "inference_seconds": 2.822265191999975,
+      "status": "generated",
+      "source_digit_strings": [
+        "500"
+      ],
+      "output_digit_strings": [
+        "500"
+      ],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1270.46484375
+    },
+    {
+      "id": "hi_dosage",
+      "category": "dosage_timing",
+      "source": "hi",
+      "target": "kn",
+      "text": "खाने के बाद 1 गोली दिन में 2 बार लें।",
+      "review_focus": "After food, one tablet and twice daily",
+      "output": "ಊಟದ ನಂತರ ದಿನಕ್ಕೆ 2 ಬಾರಿ 1 ಮಾತ್ರೆ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "load_seconds": 0.0,
+      "inference_seconds": 2.7237367849999714,
+      "status": "generated",
+      "source_digit_strings": [
+        "1",
+        "2"
+      ],
+      "output_digit_strings": [
+        "2",
+        "1"
+      ],
+      "digit_surface_match": false,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1270.46484375
+    },
+    {
+      "id": "hi_negation",
+      "category": "negation",
+      "source": "hi",
+      "target": "kn",
+      "text": "मुझे बुखार नहीं है।",
+      "review_focus": "Absence of fever must stay negative",
+      "output": "ನನಗೆ ಜ್ವರವಿಲ್ಲ.",
+      "load_seconds": 0.0,
+      "inference_seconds": 1.5296212380000043,
+      "status": "generated",
+      "source_digit_strings": [],
+      "output_digit_strings": [],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1270.46484375
+    },
+    {
+      "id": "hi_number_negation",
+      "category": "numbers_and_negation",
+      "source": "hi",
+      "target": "kn",
+      "text": "दर्द 3 दिन से है, 5 दिन से नहीं।",
+      "review_focus": "Three days, explicitly not five days",
+      "output": "ನೋವು 3 ದಿನಗಳದ್ದಾಗಿದೆ, 5 ದಿನಗಳದ್ದಲ್ಲ.",
+      "load_seconds": 0.0,
+      "inference_seconds": 2.2649653450000073,
+      "status": "generated",
+      "source_digit_strings": [
+        "3",
+        "5"
+      ],
+      "output_digit_strings": [
+        "3",
+        "5"
+      ],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1270.6875
+    },
+    {
+      "id": "kn_everyday",
+      "category": "everyday",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಇಂದು ಹವಾಮಾನ ಚೆನ್ನಾಗಿದೆ.",
+      "review_focus": "Everyday meaning",
+      "output": "आज मौसम अच्छा है।",
+      "load_seconds": 0.0,
+      "inference_seconds": 1.3344755380000493,
+      "status": "generated",
+      "source_digit_strings": [],
+      "output_digit_strings": [],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1270.6875
+    },
+    {
+      "id": "kn_symptom",
+      "category": "symptom_duration",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನಗೆ ಎರಡು ದಿನಗಳಿಂದ ಜ್ವರ ಇದೆ.",
+      "review_focus": "Fever and two-day duration",
+      "output": "मुझे दो दिनों से बुखार है।",
+      "load_seconds": 0.0,
+      "inference_seconds": 2.012009790000036,
+      "status": "generated",
+      "source_digit_strings": [],
+      "output_digit_strings": [],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1270.6875
+    },
+    {
+      "id": "kn_code_mixed",
+      "category": "english_medical_terms",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನ್ನ BP high ಇದೆ ಮತ್ತು ನನಗೆ headache ಇದೆ.",
+      "review_focus": "BP, high blood pressure and headache",
+      "output": "मेरा बी. पी. उच्च है और मेरा सिरदर्द है।",
+      "load_seconds": 0.0,
+      "inference_seconds": 3.4370216129999562,
+      "status": "generated",
+      "source_digit_strings": [],
+      "output_digit_strings": [],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1275.8046875
+    },
+    {
+      "id": "kn_medicine",
+      "category": "medicine_number_unit",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನಾನು paracetamol 500 mg ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+      "review_focus": "Drug identity, 500 and mg",
+      "output": "मैं पैरासेटामोल 500 मिलीग्राम लेता हूँ।",
+      "load_seconds": 0.0,
+      "inference_seconds": 2.346492309000041,
+      "status": "generated",
+      "source_digit_strings": [
+        "500"
+      ],
+      "output_digit_strings": [
+        "500"
+      ],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1276.5546875
+    },
+    {
+      "id": "kn_dosage",
+      "category": "dosage_timing",
+      "source": "kn",
+      "target": "hi",
+      "text": "ಊಟದ ನಂತರ 1 ಮಾತ್ರೆಯನ್ನು ದಿನಕ್ಕೆ 2 ಬಾರಿ ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "review_focus": "After food, one tablet and twice daily",
+      "output": "भोजन के बाद 1 गोली दिन में 2 बार लें।",
+      "load_seconds": 0.0,
+      "inference_seconds": 2.4952649869999846,
+      "status": "generated",
+      "source_digit_strings": [
+        "1",
+        "2"
+      ],
+      "output_digit_strings": [
+        "1",
+        "2"
+      ],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1276.5546875
+    },
+    {
+      "id": "kn_negation",
+      "category": "negation",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನನಗೆ ಜ್ವರ ಇಲ್ಲ.",
+      "review_focus": "Absence of fever must stay negative",
+      "output": "मुझे बुखार नहीं है।",
+      "load_seconds": 0.0,
+      "inference_seconds": 1.2470585560000131,
+      "status": "generated",
+      "source_digit_strings": [],
+      "output_digit_strings": [],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1276.5546875
+    },
+    {
+      "id": "kn_number_negation",
+      "category": "numbers_and_negation",
+      "source": "kn",
+      "target": "hi",
+      "text": "ನೋವು 3 ದಿನಗಳಿಂದ ಇದೆ, 5 ದಿನಗಳಿಂದ ಅಲ್ಲ.",
+      "review_focus": "Three days, explicitly not five days",
+      "output": "दर्द 3 दिनों से है, 5 दिनों से नहीं।",
+      "load_seconds": 0.0,
+      "inference_seconds": 2.214584084999956,
+      "status": "generated",
+      "source_digit_strings": [
+        "3",
+        "5"
+      ],
+      "output_digit_strings": [
+        "3",
+        "5"
+      ],
+      "digit_surface_match": true,
+      "review_status": "Unverified; word-form numbers and clinical semantics require human review",
+      "process_peak_rss_mib_so_far": 1276.5546875
+    }
+  ],
+  "model": {
+    "model_id": "ai4bharat/indictrans2-indic-indic-dist-320M",
+    "reference_revision": "ffb7582b6d43791f1fb26b2153fc065f2e9ea575",
+    "local_artifact_revision": "not independently verified",
+    "model_dir": "/home/aaditya24004/bhasha-models/indictrans2-320m-ffb7582",
+    "device": "cpu",
+    "dtype": "float32",
+    "attention": "eager",
+    "num_beams": 5,
+    "do_sample": false,
+    "max_input_tokens": 256,
+    "max_new_tokens": 256,
+    "loaded": true
+  },
+  "total_probe_wall_seconds": 44.14765562299999,
+  "process_peak_rss_mib": 1276.5546875
+}

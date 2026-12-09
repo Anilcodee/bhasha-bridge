@@ -1,0 +1,17 @@
+{
+  "stage2_results_sha256": "0125cb340c53a1a53e06d59dd8b37e59f53d6b68a8a738ef229d900db1d3c8e5",
+  "dataset_sha256": "49618f8af2825f87389ac56166475f22413a71ab7a2b4d63320a094c23627ead",
+  "checker_version": "2.5.0",
+  "model_free_windows_tests": 58,
+  "model_free_wsl_tests": 58,
+  "real_model_integration_tests": 4,
+  "reviewed_cases": 0,
+  "files": {
+    "src\\bhasha_bridge\\safeguards.py": "9b1c71e977bb50279fa1efef07eac16e5f1c668a07fb9198de18849b1cf45265",
+    "src\\bhasha_bridge\\pipeline.py": "175c01b32cb3d78b34b11bc8ad372d6b66c5590db06322fd0fbfcfa5e38c15ae",
+    "src\\bhasha_bridge\\evaluation\\review.py": "b2e9ee0fd9c30bfe8ab52bf24726475de9fea9e915316546969f1584c059f011",
+    "scripts\\prepare_stage25_review.py": "1a332050a137b9c4d49310597de83241008f58e18f2e3063bb6d68b92e1eb2d1",
+    "docs\\review\\stage25\\translation_review.csv": "d9f58697999ea5f186372fcad448f3d9fb5c14a977bcf322f4a68ace3a613acc",
+    "docs\\review\\stage25\\analysis_summary.json": "db4b567aee4db038e28ad80193733bba993c0af97859ce939538d524373a4325"
+  }
+}

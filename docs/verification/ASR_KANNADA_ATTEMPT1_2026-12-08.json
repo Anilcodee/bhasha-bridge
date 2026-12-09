@@ -1,0 +1,124 @@
+{
+  "status": "real_inference_completed",
+  "language": "kn",
+  "checkpoint": "/home/aaditya24004/bhasha-asr-models/kn-c42a17e/indicconformer_stt_kn_hybrid_rnnt_large.nemo",
+  "results": [
+    {
+      "id": "fleurs-kn-dev-1512",
+      "reference": "ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಫರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಫರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+      "recognized": {
+        "text": " ಈ ಹೊಸ ವಾತಾವರಣವು ವಿಭಿನ್ನ ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ವಿಭಿನ್ನ ಪ್ರತಿಸ್ಪರ್ಧಿಗಳನ್ನು ಹೊಂದಿದೆ ಹೀಗಾಗಿ ಈ ಹಿಂದೆ ಅಗತ್ಯವಿದ್ದುದಕ್ಕಿಂತ ಸುಸ್ಥಿರ ಪ್ರತಿಸ್ಪರ್ಧಿಯಾಗಲು ಹೊಸ ಜನಸಂಖ್ಯೆಗೆ ವಿಭಿನ್ನ ವೈಶಿಷ್ಟ್ಯಗಳು ಅಥವಾ ಅಳವಡಿಕೆಗಳು ಅಗತ್ಯವಿವೆ",
+        "load_seconds": 22.882095561999904,
+        "inference_seconds": 2.221994999000003,
+        "audio_seconds": 23.58
+      },
+      "errors": {
+        "wer": 0.09090909090909091,
+        "cer": 0.011299435028248588,
+        "word_errors": 2,
+        "reference_words": 22,
+        "character_errors": 2,
+        "reference_characters": 177,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "turn_wall_seconds": 25.451096208999957,
+      "provenance": {
+        "audio_provenance": "https://storage.googleapis.com/xtreme_translations/FLEURS102/kn_in.tar.gz#kn_in/audio/dev/5295147486411257941.wav",
+        "license_or_consent": "Google FLEURS, CC BY 4.0; https://huggingface.co/datasets/google/fleurs",
+        "reference_verification": "Exact publisher TSV transcription; no independent native/clinical adjudication",
+        "sha256": "b377d6e962568f9d8b74ec154d3b677988e3c369bdde4060c9085dc762684423",
+        "preparation": "float32 to PCM16: round(clip(x,-1,1)*32767); mono 16000 Hz unchanged"
+      },
+      "critical_information_review": "pending; no clinical metric inferred from edit rates"
+    },
+    {
+      "id": "fleurs-kn-dev-1601",
+      "reference": "ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಬಲಿ ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+      "recognized": {
+        "text": " ನೆಲದ ಮೇಲೆ ಇರುವಲ್ಲಿಂದಲೇ ವಾಸನೆಯಿಂದಲೇ ತಿನ್ನುವುದಕ್ಕಾಗಿ ಪ್ರಾಣಿಗಳನ್ನು ಚಿರತೆಗಳು ಹಿಂಬಾಲಿಸುತ್ತವೆ ಮತ್ತು ಕಂಡುಕೊಳ್ಳುತ್ತವೆ ಎಂದು ವಿಜ್ಞಾನಿಗಳು ಚಿಂತಿಸಿದ್ದಾರೆ",
+        "load_seconds": 0.0,
+        "inference_seconds": 0.9985806650000768,
+        "audio_seconds": 12.78
+      },
+      "errors": {
+        "wer": 0.07142857142857142,
+        "cer": 0.022900763358778626,
+        "word_errors": 1,
+        "reference_words": 14,
+        "character_errors": 3,
+        "reference_characters": 131,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "turn_wall_seconds": 1.1883713849999822,
+      "provenance": {
+        "audio_provenance": "https://storage.googleapis.com/xtreme_translations/FLEURS102/kn_in.tar.gz#kn_in/audio/dev/14120288387907201343.wav",
+        "license_or_consent": "Google FLEURS, CC BY 4.0; https://huggingface.co/datasets/google/fleurs",
+        "reference_verification": "Exact publisher TSV transcription; no independent native/clinical adjudication",
+        "sha256": "88e5518bc150cb3dabb687fdbd4e446e228b033dad7877d0ed83d10866bd0e1d",
+        "preparation": "float32 to PCM16: round(clip(x,-1,1)*32767); mono 16000 Hz unchanged"
+      },
+      "critical_information_review": "pending; no clinical metric inferred from edit rates"
+    },
+    {
+      "id": "fleurs-kn-dev-1519",
+      "reference": "ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ-ಗ್ಯಾಪ್ ಕೋರ್ಸ್‌ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+      "recognized": {
+        "text": " ಅನೇಕ ಸಂದರ್ಭಗಳಲ್ಲಿ ವಿದೇಶದಲ್ಲಿ ಒಂದು ವರ್ಷ ಗ್ಯಾಪ್ ಕೋರ್ಸ್ಗೆ ಸೇರ್ಪಡೆಗೊಳ್ಳುವುದರಿಂದ ನಿಮ್ಮ ತಾಯ್ನಾಡಿನಲ್ಲಿ ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಮರಳುವ ಅವಕಾಶಗಳನ್ನು ಹೆಚ್ಚಿಸಬಹುದು",
+        "load_seconds": 0.0,
+        "inference_seconds": 0.8580323280000357,
+        "audio_seconds": 11.7
+      },
+      "errors": {
+        "wer": 0.21428571428571427,
+        "cer": 0.015267175572519083,
+        "word_errors": 3,
+        "reference_words": 14,
+        "character_errors": 2,
+        "reference_characters": 131,
+        "normalization": "NFC + casefold + whitespace collapse; CER excludes whitespace; punctuation and combining marks retained"
+      },
+      "turn_wall_seconds": 1.027044180999951,
+      "provenance": {
+        "audio_provenance": "https://storage.googleapis.com/xtreme_translations/FLEURS102/kn_in.tar.gz#kn_in/audio/dev/8405789206067583686.wav",
+        "license_or_consent": "Google FLEURS, CC BY 4.0; https://huggingface.co/datasets/google/fleurs",
+        "reference_verification": "Exact publisher TSV transcription; no independent native/clinical adjudication",
+        "sha256": "91a8df85273977f03b50ed3dd8921c56c4b715a8604fa9c8ccb47e1aa7b6e987",
+        "preparation": "float32 to PCM16: round(clip(x,-1,1)*32767); mono 16000 Hz unchanged"
+      },
+      "critical_information_review": "pending; no clinical metric inferred from edit rates"
+    }
+  ],
+  "model_id": "ai4bharat/indicconformer_stt_kn_hybrid_ctc_rnnt_large",
+  "model_revision": "c42a17ebe0c461cb230664c2e46c42f381973a5b",
+  "decoder": "ctc",
+  "device": "cpu",
+  "python": "3.12.16",
+  "environment": {
+    "OMP_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "versions": {
+    "torch": "2.6.0+cpu",
+    "torchaudio": "2.6.0+cpu",
+    "nemo_toolkit": "1.23.0rc0",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1"
+  },
+  "manifest_sha256": "96c0e85418e15ea094e5127dd1af93983ab8633fb8723f37f8b29bd544e71e8c",
+  "peak_process_rss_mib": 1682.35546875,
+  "memory_scope": "Linux process ru_maxrss, not total WSL/host RAM",
+  "aggregate": {
+    "scored_items": 3,
+    "requested_items": 3,
+    "micro_wer": 0.12,
+    "micro_cer": 0.015945330296127564,
+    "reference_words_scored": 50,
+    "reference_characters_scored": 439,
+    "critical_term_accuracy": null,
+    "negation_retention": null,
+    "numeric_retention": null,
+    "clinical_metrics_reason": "Actual critical-fact reference annotations and review are not supplied"
+  }
+}

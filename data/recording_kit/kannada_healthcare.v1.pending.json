@@ -1,0 +1,392 @@
+{
+  "version": "0.1.0-draft",
+  "planned_recording_date": "2026-12-09",
+  "status": "pending_voluntary_consent_recordings_and_native_reference_review",
+  "provenance": "AI-authored fictional prompt candidates, not patient data, recordings, verified transcripts, medical advice or gold translations",
+  "instructions": "A Kannada speaker must check each prompt before recording. verified_transcript must later reflect the actual recording, not merely copy the draft. Never change status to verified without listening and actual review.",
+  "language": "kn",
+  "target_language": "hi",
+  "speaker_code": null,
+  "speaker_region": null,
+  "private_consent_record_id": null,
+  "consent_status": "not_obtained",
+  "recordings": [
+    {
+      "id": "kn_health_01",
+      "category": "symptom_duration",
+      "draft_reference": "ನನಗೆ ಎರಡು ದಿನಗಳಿಂದ ಜ್ವರ ಇದೆ.",
+      "meaning_for_reviewer": "Fever for two days.",
+      "expected_critical_information": {
+        "concepts": [
+          "fever"
+        ],
+        "duration": "two days",
+        "polarity": "present"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_01",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "symptom_duration"
+    },
+    {
+      "id": "kn_health_02",
+      "category": "multiple_symptoms",
+      "draft_reference": "ನನಗೆ ಕೆಮ್ಮು ಮತ್ತು ಗಂಟಲು ನೋವು ಇದೆ.",
+      "meaning_for_reviewer": "Cough and sore throat are both present.",
+      "expected_critical_information": {
+        "concepts": [
+          "cough",
+          "sore throat"
+        ],
+        "polarity": "both present"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_02",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "multiple_symptoms"
+    },
+    {
+      "id": "kn_health_03",
+      "category": "mixed_negation",
+      "draft_reference": "ನನಗೆ ಹೊಟ್ಟೆ ನೋವು ಇದೆ, ಆದರೆ ವಾಂತಿ ಇಲ್ಲ.",
+      "meaning_for_reviewer": "Abdominal pain is present; vomiting is absent.",
+      "expected_critical_information": {
+        "positive": [
+          "abdominal pain"
+        ],
+        "negated": [
+          "vomiting"
+        ]
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_03",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "mixed_negation"
+    },
+    {
+      "id": "kn_health_04",
+      "category": "symptom_count",
+      "draft_reference": "ಇಂದು ಮೂರು ಬಾರಿ ವಾಂತಿ ಆಯಿತು.",
+      "meaning_for_reviewer": "Vomiting occurred three times today.",
+      "expected_critical_information": {
+        "concepts": [
+          "vomiting"
+        ],
+        "count": 3,
+        "time": "today"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_04",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "symptom_count"
+    },
+    {
+      "id": "kn_health_05",
+      "category": "negation",
+      "draft_reference": "ನನಗೆ ಉಸಿರಾಟದ ತೊಂದರೆ ಇಲ್ಲ.",
+      "meaning_for_reviewer": "Breathing difficulty is absent.",
+      "expected_critical_information": {
+        "negated": [
+          "breathing difficulty"
+        ]
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_05",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "negation"
+    },
+    {
+      "id": "kn_health_06",
+      "category": "mixed_negation",
+      "draft_reference": "ನನಗೆ ಎದೆ ನೋವು ಇಲ್ಲ, ಆದರೆ ತಲೆಸುತ್ತು ಇದೆ.",
+      "meaning_for_reviewer": "Chest pain is absent; dizziness is present.",
+      "expected_critical_information": {
+        "positive": [
+          "dizziness"
+        ],
+        "negated": [
+          "chest pain"
+        ]
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_06",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "mixed_negation"
+    },
+    {
+      "id": "kn_health_07",
+      "category": "allergy_medication_name",
+      "draft_reference": "ನನಗೆ penicillin ಅಲರ್ಜಿ ಇದೆ.",
+      "meaning_for_reviewer": "A fictional speaker reports penicillin allergy.",
+      "expected_critical_information": {
+        "medicine": "penicillin",
+        "allergy": "present"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_07",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "allergy_medication_name"
+    },
+    {
+      "id": "kn_health_08",
+      "category": "allergy_negation",
+      "draft_reference": "ನನಗೆ paracetamol ಅಲರ್ಜಿ ಇಲ್ಲ.",
+      "meaning_for_reviewer": "A fictional speaker denies paracetamol allergy.",
+      "expected_critical_information": {
+        "medicine": "paracetamol",
+        "allergy": "absent"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_08",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "allergy_negation"
+    },
+    {
+      "id": "kn_health_09",
+      "category": "temporal_relation",
+      "draft_reference": "ಹಿಂದಿನ ಔಷಧಿಯ ನಂತರ ಚರ್ಮದಲ್ಲಿ ದದ್ದು ಆಯಿತು.",
+      "meaning_for_reviewer": "A rash occurred after a previous medicine; do not infer a confirmed cause or drug name.",
+      "expected_critical_information": {
+        "concepts": [
+          "rash"
+        ],
+        "time_relation": "after previous medicine",
+        "unspecified": "medicine name and cause"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_09",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "temporal_relation"
+    },
+    {
+      "id": "kn_health_10",
+      "category": "fictional_label_name_quantity",
+      "draft_reference": "ಈ ಕಲ್ಪಿತ ಪಟ್ಟಿಯಲ್ಲಿ paracetamol 500 mg ಎಂದು ಬರೆದಿದೆ.",
+      "meaning_for_reviewer": "A fictional list says paracetamol 500 mg. This is a label-reading scenario, not a dosage instruction.",
+      "expected_critical_information": {
+        "medicine": "paracetamol",
+        "quantity": 500,
+        "unit": "mg",
+        "relation": "written on fictional list"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_10",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "fictional_label_name_quantity"
+    },
+    {
+      "id": "kn_health_11",
+      "category": "medication_name",
+      "draft_reference": "ಈ ಕಲ್ಪಿತ ಪಟ್ಟಿಯಲ್ಲಿ amoxicillin ಎಂಬ ಹೆಸರು ಇದೆ.",
+      "meaning_for_reviewer": "Amoxicillin is named in a fictional list, without any instruction to take it.",
+      "expected_critical_information": {
+        "medicine": "amoxicillin",
+        "relation": "name on fictional list; no prescription"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_11",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "medication_name"
+    },
+    {
+      "id": "kn_health_12",
+      "category": "medication_name",
+      "draft_reference": "ಈ ಕಲ್ಪಿತ ಪಟ್ಟಿಯಲ್ಲಿ metformin ಎಂಬ ಹೆಸರು ಇದೆ.",
+      "meaning_for_reviewer": "Metformin is named in a fictional list.",
+      "expected_critical_information": {
+        "medicine": "metformin",
+        "relation": "name on fictional list"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_12",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "medication_name"
+    },
+    {
+      "id": "kn_health_13",
+      "category": "fictional_quantity_timing_relation",
+      "draft_reference": "ಈ ಉದಾಹರಣೆಯಲ್ಲಿ ಬೆಳಿಗ್ಗೆ ಒಂದು ಮಾತ್ರೆ, ರಾತ್ರಿ ಎರಡು ಮಾತ್ರೆ ಎಂದು ಬರೆದಿದೆ.",
+      "meaning_for_reviewer": "A fictional written example associates one tablet with morning and two with night; not a real medication plan.",
+      "expected_critical_information": {
+        "morning_tablets": 1,
+        "night_tablets": 2,
+        "relation": "fictional written example"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_13",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "fictional_quantity_timing_relation"
+    },
+    {
+      "id": "kn_health_14",
+      "category": "number_unit",
+      "draft_reference": "ನನ್ನ ತಾಪಮಾನ 38 ಡಿಗ್ರಿ ಎಂದು ಬರೆದಿದೆ.",
+      "meaning_for_reviewer": "A fictional written temperature is 38 degrees. The scale is unspecified.",
+      "expected_critical_information": {
+        "value": 38,
+        "unit": "degrees",
+        "unspecified": "temperature scale"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_14",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "number_unit"
+    },
+    {
+      "id": "kn_health_15",
+      "category": "date",
+      "draft_reference": "ಮುಂದಿನ ಭೇಟಿ ಡಿಸೆಂಬರ್ 15 ರಂದು ಎಂದು ಬರೆದಿದೆ.",
+      "meaning_for_reviewer": "A fictional note says the next visit is December 15; this schedules no actual appointment.",
+      "expected_critical_information": {
+        "month": "December",
+        "day": 15,
+        "year": "unspecified"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_15",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "date"
+    },
+    {
+      "id": "kn_health_16",
+      "category": "code_switching_numbers",
+      "draft_reference": "ಇಂದು ನನ್ನ BP 120 over 80 ಎಂದು ಬರೆದಿದೆ.",
+      "meaning_for_reviewer": "A fictional note reports BP 120 over 80 today.",
+      "expected_critical_information": {
+        "concept": "BP",
+        "first_number": 120,
+        "second_number": 80,
+        "order": "120 over 80"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_16",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "code_switching_numbers"
+    },
+    {
+      "id": "kn_health_17",
+      "category": "code_switching_negation",
+      "draft_reference": "ನನಗೆ fever ಇದೆ, ಆದರೆ cough ಇಲ್ಲ.",
+      "meaning_for_reviewer": "Code-mixed fever present, cough absent.",
+      "expected_critical_information": {
+        "positive": [
+          "fever"
+        ],
+        "negated": [
+          "cough"
+        ]
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_17",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "code_switching_negation"
+    },
+    {
+      "id": "kn_health_18",
+      "category": "code_switching_condition_medicine",
+      "draft_reference": "ನನಗೆ diabetes ಇದೆ, ಮತ್ತು insulin ಎಂಬ ಹೆಸರು ಪಟ್ಟಿಯಲ್ಲಿ ಇದೆ.",
+      "meaning_for_reviewer": "A fictional speaker reports diabetes; insulin is named on a list. Do not infer an insulin regimen.",
+      "expected_critical_information": {
+        "positive": [
+          "diabetes"
+        ],
+        "medicine": "insulin",
+        "relation": "name on a list; no regimen stated"
+      },
+      "wav": null,
+      "verified_transcript": null,
+      "verified_translation": null,
+      "reference_status": "pending",
+      "audio_id": "kn_health_18",
+      "source_lang": "kn",
+      "target_lang": "hi",
+      "speaker_region": null,
+      "clinical_category": "code_switching_condition_medicine"
+    }
+  ]
+}

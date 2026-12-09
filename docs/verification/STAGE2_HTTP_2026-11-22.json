@@ -1,0 +1,54 @@
+{
+  "assistance_changes": [
+    {
+      "replacement": "ಜ್ವರ",
+      "span": {
+        "concept": "fever",
+        "end": 15,
+        "review_status": "provisional",
+        "start": 10,
+        "text": "fever"
+      }
+    },
+    {
+      "replacement": "ಕೆಮ್ಮು",
+      "span": {
+        "concept": "cough",
+        "end": 27,
+        "review_status": "provisional",
+        "start": 22,
+        "text": "cough"
+      }
+    }
+  ],
+  "glossary_version": "0.1.0-candidate",
+  "matched_terms": [
+    {
+      "concept": "fever",
+      "end": 15,
+      "review_status": "provisional",
+      "start": 10,
+      "text": "fever"
+    },
+    {
+      "concept": "cough",
+      "end": 27,
+      "review_status": "provisional",
+      "start": 22,
+      "text": "cough"
+    }
+  ],
+  "mode": "glossary",
+  "requires_human_review": true,
+  "review_status": "unreviewed",
+  "safety_notice": "Heuristic checks only. No warnings does not establish clinical safety.",
+  "source": "kn",
+  "target": "hi",
+  "timing": {
+    "inference_seconds": 1.5692719229999739,
+    "load_seconds": 4.213895490000027,
+    "pipeline_seconds": 5.8009737040000005
+  },
+  "translation": "मुझे आज बुखार और खाँसी है।",
+  "warnings": []
+}
