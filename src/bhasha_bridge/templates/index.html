@@ -10,8 +10,11 @@
     <main class="{{ 'workspace-wide' if speech_configured else 'workspace-compact' }}">
       <header class="topbar">
         <div class="title-block">
-          <h1>Bhasha Bridge</h1>
-          <p class="intro">Hindi <span aria-hidden="true">&harr;</span> Kannada interpretation, with English clinical code-mixing.</p>
+          <div class="brand-line">
+            <h1>Bhasha Bridge</h1>
+            <span class="scope-tag">ASHA clinical aid · Local CPU</span>
+          </div>
+          <p class="intro">Hindi <span aria-hidden="true">&harr;</span> Kannada speech and text interpretation with English medical code-mixing.</p>
         </div>
         <aside class="notice" role="status">
           {% if speech_configured and tts_configured %}
@@ -42,7 +45,12 @@
 
         <div class="speech-grid">
           <fieldset class="stage-card">
-            <legend>Input audio</legend>
+            <legend class="sr-only">1. Capture or upload audio</legend>
+            <div class="card-header">
+              <h3 class="card-title">1. Capture or upload audio</h3>
+              <span class="card-sub">Browser mic or 16-bit PCM WAV</span>
+            </div>
+
             <div class="field-row">
               <div class="field">
                 <label for="speech-direction">Speech direction</label>
@@ -53,45 +61,68 @@
                 <select id="audio-kind"><option value="fictional-consented">Fictional scenario, speaker consent obtained</option><option value="licensed-public">Appropriately licensed public recording (for example, FLEURS)</option></select>
               </div>
             </div>
-            <label class="checkbox-row"><input id="audio-permission" type="checkbox"><span>I have the appropriate permission. This contains no real patient information.</span></label>
+
+            <label class="checkbox-row consent-box"><input id="audio-permission" type="checkbox"><span>I have the appropriate permission. This contains no real patient information.</span></label>
+
             <div class="actions">
               <button id="record-start" class="btn-primary" type="button">Record Kannada speech</button>
               <button id="record-stop" class="btn-stop" type="button" disabled>Stop recording</button>
             </div>
-            <label for="speech-wav">Or upload an integer PCM WAV</label>
-            <input id="speech-wav" type="file" accept=".wav,audio/wav,audio/x-wav">
+
+            <div class="upload-box">
+              <label for="speech-wav">Or upload an integer PCM WAV</label>
+              <input id="speech-wav" type="file" accept=".wav,audio/wav,audio/x-wav">
+            </div>
+
             <p id="recording-state" class="sub-status" role="status" aria-live="polite">No audio selected.</p>
             <audio id="speech-preview" controls hidden aria-label="Preview selected audio"></audio>
             <a id="save-recording" class="save-link" hidden download="fictional-kannada.wav">Save WAV explicitly (optional)</a>
+
             <div class="actions card-footer-actions">
-              <button id="speech-transcribe" class="btn-primary" type="button" disabled>Transcribe Kannada audio</button>
+              <button id="speech-transcribe" class="btn-primary btn-grow" type="button" disabled>Transcribe Kannada audio</button>
               <button id="speech-discard" class="btn-ghost" type="button" disabled>Discard turn and audio</button>
             </div>
           </fieldset>
 
           <fieldset class="stage-card">
-            <legend>Check &amp; confirm transcript</legend>
+            <legend class="sr-only">2. Check and confirm transcript</legend>
+            <div class="card-header">
+              <h3 class="card-title">2. Verify transcript</h3>
+              <span class="card-sub">Edit ASR errors before translating</span>
+            </div>
+
             <label id="speech-transcript-label" for="speech-transcript">Kannada transcript — correct recognition errors</label>
-            <textarea id="speech-transcript" lang="kn" rows="5" maxlength="2000" disabled placeholder="Transcribed speech will appear here for verification."></textarea>
+            <textarea id="speech-transcript" class="grow-area" lang="kn" rows="5" maxlength="2000" disabled placeholder="Transcribed speech will appear here for human verification before translation."></textarea>
+
             <details class="compact-details"><summary>Original ASR output (unverified)</summary><pre id="asr-original" lang="kn"></pre></details>
+
             <label for="speech-mode">Translation mode</label>
             <select id="speech-mode"><option value="baseline">Baseline (unmodified)</option><option value="glossary">Glossary assistance (provisional experiment)</option></select>
+
             <div class="actions card-footer-actions">
-              <button id="speech-confirm" class="btn-primary" type="button" disabled>Confirm Kannada transcript and translate to Hindi</button>
+              <button id="speech-confirm" class="btn-primary btn-full" type="button" disabled>Confirm Kannada transcript and translate to Hindi</button>
             </div>
           </fieldset>
 
           <fieldset class="stage-card">
-            <legend>Review &amp; speak</legend>
+            <legend class="sr-only">3. Review translation and speak</legend>
+            <div class="card-header">
+              <h3 class="card-title">3. Review &amp; speak</h3>
+              <span class="card-sub">Voice stays locked until reviewed</span>
+            </div>
+
             <label id="speech-translation-label" for="speech-translation">Hindi text — review and correct before communication</label>
-            <textarea id="speech-translation" lang="hi" rows="5" maxlength="4000" disabled placeholder="Translation appears after transcript confirmation."></textarea>
+            <textarea id="speech-translation" class="grow-area" lang="hi" rows="5" maxlength="4000" disabled placeholder="Translated output and clinical warnings will appear here after transcript confirmation."></textarea>
+
             <details class="compact-details"><summary>Original model translation (unverified)</summary><pre id="speech-model-translation" lang="hi"></pre></details>
+
             <ul id="speech-warnings" class="warning-list" aria-label="Speech translation heuristic warnings"></ul>
             <p id="speech-matches" class="matches-note"></p>
             <p class="micro-note">Warnings refer to the original generated translation. Manual edits require another review. No warnings does not establish clinical safety.</p>
+
             <div class="actions card-footer-actions">
-              <button id="speech-review" class="btn-secondary" type="button" disabled>Mark this Hindi text as reviewed by me</button>
-              <button id="speech-play" class="btn-play" type="button" disabled data-tts-configured="{{ 'true' if tts_configured else 'false' }}">{{ 'Play reviewed translation' if tts_configured else 'Play translation (TTS unconfigured)' }}</button>
+              <button id="speech-review" class="btn-secondary btn-grow" type="button" disabled>Mark this Hindi text as reviewed by me</button>
+              <button id="speech-play" class="btn-play btn-grow" type="button" disabled data-tts-configured="{{ 'true' if tts_configured else 'false' }}">{{ 'Play reviewed translation' if tts_configured else 'Play translation (TTS unconfigured)' }}</button>
             </div>
             <audio id="speech-output-audio" controls hidden aria-label="Play reviewed translation audio"></audio>
           </fieldset>
@@ -101,8 +132,8 @@
       <details class="text-drawer">
         <summary id="planned-turn">Manual text translation (without speech)</summary>
         <div class="text-drawer-body">
-          <fieldset aria-describedby="planned-note">
-            <legend>Hindi / Kannada baseline</legend>
+          <fieldset class="stage-card" aria-describedby="planned-note">
+            <legend class="sr-only">Hindi / Kannada baseline</legend>
             <div class="field-row">
               <div class="field">
                 <label for="direction">Direction</label>
@@ -113,17 +144,23 @@
                 <select id="mode"><option value="baseline">Baseline (unmodified)</option><option value="glossary">Glossary assistance (provisional experiment)</option></select>
               </div>
             </div>
-            <label for="recognized">Source text</label>
-            <textarea id="recognized" rows="2" maxlength="2000" placeholder="Enter a short utterance."></textarea>
-            <label for="translated">Translated text</label>
-            <textarea id="translated" rows="2" readonly placeholder="Translation will appear here for review."></textarea>
+            <div class="field-row">
+              <div class="field">
+                <label for="recognized">Source text</label>
+                <textarea id="recognized" rows="3" maxlength="2000" placeholder="Enter a short utterance."></textarea>
+              </div>
+              <div class="field">
+                <label for="translated">Translated text</label>
+                <textarea id="translated" rows="3" readonly placeholder="Translation will appear here for review."></textarea>
+              </div>
+            </div>
             <div class="actions">
               <button id="translate-button" class="btn-primary" type="button">Translate text</button>
               <button type="button" disabled>Play translation</button>
             </div>
           </fieldset>
           <p id="planned-note" class="micro-note">The first text request loads IndicTrans2. Text translation works independently of speech.</p>
-          <p id="translation-status" role="status" aria-live="polite"></p>
+          <p id="translation-status" class="sub-status" role="status" aria-live="polite"></p>
           <ul id="clinical-warnings" class="warning-list" aria-label="Heuristic consistency warnings"></ul>
           <details class="compact-details"><summary>Matched provisional glossary terms</summary><p id="matched-terms"></p></details>
           <label class="checkbox-row"><input type="checkbox" id="human-reviewed" disabled><span>I reviewed this text (local indicator only; not clinical validation)</span></label>
@@ -133,7 +170,7 @@
       <section aria-labelledby="planned-turn">
         <h2 id="planned-turn">{{ 'Text translation' if translation_configured else 'Planned conversation turn' }}</h2>
         <fieldset class="stage-card" {% if not translation_configured %}disabled{% endif %} aria-describedby="planned-note">
-          <legend>{{ 'Hindi / Kannada baseline' if translation_configured else 'Interpretation controls (not implemented)' }}</legend>
+          <legend class="sr-only">{{ 'Hindi / Kannada baseline' if translation_configured else 'Interpretation controls (not implemented)' }}</legend>
           <div class="field-row">
             <div class="field">
               <label for="direction">Direction</label>
@@ -150,9 +187,9 @@
             {% endif %}
           </div>
           <label for="recognized">{{ 'Source text' if translation_configured else 'Recognized text' }}</label>
-          <textarea id="recognized" rows="2" maxlength="2000" placeholder="{{ 'Enter a short utterance.' if translation_configured else 'Recognized speech will appear here.' }}"></textarea>
+          <textarea id="recognized" rows="3" maxlength="2000" placeholder="{{ 'Enter a short utterance.' if translation_configured else 'Recognized speech will appear here.' }}"></textarea>
           <label for="translated">Translated text</label>
-          <textarea id="translated" rows="2" readonly placeholder="Translation will appear here for review."></textarea>
+          <textarea id="translated" rows="3" readonly placeholder="Translation will appear here for review."></textarea>
           <div class="actions">
             {% if translation_configured %}<button id="translate-button" class="btn-primary" type="button">Translate text</button>{% endif %}
             <button type="button" disabled>Record turn</button>
@@ -161,7 +198,7 @@
           </div>
         </fieldset>
         <p id="planned-note" class="micro-note">{{ 'The first text request loads IndicTrans2. Text translation works independently of speech. Playback is not implemented.' if translation_configured else 'All controls are inactive in this initial scaffold.' }}</p>
-        {% if translation_configured %}<p id="translation-status" role="status" aria-live="polite"></p>
+        {% if translation_configured %}<p id="translation-status" class="sub-status" role="status" aria-live="polite"></p>
         <ul id="clinical-warnings" class="warning-list" aria-label="Heuristic consistency warnings"></ul>
         <details class="compact-details"><summary>Matched provisional glossary terms</summary><p id="matched-terms"></p></details>
         <label class="checkbox-row"><input type="checkbox" id="human-reviewed" disabled><span>I reviewed this text (local indicator only; not clinical validation)</span></label>{% endif %}
