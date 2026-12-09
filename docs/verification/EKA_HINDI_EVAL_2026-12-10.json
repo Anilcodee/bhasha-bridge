@@ -1,0 +1,273 @@
+{
+  "evaluation_date": "2026-12-10",
+  "dataset": "ekacare/eka-medical-asr-evaluation-dataset (config=hi, split=test)",
+  "license": "MIT",
+  "direction": "hi->kn",
+  "glossary_version": "0.2.0-candidate",
+  "asr_checkpoint": "indicconformer_stt_hi_hybrid_rnnt_large.nemo",
+  "decoder": "ctc",
+  "worker_mode": "warm_asr_socket",
+  "asr_results": {
+    "overall_40_clips": {
+      "clips": 40,
+      "audio_seconds": 685.15,
+      "inference_seconds": 79.476,
+      "word_errors": 1366,
+      "reference_words": 2083,
+      "micro_wer": 0.655785,
+      "character_errors": 4237,
+      "reference_characters": 7245,
+      "micro_cer": 0.584817,
+      "no_punct_wer": 0.605105,
+      "no_punct_word_errors": 1209,
+      "no_punct_reference_words": 1998,
+      "no_punct_cer": 0.565299,
+      "no_punct_character_errors": 3900,
+      "no_punct_reference_characters": 6899
+    },
+    "with_latin_tokens_17_clips": {
+      "clips": 17,
+      "audio_seconds": 291.47,
+      "inference_seconds": 35.232,
+      "word_errors": 712,
+      "reference_words": 933,
+      "micro_wer": 0.76313,
+      "character_errors": 2488,
+      "reference_characters": 3414,
+      "micro_cer": 0.728764,
+      "no_punct_wer": 0.714751,
+      "no_punct_word_errors": 659,
+      "no_punct_reference_words": 922,
+      "no_punct_cer": 0.714419,
+      "no_punct_character_errors": 2304,
+      "no_punct_reference_characters": 3225
+    },
+    "devanagari_only_23_clips": {
+      "clips": 23,
+      "audio_seconds": 393.68,
+      "inference_seconds": 44.244,
+      "word_errors": 654,
+      "reference_words": 1150,
+      "micro_wer": 0.568696,
+      "character_errors": 1749,
+      "reference_characters": 3831,
+      "micro_cer": 0.456539,
+      "no_punct_wer": 0.511152,
+      "no_punct_word_errors": 550,
+      "no_punct_reference_words": 1076,
+      "no_punct_cer": 0.434404,
+      "no_punct_character_errors": 1596,
+      "no_punct_reference_characters": 3674
+    }
+  },
+  "mt_and_cascade_results": {
+    "peak_mt_rss_mib": 1676.77,
+    "track_a_confirmed_reference": {
+      "items": 40,
+      "skipped": 0,
+      "glossary_input_rewrites": 13,
+      "glossary_output_changes": 11,
+      "medical_term_total": 72,
+      "medical_term_hits_baseline": 21,
+      "medical_term_rate_baseline": 0.2917,
+      "medical_term_hits_glossary": 29,
+      "medical_term_rate_glossary": 0.4028,
+      "warning_items_baseline": 35,
+      "warning_items_glossary": 35,
+      "warning_counts_baseline": {
+        "duration_mismatch": 7,
+        "unit_g_mismatch": 2,
+        "quantity_mismatch": 20,
+        "exact_term_changed": 2,
+        "concept_mismatch": 49,
+        "negation_count_mismatch": 4,
+        "negation_mismatch": 13,
+        "frequency_mismatch": 6,
+        "unit_mg_mismatch": 2,
+        "unit_ml_mismatch": 2,
+        "unit_tablet_mismatch": 2,
+        "medication_mismatch": 4
+      },
+      "warning_counts_glossary": {
+        "duration_mismatch": 6,
+        "unit_g_mismatch": 3,
+        "quantity_mismatch": 20,
+        "exact_term_changed": 2,
+        "concept_mismatch": 44,
+        "negation_count_mismatch": 3,
+        "negation_mismatch": 13,
+        "frequency_mismatch": 6,
+        "unit_mg_mismatch": 1,
+        "unit_ml_mismatch": 1,
+        "medication_mismatch": 3,
+        "unit_tablet_mismatch": 1
+      },
+      "mean_mt_seconds_baseline": 14.659,
+      "mean_mt_seconds_glossary": 12.59
+    },
+    "track_b_unconfirmed_asr_cascade": {
+      "items": 40,
+      "skipped": 0,
+      "glossary_input_rewrites": 0,
+      "glossary_output_changes": 0,
+      "medical_term_total": 72,
+      "medical_term_hits_baseline": 8,
+      "medical_term_rate_baseline": 0.1111,
+      "medical_term_hits_glossary": 8,
+      "medical_term_rate_glossary": 0.1111,
+      "warning_items_baseline": 28,
+      "warning_items_glossary": 28,
+      "warning_counts_baseline": {
+        "duration_mismatch": 8,
+        "concept_mismatch": 15,
+        "negation_count_mismatch": 3,
+        "negation_mismatch": 12,
+        "quantity_mismatch": 11,
+        "frequency_mismatch": 4,
+        "unit_ml_mismatch": 1,
+        "medication_mismatch": 1,
+        "unit_tablet_mismatch": 1
+      },
+      "warning_counts_glossary": {
+        "duration_mismatch": 8,
+        "concept_mismatch": 15,
+        "negation_count_mismatch": 3,
+        "negation_mismatch": 12,
+        "quantity_mismatch": 11,
+        "frequency_mismatch": 4,
+        "unit_ml_mismatch": 1,
+        "medication_mismatch": 1,
+        "unit_tablet_mismatch": 1
+      },
+      "mean_mt_seconds_baseline": 6.607,
+      "mean_mt_seconds_glossary": 6.607
+    }
+  },
+  "representative_examples": [
+    {
+      "id": "eka_hi_03",
+      "source_hi": "daily three times. And और कुछ, दवाई देता हूं और आप एक lab test करा लेना, CBC lab test. हम्म । और chest X ray करा लेना। हम्म हम्म । And कोई fever, viral fever है आपको? नहीं। नहीं है viral fever. खांसी वगैरह ऐसा कुछ है? No. Okay, ठीक है, आपका जो follow-up रहेगा, after eight days रहेगा।",
+      "baseline_kn": "ದಿನಕ್ಕೆ ಮೂರು ಬಾರಿ. & ಇನ್ನೂ ಕೆಲವು, ನಾನು ಔಷಧಿಗಳನ್ನು ನೀಡುತ್ತೇನೆ ಮತ್ತು ನೀವು ಲ್ಯಾಬ್ ಪರೀಕ್ಷೆಯನ್ನು ಮಾಡುತ್ತೀರಿ, ಲ್ಯಾಬ್ ಟೆಸ್ಟ್. ಹಮ್ಮ. ಮತ್ತು ಚೆಸ್ಟ್ ಎಕ್ಸ್-ರೇ. ಹಮ್ ಹಮ್. ಮತ್ತು ನಿಮಗೆ ಜ್ವರ, ವೈರಲ್ ಜ್ವರವಿದೆಯೇ? ಇಲ್ಲ. ವೈರಲ್ ಜ್ವರ. ಕೆಮ್ಮು ಇತ್ಯಾದಿ? ಇಲ್ಲ. ಸರಿ, ನೀವು ಅನುಸರಿಸುವ ಯಾವುದಾದರೂ, ಎಂಟು ದಿನಗಳ ನಂತರ.",
+      "glossary_kn": "ಪ್ರತಿದಿನ ಮೂರು ಬಾರಿ. & ಇನ್ನೂ ಕೆಲವು, ನೀವು ಔಷಧಿಗಳನ್ನು ನೀಡುತ್ತೀರಿ ಮತ್ತು ನೀವು ಲ್ಯಾಬ್ ಪರೀಕ್ಷೆಯನ್ನು ಮಾಡುತ್ತೀರಿ, ಲ್ಯಾಬ್ ಟೆಸ್ಟ್. ಹಮ್. ಮತ್ತು ಚೆಸ್ಟ್ ಎಕ್ಸ್ ರೇ. ಹಮ್ ಹಮ್. ಹಮ್. ಮತ್ತು ನಿಮಗೆ ಜ್ವರ, ವೈರಸ್ ಜ್ವರವಿದೆಯೇ? ಇಲ್ಲ. ವೈರಸ್ ಜ್ವರ. ಕೆಮ್ಮು ಇತ್ಯಾದಿ? ಇಲ್ಲ. ಸರಿ, ನೀವು ಮತ್ತೆ ಪರೀಕ್ಷಿಸಲ್ಪಡುತ್ತೀರಿ, ಎಂಟು ದಿನಗಳ ನಂತರ ಉಳಿಯುತ್ತೀರಿ.",
+      "expected_concepts": [
+        "cbc",
+        "cough",
+        "fever",
+        "follow_up",
+        "viral"
+      ],
+      "baseline_preserved": [
+        "cough",
+        "fever"
+      ],
+      "glossary_preserved": [
+        "cough",
+        "fever",
+        "viral"
+      ]
+    },
+    {
+      "id": "eka_hi_04",
+      "source_hi": "Okay, ज्यादा pain होता है? ज्यादा rub करते हैं आप? हां, itches होता है। itching, itching होता है? हां। Okay. कुछ medicine वगैरह लिए हुए हैं आप? बहुत सारे। बहुत सारे medicines आपने use किए हुए हैं। हां। हम्म। Okay, पहले मैं examine करता हूं। Fluconazole. हां । मैं examine करता हूं तुमको। Okay.",
+      "baseline_kn": "ಸರಿ, ಹೆಚ್ಚು ನೋವು? ನೀವು ಹೆಚ್ಚು ಉಜ್ಜುತ್ತೀರಿ? ಹೌದು, ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು. ಇಟ್ಟಿಗೆಗಳು.",
+      "glossary_kn": "ಸರಿ, ಹೆಚ್ಚು ನೋವು? ನೀವು ಹೆಚ್ಚು ರುಬ್ಬುತ್ತೀರಿ? ಹೌದು, ಇಟ್ಟಿಗೆಗಳು. ತುರಿಕೆ, ತುರಿಕೆ? ಹೌದು. ನೀವು ಕೆಲವು ಔಷಧಿಗಳನ್ನು ತೆಗೆದುಕೊಂಡಿದ್ದೀರಿ. ತುಂಬಾ. ನೀವು ಬಹಳಷ್ಟು ಔಷಧಿಗಳನ್ನು ಬಳಸಿದ್ದೀರಿ. ಹೌದು. ಹಮ್ಮ. ಓಕೆ, ಮೊದಲು ನಾನು ಪರೀಕ್ಷಿಸುತ್ತೇನೆ. ಫ್ಲುಕೋನಾಜೋಲ್. ಹೌದು. ನಾನು ನಿಮ್ಮನ್ನು ಪರೀಕ್ಷಿಸುತ್ತೇನೆ. ಓಕೆ.",
+      "expected_concepts": [
+        "itching",
+        "medicine",
+        "pain"
+      ],
+      "baseline_preserved": [
+        "pain"
+      ],
+      "glossary_preserved": [
+        "itching",
+        "pain"
+      ]
+    },
+    {
+      "id": "eka_hi_19",
+      "source_hi": "after food. Done. अब मैं आपको एक cough syrup लिख रहा हूं, Benadryl cough syrup. Okay. सुबह 10 ml, evening 10 ml, after food. एक week तक लेना है। ठीक है। इसके बाद Paracetamol 625 mg tablet लिख रहा हूं। ठीक है। जब भी आपको fever आता है, लगता है ना, सो तभी लेना है, जैसे I मतलब fever आएगा तभी लेना है। तभी लेना है। Maximum three, three times in a day लेना है।",
+      "baseline_kn": "ಈಗ ನಾನು ನಿಮಗೆ ಒಂದು ಸಿಹಿತಿಂಡಿ, ಬೆನಾಡ್ರಿಲ್ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ ಸಿಹಿತಿಂಡಿ",
+      "glossary_kn": "ಊಟದ ನಂತರ.. ಈಗ ನಾನು ನಿಮಗೆ ಕೆಮ್ಮು ಸಿಂಪ್ ಬರೆಯುತ್ತಿದ್ದೇನೆ, ಬೆನಾಡ್ರೈಲ್ ಕೆಮ್ಮು ಸಿಂಪ್.. ಬೆಳಿಗ್ಗೆ 10 ಮಿಲಿ, ಸಂಜೆ 10 ಮಿಲಿ, ತಿನ್ನುವ ನಂತರ. ಒಂದು ವಾರದವರೆಗೆ ತೆಗೆದುಕೊಳ್ಳಬೇಕು. ಸರಿ. ನಂತರ ನಾನು ಪ್ಯಾರಸಿಟಮಾಲ್ 625 ಮಿಗ್ರಾಂ ಮಾತ್ರೆಯನ್ನು ಬರೆಯುತ್ತೇನೆ. ಸರಿ. ನೀವು ಜ್ವರವನ್ನು ಅನುಭವಿಸಿದಾಗಲೆಲ್ಲಾ, ಇಲ್ಲ ಎಂದು ಭಾವಿಸಿದರೆ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅಂದರೆ ಜ್ವರ ಬಂದಾಗ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಬೇಕು.",
+      "expected_concepts": [
+        "after_meals",
+        "cough_syrup",
+        "fever",
+        "morning",
+        "paracetamol",
+        "tablet"
+      ],
+      "baseline_preserved": [],
+      "glossary_preserved": [
+        "after_meals",
+        "fever",
+        "morning",
+        "paracetamol",
+        "tablet"
+      ]
+    },
+    {
+      "id": "eka_hi_20",
+      "source_hi": "OFC is around 23 centimeter है I So आपका height है 170 and weight is around the, आपका 80 kgs है I So अभी temperature तो 104 Fahrenheit है, ठीक है I So आपको लगता है viral fever है, diagnosis. So अभी आपको मैं कुछ दवाइयां दे देता हूं I Okay. आप एक week use कीजिए I ठीक है I So Augmentin 625 DO tablet लेना है I ये tablet आप सुबह, शाम पे एक लेना है, एक week तक लेना है I",
+      "baseline_kn": "ಒಎಫ್ಸಿ ಸುಮಾರು 23 ಸೆಂಟಿಮೀಟರ್ ಆಗಿದೆ ಆದ್ದರಿಂದ ನಿಮ್ಮ ಎತ್ತರ 170 ಮತ್ತು ತೂಕ ಸುಮಾರು 80 ಕೆಜಿ ಆಗಿದೆ ಆದ್ದರಿಂದ ಈಗ ತಾಪಮಾನ 104 ಫೆಹ್ರೆನ್ಹೀಟ್ ಆಗಿದೆ, ಸರಿ ನಾನು ವೈರಲ್ ಜ್ವರ ಎಂದು ಭಾವಿಸುತ್ತೇನೆ, ರೋಗನಿರ್ಣಯ. So ಈಗ ನಾನು ನಿಮಗೆ ಕೆಲವು ಔಷಧಿಗಳನ್ನು ನೀಡುತ್ತೇನೆ.",
+      "glossary_kn": "ಒಎಫ್ಸಿ ಸುಮಾರು 23 ಸೆಂಟಿಮೀಟರ್ ಆಗಿದೆ ಆದ್ದರಿಂದ ನಿಮ್ಮ ಎತ್ತರ 170 ಮತ್ತು ತೂಕ ಸುಮಾರು 80 ಕೆಜಿ, ನಿಮ್ಮ ತಾಪಮಾನ ಈಗ 104 ಫೆಹ್ರೆನ್ಹೀಟ್ ಆಗಿದೆ, ಸರಿ ನೀವು ವೈರಸ್ ಜ್ವರ ಎಂದು ಭಾವಿಸುತ್ತೀರಿ, ರೋಗನಿರ್ಣಯ. So ಈಗ ನಾನು ನಿಮಗೆ ಕೆಲವು ಔಷಧಿಗಳನ್ನು ನೀಡುತ್ತೇನೆ.",
+      "expected_concepts": [
+        "fever",
+        "morning",
+        "tablet",
+        "temperature",
+        "viral",
+        "weight"
+      ],
+      "baseline_preserved": [
+        "fever",
+        "temperature",
+        "weight"
+      ],
+      "glossary_preserved": [
+        "fever",
+        "temperature",
+        "viral",
+        "weight"
+      ]
+    },
+    {
+      "id": "eka_hi_23",
+      "source_hi": "जी। ठीक है। अब बैठिए मैं आपका pulse वगैरह check कर लेता हूं। सो अब आप, अभी आपका BP है, pulse is around 99 per minute है। OFC",
+      "baseline_kn": "ಜಿ. ಸರಿ. ಈಗ ಕುಳಿತುಕೊಳ್ಳಿ ನಾನು ನಿಮ್ಮ ಪಲ್ಸ್ ಇತ್ಯಾದಿಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತೇನೆ. ಆದ್ದರಿಂದ ಈಗ ನೀವು, ಈಗ ನಿಮ್ಮ ಬಿಪಿ, ಪಲ್ಸ್ ಪ್ರತಿ ನಿಮಿಷಕ್ಕೆ ಸುಮಾರು 99 ಆಗಿದೆ.",
+      "glossary_kn": "ಜಿ. ಸರಿ. ಈಗ ಕುಳಿತುಕೊಳ್ಳಿ ನಾನು ನಿಮ್ಮ ವೇಗವನ್ನು ಇತ್ಯಾದಿಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತೇನೆ. ಆದ್ದರಿಂದ ಈಗ ನೀವು, ಈಗ ನಿಮ್ಮ ರಕ್ತದೊತ್ತಡವಿದೆ, ವೇಗವು ಪ್ರತಿ ನಿಮಿಷಕ್ಕೆ ಸುಮಾರು 99 ಆಗಿದೆ. ಒಎಫ್ಸಿ",
+      "expected_concepts": [
+        "blood_pressure",
+        "pulse"
+      ],
+      "baseline_preserved": [
+        "blood_pressure"
+      ],
+      "glossary_preserved": []
+    },
+    {
+      "id": "eka_hi_24",
+      "source_hi": "ji Calpol. Okay. उससे मुझे कुछ आराम हुआ मतलब थोड़ा relief हुआ, उसके बाद फिर normal वही बुखार हो गया है, cold है और पूरा body pain, pain हो रहा है। Okay. So मतलब ये कैसे start हुआ, जैसे आप कोई बाहर travel किया था? बाहर कुछ खाना आपने किया? क्या है problem? नहीं खाना तो ऐसा कुछ नहीं खाया, ना बाहर travel ही किया but मेरे family में, मेरे brother को one week ago viral fever था। ठीक है। तो वो भी एक reason हो सकता है I और काफी ज्यादा मतलब अभी body pain है।",
+      "baseline_kn": "ಜೀ ಕ್ಯಾಲ್ಪೋಲ್. ಓಕೇ. ಇದರಿಂದ ನನಗೆ ಸ್ವಲ್ಪ ವಿಶ್ರಾಂತಿ ಸಿಕ್ಕಿತು, ಅದು ಸ್ವಲ್ಪ ಪರಿಹಾರ, ನಂತರ ಸಾಮಾನ್ಯ ಜ್ವರ, ಶೀತ ಮತ್ತು ಇಡೀ ದೇಹದ ನೋವು, ನೋವು.ay. So ಎಂದರ್ಥ, ನೀವು ಹೊರಗೆ ಪ್ರಯಾಣಿಸಿದಂತೆ ಇದು ಹೇಗೆ ಪ್ರಾರಂಭವಾಯಿತು? ಹೊರಗೆ ನೀವು ಏನನ್ನಾದರೂ ಸೇವಿಸಿದ್ದೀರಿ? ಏನು ಸಮಸ್ಯೆ? ತಿನ್ನಲು ಇಲ್ಲ, ಅಥವಾ ಹೊರಗೆ ಪ್ರಯಾಣಿಸಬೇಡಿ ಆದರೆ ನನ್ನ ಕುಟುಂಬದಲ್ಲಿ, ನನ್ನ ಸಹೋದರನಿಗೆ ಒಂದು ವಾರ ಹಿಂದೆ ವೈರಲ್ ಜ್ವರ ಇತ್ತು. ಸರಿ. ಅದೂ ಒಂದು ಕಾರಣವಾಗಿರಬಹುದು.",
+      "glossary_kn": "ಜೀ ಕ್ಯಾಲ್ಪೋಲ್. ಓಕೇ. ಅದರಿಂದ ನನಗೆ ಸ್ವಲ್ಪ ವಿಶ್ರಾಂತಿ ಸಿಕ್ಕಿತು, ಅದು ಸ್ವಲ್ಪ ಪರಿಹಾರ, ನಂತರ ಸಾಮಾನ್ಯ ಜ್ವರ, ಶೀತ ಮತ್ತು ಇಡೀ ದೇಹದ ನೋವು, ನೋವು.ay. So ಎಂದರ್ಥ, ನೀವು ಹೊರಗೆ ಪ್ರಯಾಣಿಸಿದಂತೆ ಅದು ಹೇಗೆ ಪ್ರಾರಂಭವಾಯಿತು? ಹೊರಗೆ ನೀವು ಏನನ್ನಾದರೂ ತಿನ್ನುತ್ತಿದ್ದೀರಿ? ಏನು ಸಮಸ್ಯೆ? ತಿನ್ನದಿದ್ದರೆ ಏನನ್ನಾದರೂ ತಿನ್ನಲಿಲ್ಲ, ಅಥವಾ ಹೊರಗೆ ಪ್ರಯಾಣಿಸಲಿಲ್ಲ ಆದರೆ ನನ್ನ ಕುಟುಂಬದಲ್ಲಿ, ನನ್ನ ಸಹೋದರನಿಗೆ ಒಂದು ವಾರದ ಹಿಂದೆ ವೈರಸ್ ಜ್ವರ ಇತ್ತು. ಸರಿ. ಅದೂ ಒಂದು ಕಾರಣವಾಗಿರಬಹುದು.",
+      "expected_concepts": [
+        "body_ache",
+        "cold",
+        "fever",
+        "pain",
+        "viral"
+      ],
+      "baseline_preserved": [
+        "cold",
+        "fever",
+        "pain"
+      ],
+      "glossary_preserved": [
+        "cold",
+        "fever",
+        "pain",
+        "viral"
+      ]
+    }
+  ]
+}
