@@ -1,0 +1,204 @@
+{
+  "evaluation_date": "2026-12-09",
+  "dataset": "custom_consented_kannada_script_100",
+  "speaker_id": "KN_S01",
+  "consent_status": "explicit_consent_obtained_team_confirmed_2026-12-09",
+  "scenario_status": "100_percent_fictional_clinical_prompts",
+  "script_pdf_sha256": "4b25db54bad128d6fe1cd2064810aaafffbb7f2d314517d6ed6997dac137edf8",
+  "script_counts": {
+    "part1_clean": 80,
+    "part2_codemixed": 20,
+    "total": 100
+  },
+  "audio_summary": {
+    "aligned_chunks": 21,
+    "total_audio_seconds": 330.64,
+    "decoder": "ctc",
+    "asr_checkpoint": "indicconformer_stt_kn_hybrid_rnnt_large.nemo",
+    "peak_asr_rss_mib": 1761.07
+  },
+  "asr_results": {
+    "overall": {
+      "chunks": 21,
+      "audio_seconds": 330.64,
+      "inference_seconds": 23.417,
+      "word_errors": 247,
+      "reference_words": 438,
+      "micro_wer": 0.563927,
+      "character_errors": 735,
+      "reference_characters": 2783,
+      "micro_cer": 0.264103,
+      "no_punct_wer": 0.458904,
+      "no_punct_word_errors": 201,
+      "no_punct_cer": 0.23637,
+      "no_punct_character_errors": 633
+    },
+    "part1_clean_1_80": {
+      "chunks": 17,
+      "audio_seconds": 277.3,
+      "inference_seconds": 19.653,
+      "word_errors": 181,
+      "reference_words": 342,
+      "micro_wer": 0.52924,
+      "character_errors": 457,
+      "reference_characters": 2215,
+      "micro_cer": 0.206321,
+      "no_punct_wer": 0.423977,
+      "no_punct_word_errors": 145,
+      "no_punct_cer": 0.176056,
+      "no_punct_character_errors": 375
+    },
+    "part2_codemixed_81_100": {
+      "chunks": 4,
+      "audio_seconds": 53.34,
+      "inference_seconds": 3.764,
+      "word_errors": 66,
+      "reference_words": 96,
+      "micro_wer": 0.6875,
+      "character_errors": 278,
+      "reference_characters": 568,
+      "micro_cer": 0.489437,
+      "no_punct_wer": 0.583333,
+      "no_punct_word_errors": 56,
+      "no_punct_cer": 0.470803,
+      "no_punct_character_errors": 258
+    }
+  },
+  "mt_and_cascade_results": {
+    "direction": "kn->hi",
+    "glossary_version": "0.2.0-candidate",
+    "validation_status": "provisional_terms_no_verified_hindi_reference_yet",
+    "peak_mt_rss_mib": 1369.8,
+    "track_a_confirmed_script": {
+      "overall_100": {
+        "items": 100,
+        "glossary_input_rewrites": 14,
+        "glossary_output_changes": 6,
+        "medical_term_total": 75,
+        "medical_term_hits_baseline": 65,
+        "medical_term_rate_baseline": 0.8667,
+        "medical_term_hits_glossary": 64,
+        "medical_term_rate_glossary": 0.8533,
+        "warning_items_baseline": 46,
+        "warning_items_glossary": 47,
+        "warning_counts_baseline": {
+          "quantity_mismatch": 1,
+          "concept_mismatch": 36,
+          "negation_mismatch": 7,
+          "duration_mismatch": 3,
+          "frequency_mismatch": 2,
+          "medication_mismatch": 2,
+          "exact_term_changed": 1
+        },
+        "warning_counts_glossary": {
+          "quantity_mismatch": 1,
+          "concept_mismatch": 39,
+          "negation_mismatch": 7,
+          "duration_mismatch": 3,
+          "frequency_mismatch": 2,
+          "medication_mismatch": 2,
+          "exact_term_changed": 1
+        },
+        "mean_mt_seconds_baseline": 1.159,
+        "mean_mt_seconds_glossary": 1.156
+      },
+      "part1_clean_80": {
+        "items": 80,
+        "glossary_input_rewrites": 0,
+        "glossary_output_changes": 0,
+        "medical_term_total": 52,
+        "medical_term_hits_baseline": 47,
+        "medical_term_rate_baseline": 0.9038,
+        "medical_term_hits_glossary": 47,
+        "medical_term_rate_glossary": 0.9038,
+        "warning_items_baseline": 37,
+        "warning_items_glossary": 37,
+        "warning_counts_baseline": {
+          "quantity_mismatch": 1,
+          "concept_mismatch": 30,
+          "negation_mismatch": 7,
+          "duration_mismatch": 2,
+          "frequency_mismatch": 2
+        },
+        "warning_counts_glossary": {
+          "quantity_mismatch": 1,
+          "concept_mismatch": 30,
+          "negation_mismatch": 7,
+          "duration_mismatch": 2,
+          "frequency_mismatch": 2
+        },
+        "mean_mt_seconds_baseline": 1.143,
+        "mean_mt_seconds_glossary": 1.143
+      },
+      "part2_codemixed_20": {
+        "items": 20,
+        "glossary_input_rewrites": 14,
+        "glossary_output_changes": 6,
+        "medical_term_total": 23,
+        "medical_term_hits_baseline": 18,
+        "medical_term_rate_baseline": 0.7826,
+        "medical_term_hits_glossary": 17,
+        "medical_term_rate_glossary": 0.7391,
+        "warning_items_baseline": 9,
+        "warning_items_glossary": 10,
+        "warning_counts_baseline": {
+          "concept_mismatch": 6,
+          "duration_mismatch": 1,
+          "medication_mismatch": 2,
+          "exact_term_changed": 1
+        },
+        "warning_counts_glossary": {
+          "concept_mismatch": 9,
+          "duration_mismatch": 1,
+          "medication_mismatch": 2,
+          "exact_term_changed": 1
+        },
+        "mean_mt_seconds_baseline": 1.223,
+        "mean_mt_seconds_glossary": 1.209
+      }
+    },
+    "track_b_unconfirmed_asr_cascade": {
+      "overall_21_chunks": {
+        "chunks": 21,
+        "glossary_input_rewrites": 0,
+        "glossary_output_changes": 0,
+        "expected_terms_from_ref": 64,
+        "asr_mt_hits_baseline": 41,
+        "asr_mt_rate_baseline": 0.6406,
+        "asr_mt_hits_glossary": 41,
+        "asr_mt_rate_glossary": 0.6406,
+        "warning_chunks_baseline": 18,
+        "warning_chunks_glossary": 18
+      },
+      "part1_clean_17": {
+        "chunks": 17,
+        "glossary_input_rewrites": 0,
+        "glossary_output_changes": 0,
+        "expected_terms_from_ref": 43,
+        "asr_mt_hits_baseline": 32,
+        "asr_mt_rate_baseline": 0.7442,
+        "asr_mt_hits_glossary": 32,
+        "asr_mt_rate_glossary": 0.7442,
+        "warning_chunks_baseline": 15,
+        "warning_chunks_glossary": 15
+      },
+      "part2_codemixed_4": {
+        "chunks": 4,
+        "glossary_input_rewrites": 0,
+        "glossary_output_changes": 0,
+        "expected_terms_from_ref": 21,
+        "asr_mt_hits_baseline": 9,
+        "asr_mt_rate_baseline": 0.4286,
+        "asr_mt_hits_glossary": 9,
+        "asr_mt_rate_glossary": 0.4286,
+        "warning_chunks_baseline": 3,
+        "warning_chunks_glossary": 3
+      }
+    }
+  },
+  "remaining_validation_gaps": [
+    "No custom Hindi speaker recordings collected yet",
+    "No verified native Hindi target references for the 100 custom Kannada lines (Hindi BLEU/chrF++ pending review)",
+    "medical.v2.json 100 terms remain provisional until clinical/native sign-off"
+  ]
+}

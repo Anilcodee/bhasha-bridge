@@ -62,6 +62,6 @@ Then open `http://127.0.0.1:5055/`.
 
 ## Remaining non-engineering / research gaps
 
-- **Custom consented ASHA recordings (`R09`–`R10`):** `0` participant recordings exist (`data/recording_kit/kannada_healthcare.v1.pending.json` holds 18 draft scenarios with `consent_status: "not_obtained"`).
-- **Clinical & native human validation (`R04`, `R08`):** All 100 glossary terms in `src/bhasha_bridge/glossary/medical.v2.json` remain `provisional`, and all 40 paired cases in `docs/review/stage25/translation_review.csv` remain `unreviewed`.
-- **Live speaker hardware microphone acceptance:** Tested with Web Audio/AudioWorklet doubles and real licensed WAV uploads; real microphone speaker turn validation remains pending voluntary participant consent.
+- **Custom consented ASHA recordings (`R09`–`R10`):** Consented Kannada speaker evaluation (`100` fictional lines: `80` plain + `20` code-mixed) is now complete in [`docs/CUSTOM_KANNADA_EVALUATION.md`](CUSTOM_KANNADA_EVALUATION.md); custom Hindi speaker recordings remain pending (`0` Hindi participant clips).
+- **Clinical & native human validation (`R04`, `R08`):** Verified native Hindi target translations for the 100 custom Kannada lines (`BLEU`/`chrF++`), clinical sign-off on the 100 provisional glossary terms in `src/bhasha_bridge/glossary/medical.v2.json`, and the `40` paired rows in `docs/review/stage25/translation_review.csv` remain pending review.
+- **Live speaker hardware microphone acceptance:** Tested with Web Audio/AudioWorklet doubles and real licensed WAV uploads; real microphone speaker turn validation remains pending live team demo verification.
