@@ -3,7 +3,8 @@ import unittest
 from unittest.mock import Mock,patch
 
 from bhasha_bridge import create_app
-from bhasha_bridge.asr_client import WorkerUnavailable
+from bhasha_bridge.asr_client import WorkerLanguageError, WorkerUnavailable
+from bhasha_bridge.contracts import Language, ProviderUnavailableError, SynthesizedAudio
 from test_asr import tone
 
 HEADERS={'Content-Type':'audio/wav','X-Audio-Permission':'confirmed','X-Audio-Kind':'licensed-public'}
@@ -105,3 +106,46 @@ class SpeechApiTests(unittest.TestCase):
         self.mt.translate.side_effect=None
         self.assertEqual(self.client.post(path,json=body).status_code,200)
         self.assertTrue(self.client.get('/health').json['speech_text_ready'])
+
+    def test_bidirectional_hindi_speech_and_language_errors(self):
+        bad=self.client.post('/api/speech/transcribe',data=tone(),headers={**HEADERS,'X-Audio-Language':'en'})
+        self.assertEqual(bad.status_code,400);self.assertEqual(bad.json['error']['code'],'invalid_language')
+        self.asr.recognize.assert_not_called()
+        turn=self.client.post('/api/speech/transcribe',data=tone(),headers={**HEADERS,'X-Audio-Language':'hi'})
+        self.assertEqual(turn.status_code,200,turn.json)
+        self.assertEqual((turn.json['source'],turn.json['target']),('hi','kn'))
+        self.assertEqual(self.asr.recognize.call_args.kwargs['language'],'hi')
+        translated=self.client.post(f"/api/speech/{turn.json['turn_id']}/translate",json={'text':'हिन्दी','confirmed':True,'revision':0})
+        self.assertEqual(translated.status_code,200,translated.json)
+        self.asr.recognize.side_effect=WorkerLanguageError('Not configured')
+        unavail=self.client.post('/api/speech/transcribe',data=tone(),headers={**HEADERS,'X-Audio-Language':'hi'})
+        self.assertEqual(unavail.status_code,400);self.assertEqual(unavail.json['error']['code'],'language_unavailable')
+
+    def test_tts_confirmation_gate_playback_and_health(self):
+        tts=Mock(spec=['synthesize']);tts.loaded=False
+        tts.synthesize.return_value=SynthesizedAudio(b'RIFFEXPLICITWAV','audio/wav')
+        app=create_app({'TESTING':True,'MODEL_DIR':None,'TRANSLATOR':self.mt,'ASR_PROVIDER':self.asr,'TTS_PROVIDER':tts,'SECRET_KEY':'k'})
+        client=app.test_client()
+        self.assertIn('Play reviewed translation',client.get('/').get_data(as_text=True))
+        turn=client.post('/api/speech/transcribe',data=tone(),headers=HEADERS).json
+        base=f"/api/speech/{turn['turn_id']}"
+        self.assertEqual(client.post(base+'/synthesize',json={'revision':0}).status_code,409)
+        client.post(base+'/translate',json={'text':'ಕನ್ನಡ','confirmed':True,'revision':0})
+        self.assertEqual(client.post(base+'/synthesize',json={'revision':1}).status_code,409)
+        tts.synthesize.assert_not_called()
+        client.post(base+'/review',json={'text':'हिन्दी समीक्षा','confirmed':True,'revision':1})
+        self.assertEqual(client.post(base+'/synthesize',data='not json',content_type='text/plain').status_code,415)
+        audio_resp=client.post(base+'/synthesize',json={'revision':2})
+        self.assertEqual(audio_resp.status_code,200)
+        self.assertEqual(audio_resp.mimetype,'audio/wav')
+        self.assertEqual(audio_resp.data,b'RIFFEXPLICITWAV')
+        self.assertEqual(audio_resp.headers['Cache-Control'],'no-store')
+        tts.synthesize.assert_called_once_with('हिन्दी समीक्षा',Language.HINDI)
+        tts.loaded=True
+        health=client.get('/health').json
+        self.assertEqual(health['providers']['tts'],'ready')
+        self.assertTrue(health['inference_ready'])
+        tts.synthesize.side_effect=RuntimeError('SECRET TTS FAILURE')
+        err=client.post(base+'/synthesize',json={'revision':2})
+        self.assertEqual(err.status_code,502);self.assertNotIn('SECRET',err.get_data(as_text=True))
+        self.assertEqual(client.get('/health').json['providers']['tts'],'error')

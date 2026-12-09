@@ -8,10 +8,11 @@ import time
 import unittest
 from unittest.mock import Mock
 
-from bhasha_bridge.asr_client import AsrWorkerClient,WorkerUnavailable,WorkerInferenceError
-from bhasha_bridge.asr_worker import dispatch
+from bhasha_bridge.asr_client import AsrWorkerClient, WorkerInferenceError, WorkerLanguageError, WorkerUnavailable
+from bhasha_bridge.asr_worker import SwappableAsrManager, dispatch
 from bhasha_bridge.audio import AudioValidationError
-from bhasha_bridge.providers.indicconformer import AsrLoadingError,AsrResult
+from bhasha_bridge.contracts import Language
+from bhasha_bridge.providers.indicconformer import AsrLoadingError, AsrResult
 from bhasha_bridge.launch_speech import stop_child
 
 
@@ -58,6 +59,37 @@ class WorkerProtocolTests(unittest.TestCase):
         child=Mock();child.poll.return_value=None;child.wait.side_effect=[subprocess.TimeoutExpired('test',1),0]
         stop_child(child,grace=.01);child.terminate.assert_called_once();child.kill.assert_called_once()
         stop_child(None)
+
+    def test_swappable_manager_and_bidirectional_client(self):
+        created=[]
+        def make_rec(language,checkpoint):
+            rec=Mock();rec.language=language;rec.loaded=True
+            rec.transcribe_measured.return_value=AsrResult(f'EXPLICIT {language.value} DOUBLE',.1,.2,1.0)
+            created.append((language,checkpoint,rec))
+            return rec
+        with TemporaryDirectory() as directory:
+            kn,hi=Path(directory)/'kn.nemo',Path(directory)/'hi.nemo'
+            kn.touch();hi.touch()
+            manager=SwappableAsrManager({Language.KANNADA:kn,Language.HINDI:hi},_factory=make_rec)
+            status,health=dispatch(manager,'/health',b'','inst')
+            self.assertEqual(status,200);self.assertEqual(health['languages'],['hi','kn']);self.assertFalse(health['loaded'])
+            status,res=dispatch(manager,'/transcribe?lang=hi',b'wav','inst')
+            self.assertEqual(status,200);self.assertEqual(res['language'],'hi')
+            self.assertEqual(manager.active_language,'hi')
+            status,res=dispatch(manager,'/transcribe?lang=kn',b'wav','inst')
+            self.assertEqual(status,200);self.assertEqual(res['language'],'kn')
+            self.assertEqual(manager.active_language,'kn')
+            self.assertEqual(len(created),2)
+            self.assertEqual(dispatch(manager,'/transcribe?lang=en',b'wav','inst')[0],400)
+            single=SwappableAsrManager({Language.KANNADA:kn},_factory=make_rec)
+            self.assertEqual(dispatch(single,'/transcribe?lang=hi',b'wav','inst'), (400,{'error':'language_not_configured'}))
+        factory,conn=self.connection(200,json.dumps({'transcript':'EXPLICIT TEST हिन्दी','language':'hi','timing':{}}).encode())
+        out=AsrWorkerClient('/test',connection_factory=factory).recognize(b'wav','hi')
+        self.assertEqual(out['language'],'hi')
+        self.assertEqual(conn.request.call_args.args[1],'/transcribe?lang=hi')
+        factory,conn=self.connection(400,json.dumps({'error':'language_not_configured'}).encode())
+        with self.assertRaises(WorkerLanguageError):AsrWorkerClient('/test',connection_factory=factory).recognize(b'wav','hi')
+        with self.assertRaises(WorkerLanguageError):AsrWorkerClient('/test',connection_factory=factory).recognize(b'wav','en')
 
 
 @unittest.skipUnless(sys.platform=='linux','Owner-private Unix worker lifecycle is tested in WSL')

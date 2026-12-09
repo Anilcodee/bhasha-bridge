@@ -12,7 +12,12 @@ from pathlib import Path
 import tarfile
 import urllib.request
 
-from inspect_fleurs_archive import BoundedReader, URL
+from inspect_fleurs_archive import BoundedReader
+
+FLEURS_URLS = {
+    'kn': ('kn_in', 'https://storage.googleapis.com/xtreme_translations/FLEURS102/kn_in.tar.gz'),
+    'hi': ('hi_in', 'https://storage.googleapis.com/xtreme_translations/FLEURS102/hi_in.tar.gz'),
+}
 
 
 def prepare_pcm(records, directory):
@@ -40,7 +45,10 @@ def prepare_pcm(records, directory):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--directory', type=Path, required=True)
+    p.add_argument('--language', choices=['kn', 'hi'], default='kn')
+    p.add_argument('--limit', type=int, default=3)
     args = p.parse_args()
+    split_code, archive_url = FLEURS_URLS[args.language]
     manifest = args.directory / 'manifest.json'
     if manifest.exists():
         records = json.loads(manifest.read_text(encoding='utf-8'))
@@ -51,33 +59,33 @@ def main():
     args.directory.mkdir(parents=True, exist_ok=True)
     references = {}
     records = []
-    with urllib.request.urlopen(URL, timeout=60) as response:
+    with urllib.request.urlopen(archive_url, timeout=60) as response:
         generation = response.headers.get('x-goog-generation')
         stream = BoundedReader(response)
         with tarfile.open(fileobj=stream, mode='r|gz') as archive:
             for member in archive:
-                if member.name == 'kn_in/dev.tsv':
+                if member.name == f'{split_code}/dev.tsv':
                     text = archive.extractfile(member).read().decode('utf-8')
                     (args.directory / 'publisher-dev.tsv').write_text(text, encoding='utf-8')
                     rows = list(csv.reader(io.StringIO(text), delimiter='\t'))
                     print('Publisher first TSV record:', rows[0], flush=True)
                     references = {r[1]: r for r in rows}
-                elif member.isfile() and member.name.startswith('kn_in/audio/dev/') and member.name.endswith('.wav'):
+                elif member.isfile() and member.name.startswith(f'{split_code}/audio/dev/') and member.name.endswith('.wav'):
                     row = references[Path(member.name).name]
                     audio = archive.extractfile(member).read()
                     path = args.directory / Path(member.name).name
                     path.write_bytes(audio)
-                    records.append(dict(id='fleurs-kn-dev-' + row[0], language='kn', wav=str(path),
+                    records.append(dict(id=f'fleurs-{args.language}-dev-' + row[0], language=args.language, wav=str(path),
                         reference=row[3], raw_reference=row[2], reference_status='verified',
                         reference_verification='Exact publisher TSV transcription; no independent native/clinical adjudication',
-                        audio_provenance=URL + '#' + member.name,
+                        audio_provenance=archive_url + '#' + member.name,
                         license_or_consent='Google FLEURS, CC BY 4.0; https://huggingface.co/datasets/google/fleurs',
                         sha256=hashlib.sha256(audio).hexdigest(), archive_generation=generation))
-                    if len(records) == 3:
+                    if len(records) == args.limit:
                         break
         print('compressed_bytes_read', stream.count, flush=True)
-    if len(records) != 3:
-        raise RuntimeError('Three actual audio/reference pairs were not obtained')
+    if len(records) != args.limit:
+        raise RuntimeError(f'{args.limit} actual audio/reference pairs were not obtained')
     prepare_pcm(records, args.directory)
     manifest.write_text(json.dumps(records, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     print(json.dumps(records, ensure_ascii=False, indent=2))

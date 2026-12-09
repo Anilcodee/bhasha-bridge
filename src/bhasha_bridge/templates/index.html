@@ -13,9 +13,12 @@
       <p class="intro">Hindi <span aria-hidden="true">&harr;</span> Kannada interpretation,
         with English clinical code-mixing.</p>
       <aside role="status">
-        {% if speech_configured %}
-        <strong>Kannada speech to Hindi text research prototype.</strong>
-        <p>Use a short fictional, consented recording or licensed public WAV. Confirm the Kannada transcript before translation, then review the Hindi text. No spoken output or clinical validation.</p>
+        {% if speech_configured and tts_configured %}
+        <strong>Two-way speech interpretation research prototype.</strong>
+        <p>Use a short fictional, consented recording or licensed public WAV. Confirm the transcript before translation, then review the translated text before spoken playback. No clinical validation.</p>
+        {% elif speech_configured %}
+        <strong>Kannada / Hindi speech to text research prototype.</strong>
+        <p>Use a short fictional, consented recording or licensed public WAV. Confirm the transcript before translation, then review the translated text. Spoken output is unconfigured; no clinical validation.</p>
         {% elif translation_configured %}
         <strong>Text translation baseline. Speech controls remain unavailable.</strong>
         <p>Enter a short fictional utterance and review the translated text. Medical terms,
@@ -58,10 +61,12 @@
       </section>
       {% if speech_configured %}
       <section id="speech-section" aria-labelledby="speech-title">
-        <h2 id="speech-title">Kannada speech → Hindi text</h2>
+        <h2 id="speech-title">Two-way speech interpretation</h2>
         <p>Short complete turns, preferably 5–10 seconds (maximum 30). This is not streaming recognition. Microphone audio stays in memory; it is not automatically saved. Audio is released after processing. Save an agreed research WAV before choosing Transcribe.</p>
         <fieldset>
-          <legend>1. Record or choose a WAV</legend>
+          <legend>1. Choose direction, record or choose a WAV</legend>
+          <label for="speech-direction">Speech direction</label>
+          <select id="speech-direction"><option value="kn-hi">Kannada speech to Hindi</option><option value="hi-kn">Hindi speech to Kannada</option></select>
           <label for="audio-kind">Audio permission basis</label>
           <select id="audio-kind"><option value="fictional-consented">Fictional scenario, speaker consent obtained</option><option value="licensed-public">Appropriately licensed public recording (for example, FLEURS)</option></select>
           <label><input id="audio-permission" type="checkbox"> I have the appropriate permission. This contains no real patient information.</label>
@@ -74,25 +79,26 @@
           <div class="actions"><button id="speech-discard" type="button" disabled>Discard turn and audio</button><button id="speech-transcribe" type="button" disabled>Transcribe Kannada audio</button></div>
         </fieldset>
         <fieldset>
-          <legend>2. Check and confirm the Kannada transcript</legend>
+          <legend>2. Check and confirm the transcript</legend>
           <details><summary>Original ASR output (unverified)</summary><pre id="asr-original" lang="kn"></pre></details>
-          <label for="speech-transcript">Kannada transcript — correct recognition errors</label>
+          <label id="speech-transcript-label" for="speech-transcript">Kannada transcript — correct recognition errors</label>
           <textarea id="speech-transcript" lang="kn" rows="3" maxlength="2000" disabled></textarea>
           <label for="speech-mode">Translation mode</label>
           <select id="speech-mode"><option value="baseline">Baseline (unmodified)</option><option value="glossary">Glossary assistance (provisional experiment)</option></select>
           <button id="speech-confirm" type="button" disabled>Confirm Kannada transcript and translate to Hindi</button>
         </fieldset>
         <fieldset>
-          <legend>3. Review the Hindi text</legend>
-          <label for="speech-translation">Hindi text — review and correct before communication</label>
+          <legend>3. Review the translated text</legend>
+          <label id="speech-translation-label" for="speech-translation">Hindi text — review and correct before communication</label>
           <textarea id="speech-translation" lang="hi" rows="3" maxlength="4000" disabled></textarea>
           <details><summary>Original model translation (unverified)</summary><pre id="speech-model-translation" lang="hi"></pre></details>
           <ul id="speech-warnings" aria-label="Speech translation heuristic warnings"></ul>
           <p id="speech-matches"></p>
           <p>Warnings refer to the original generated translation. Manual edits require your own review. No warnings does not establish clinical safety.</p>
-          <button id="speech-review" type="button" disabled>Mark this Hindi text as reviewed by me</button>
+          <div class="actions"><button id="speech-review" type="button" disabled>Mark this Hindi text as reviewed by me</button><button id="speech-play" type="button" disabled data-tts-configured="{{ 'true' if tts_configured else 'false' }}">{{ 'Play reviewed translation' if tts_configured else 'Play translation (TTS unconfigured)' }}</button></div>
+          <audio id="speech-output-audio" controls hidden aria-label="Play reviewed translation audio"></audio>
         </fieldset>
-        <p id="speech-status" role="status" aria-live="polite">Ready for a local audio turn. Both models load lazily on first use.</p>
+        <p id="speech-status" role="status" aria-live="polite">Ready for a local audio turn. Models load lazily on first use.</p>
       </section>
       {% endif %}
       <footer>Planned as a communication aid. Outputs require human review; clinical validation

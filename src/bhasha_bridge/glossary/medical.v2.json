@@ -1,0 +1,2775 @@
+{
+  "schema_version": 1,
+  "version": "0.2.0-candidate",
+  "terms": [
+    {
+      "id": "fever",
+      "english": "fever",
+      "preferred": {
+        "hi": "बुखार",
+        "kn": "ಜ್ವರ"
+      },
+      "aliases": {
+        "en": [
+          "fever"
+        ],
+        "hi": [
+          "बुखार"
+        ],
+        "kn": [
+          "ಜ್ವರ",
+          "ಜ್ವರವಿದೆ",
+          "ಜ್ವರವಿಲ್ಲ",
+          "ಜ್ವರದಿಂದ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "cough",
+      "english": "cough",
+      "preferred": {
+        "hi": "खांसी",
+        "kn": "ಕೆಮ್ಮು"
+      },
+      "aliases": {
+        "en": [
+          "cough"
+        ],
+        "hi": [
+          "खांसी",
+          "खाँसी"
+        ],
+        "kn": [
+          "ಕೆಮ್ಮು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "headache",
+      "english": "headache",
+      "preferred": {
+        "hi": "सिरदर्द",
+        "kn": "ತಲೆನೋವು"
+      },
+      "aliases": {
+        "en": [
+          "headache"
+        ],
+        "hi": [
+          "सिरदर्द"
+        ],
+        "kn": [
+          "ತಲೆನೋವು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "pain",
+      "english": "pain",
+      "preferred": {
+        "hi": "दर्द",
+        "kn": "ನೋವು"
+      },
+      "aliases": {
+        "en": [
+          "pain"
+        ],
+        "hi": [
+          "दर्द"
+        ],
+        "kn": [
+          "ನೋವು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "stomach_pain",
+      "english": "stomach pain",
+      "preferred": {
+        "hi": "पेट दर्द",
+        "kn": "ಹೊಟ್ಟೆ ನೋವು"
+      },
+      "aliases": {
+        "en": [
+          "stomach pain"
+        ],
+        "hi": [
+          "पेट दर्द"
+        ],
+        "kn": [
+          "ಹೊಟ್ಟೆ ನೋವು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "vomiting",
+      "english": "vomiting",
+      "preferred": {
+        "hi": "उल्टी",
+        "kn": "ವಾಂತಿ"
+      },
+      "aliases": {
+        "en": [
+          "vomiting"
+        ],
+        "hi": [
+          "उल्टी"
+        ],
+        "kn": [
+          "ವಾಂತಿ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "diarrhea",
+      "english": "diarrhea",
+      "preferred": {
+        "hi": "दस्त",
+        "kn": "ಅತಿಸಾರ"
+      },
+      "aliases": {
+        "en": [
+          "diarrhea"
+        ],
+        "hi": [
+          "दस्त"
+        ],
+        "kn": [
+          "ಅತಿಸಾರ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "dizziness",
+      "english": "dizziness",
+      "preferred": {
+        "hi": "चक्कर",
+        "kn": "ತಲೆಸುತ್ತು"
+      },
+      "aliases": {
+        "en": [
+          "dizziness"
+        ],
+        "hi": [
+          "चक्कर"
+        ],
+        "kn": [
+          "ತಲೆಸುತ್ತು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "fatigue",
+      "english": "fatigue",
+      "preferred": {
+        "hi": "थकान",
+        "kn": "ಆಯಾಸ"
+      },
+      "aliases": {
+        "en": [
+          "fatigue"
+        ],
+        "hi": [
+          "थकान"
+        ],
+        "kn": [
+          "ಆಯಾಸ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "breathlessness",
+      "english": "breathlessness",
+      "preferred": {
+        "hi": "सांस की तकलीफ",
+        "kn": "ಉಸಿರಾಟದ ತೊಂದರೆ"
+      },
+      "aliases": {
+        "en": [
+          "breathlessness"
+        ],
+        "hi": [
+          "सांस की तकलीफ"
+        ],
+        "kn": [
+          "ಉಸಿರಾಟದ ತೊಂದರೆ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "rash",
+      "english": "rash",
+      "preferred": {
+        "hi": "चकत्ते",
+        "kn": "ದದ್ದು"
+      },
+      "aliases": {
+        "en": [
+          "rash"
+        ],
+        "hi": [
+          "चकत्ते"
+        ],
+        "kn": [
+          "ದದ್ದು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "swelling",
+      "english": "swelling",
+      "preferred": {
+        "hi": "सूजन",
+        "kn": "ಊತ"
+      },
+      "aliases": {
+        "en": [
+          "swelling"
+        ],
+        "hi": [
+          "सूजन"
+        ],
+        "kn": [
+          "ಊತ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "allergy",
+      "english": "allergy",
+      "preferred": {
+        "hi": "एलर्जी",
+        "kn": "ಅಲರ್ಜಿ"
+      },
+      "aliases": {
+        "en": [
+          "allergy",
+          "allergic"
+        ],
+        "hi": [
+          "एलर्जी",
+          "एलर्जी"
+        ],
+        "kn": [
+          "ಅಲರ್ಜಿ",
+          "ಅಲರ್ಜಿ"
+        ]
+      },
+      "category": "finding",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "infection",
+      "english": "infection",
+      "preferred": {
+        "hi": "संक्रमण",
+        "kn": "ಸೋಂಕು"
+      },
+      "aliases": {
+        "en": [
+          "infection"
+        ],
+        "hi": [
+          "संक्रमण"
+        ],
+        "kn": [
+          "ಸೋಂಕು"
+        ]
+      },
+      "category": "finding",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "bacterial",
+      "english": "bacterial",
+      "preferred": {
+        "hi": "जीवाणु",
+        "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ"
+      },
+      "aliases": {
+        "en": [
+          "bacterial"
+        ],
+        "hi": [
+          "जीवाणु"
+        ],
+        "kn": [
+          "ಬ್ಯಾಕ್ಟೀರಿಯಾ"
+        ]
+      },
+      "category": "antibiotic",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "viral",
+      "english": "viral",
+      "preferred": {
+        "hi": "वायरस",
+        "kn": "ವೈರಸ್"
+      },
+      "aliases": {
+        "en": [
+          "viral"
+        ],
+        "hi": [
+          "वायरस"
+        ],
+        "kn": [
+          "ವೈರಸ್"
+        ]
+      },
+      "category": "antibiotic",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "antibiotic",
+      "english": "antibiotic",
+      "preferred": {
+        "hi": "एंटीबायोटिक",
+        "kn": "ಆಂಟಿಬಯೋಟಿಕ್"
+      },
+      "aliases": {
+        "en": [
+          "antibiotic",
+          "antibiotics"
+        ],
+        "hi": [
+          "एंटीबायोटिक",
+          "एंटीबायोटिक्स"
+        ],
+        "kn": [
+          "ಆಂಟಿಬಯೋಟಿಕ್",
+          "ಆಂಟಿಬಯೋಟಿಕ್ಸ್"
+        ]
+      },
+      "category": "antibiotic",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "resistance",
+      "english": "resistance",
+      "preferred": {
+        "hi": "प्रतिरोध",
+        "kn": "ಪ್ರತಿರೋಧ"
+      },
+      "aliases": {
+        "en": [
+          "resistance"
+        ],
+        "hi": [
+          "प्रतिरोध"
+        ],
+        "kn": [
+          "ಪ್ರತಿರೋಧ"
+        ]
+      },
+      "category": "antibiotic",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "paracetamol",
+      "english": "paracetamol",
+      "preferred": {
+        "hi": "पैरासिटामोल",
+        "kn": "ಪ್ಯಾರಸಿಟಮಾಲ್"
+      },
+      "aliases": {
+        "en": [
+          "paracetamol"
+        ],
+        "hi": [
+          "पैरासिटामोल",
+          "पैरासेटामोल"
+        ],
+        "kn": [
+          "ಪ್ಯಾರಸಿಟಮಾಲ್",
+          "ಪ್ಯಾರಸಿಟಮಾಲ್ ಅನ್ನು"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "amoxicillin",
+      "english": "amoxicillin",
+      "preferred": {
+        "hi": "अमोक्सिसिलिन",
+        "kn": "ಅಮೋಕ್ಸಿಸಿಲಿನ್"
+      },
+      "aliases": {
+        "en": [
+          "amoxicillin"
+        ],
+        "hi": [
+          "अमोक्सिसिलिन"
+        ],
+        "kn": [
+          "ಅಮೋಕ್ಸಿಸಿಲಿನ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "penicillin",
+      "english": "penicillin",
+      "preferred": {
+        "hi": "पेनिसिलिन",
+        "kn": "ಪೆನಿಸಿಲಿನ್"
+      },
+      "aliases": {
+        "en": [
+          "penicillin"
+        ],
+        "hi": [
+          "पेनिसिलिन"
+        ],
+        "kn": [
+          "ಪೆನಿಸಿಲಿನ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "metformin",
+      "english": "metformin",
+      "preferred": {
+        "hi": "मेटफॉर्मिन",
+        "kn": "ಮೆಟ್ಫಾರ್ಮಿನ್"
+      },
+      "aliases": {
+        "en": [
+          "metformin"
+        ],
+        "hi": [
+          "मेटफॉर्मिन"
+        ],
+        "kn": [
+          "ಮೆಟ್ಫಾರ್ಮಿನ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "insulin",
+      "english": "insulin",
+      "preferred": {
+        "hi": "इंसुलिन",
+        "kn": "ಇನ್ಸುಲಿನ್"
+      },
+      "aliases": {
+        "en": [
+          "insulin"
+        ],
+        "hi": [
+          "इंसुलिन"
+        ],
+        "kn": [
+          "ಇನ್ಸುಲಿನ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "ibuprofen",
+      "english": "ibuprofen",
+      "preferred": {
+        "hi": "इबुप्रोफेन",
+        "kn": "ಐಬುಪ್ರೊಫೆನ್"
+      },
+      "aliases": {
+        "en": [
+          "ibuprofen"
+        ],
+        "hi": [
+          "इबुप्रोफेन"
+        ],
+        "kn": [
+          "ಐಬುಪ್ರೊಫೆನ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "azithromycin",
+      "english": "azithromycin",
+      "preferred": {
+        "hi": "एजिथ्रोमाइसिन",
+        "kn": "ಅಜಿಥ್ರೊಮೈಸಿನ್"
+      },
+      "aliases": {
+        "en": [
+          "azithromycin"
+        ],
+        "hi": [
+          "एजिथ्रोमाइसिन"
+        ],
+        "kn": [
+          "ಅಜಿಥ್ರೊಮೈಸಿನ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "cetirizine",
+      "english": "cetirizine",
+      "preferred": {
+        "hi": "सेटिरिजिन",
+        "kn": "ಸೆಟಿರಿಜಿನ್"
+      },
+      "aliases": {
+        "en": [
+          "cetirizine"
+        ],
+        "hi": [
+          "सेटिरिजिन"
+        ],
+        "kn": [
+          "ಸೆಟಿರಿಜಿನ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "ors",
+      "english": "ORS",
+      "preferred": {
+        "hi": "ओआरएस",
+        "kn": "ಓಆರ್ಎಸ್"
+      },
+      "aliases": {
+        "en": [
+          "ORS"
+        ],
+        "hi": [
+          "ओआरएस"
+        ],
+        "kn": [
+          "ಓಆರ್ಎಸ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "exact",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "blood_pressure",
+      "english": "blood pressure",
+      "preferred": {
+        "hi": "रक्तचाप",
+        "kn": "ರಕ್ತದೊತ್ತಡ"
+      },
+      "aliases": {
+        "en": [
+          "blood pressure",
+          "BP"
+        ],
+        "hi": [
+          "रक्तचाप",
+          "बीपी",
+          "बी. पी."
+        ],
+        "kn": [
+          "ರಕ್ತದೊತ್ತಡ",
+          "ಬಿಪಿ",
+          "ರಕ್ತದೊತ್ತಡವು"
+        ]
+      },
+      "category": "vital",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "pulse",
+      "english": "pulse",
+      "preferred": {
+        "hi": "नाड़ी",
+        "kn": "ನಾಡಿ"
+      },
+      "aliases": {
+        "en": [
+          "pulse"
+        ],
+        "hi": [
+          "नाड़ी"
+        ],
+        "kn": [
+          "ನಾಡಿ"
+        ]
+      },
+      "category": "vital",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "temperature",
+      "english": "temperature",
+      "preferred": {
+        "hi": "तापमान",
+        "kn": "ತಾಪಮಾನ"
+      },
+      "aliases": {
+        "en": [
+          "temperature"
+        ],
+        "hi": [
+          "तापमान"
+        ],
+        "kn": [
+          "ತಾಪಮಾನ"
+        ]
+      },
+      "category": "vital",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "oxygen",
+      "english": "oxygen saturation",
+      "preferred": {
+        "hi": "ऑक्सीजन",
+        "kn": "ಆಮ್ಲಜನಕ"
+      },
+      "aliases": {
+        "en": [
+          "oxygen saturation"
+        ],
+        "hi": [
+          "ऑक्सीजन"
+        ],
+        "kn": [
+          "ಆಮ್ಲಜನಕ"
+        ]
+      },
+      "category": "vital",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "weight",
+      "english": "weight",
+      "preferred": {
+        "hi": "वजन",
+        "kn": "ತೂಕ"
+      },
+      "aliases": {
+        "en": [
+          "weight"
+        ],
+        "hi": [
+          "वजन"
+        ],
+        "kn": [
+          "ತೂಕ"
+        ]
+      },
+      "category": "measurement",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "blood_sugar",
+      "english": "blood sugar",
+      "preferred": {
+        "hi": "रक्त शर्करा",
+        "kn": "ರಕ್ತದ ಸಕ್ಕರೆ"
+      },
+      "aliases": {
+        "en": [
+          "blood sugar",
+          "sugar"
+        ],
+        "hi": [
+          "रक्त शर्करा"
+        ],
+        "kn": [
+          "ರಕ್ತದ ಸಕ್ಕರೆ"
+        ]
+      },
+      "category": "test",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "blood_test",
+      "english": "blood test",
+      "preferred": {
+        "hi": "रक्त जांच",
+        "kn": "ರಕ್ತ ಪರೀಕ್ಷೆ"
+      },
+      "aliases": {
+        "en": [
+          "blood test"
+        ],
+        "hi": [
+          "रक्त जांच"
+        ],
+        "kn": [
+          "ರಕ್ತ ಪರೀಕ್ಷೆ"
+        ]
+      },
+      "category": "test",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "urine_test",
+      "english": "urine test",
+      "preferred": {
+        "hi": "पेशाब की जांच",
+        "kn": "ಮೂತ್ರ ಪರೀಕ್ಷೆ"
+      },
+      "aliases": {
+        "en": [
+          "urine test"
+        ],
+        "hi": [
+          "पेशाब की जांच"
+        ],
+        "kn": [
+          "ಮೂತ್ರ ಪರೀಕ್ಷೆ"
+        ]
+      },
+      "category": "test",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "hba1c",
+      "english": "HbA1c",
+      "preferred": {
+        "hi": "एचबीए1सी",
+        "kn": "ಎಚ್ಬಿಎ1ಸಿ"
+      },
+      "aliases": {
+        "en": [
+          "HbA1c"
+        ],
+        "hi": [
+          "एचबीए1सी"
+        ],
+        "kn": [
+          "ಎಚ್ಬಿಎ1ಸಿ"
+        ]
+      },
+      "category": "test",
+      "rule": "exact",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "cbc",
+      "english": "CBC",
+      "preferred": {
+        "hi": "सीबीसी",
+        "kn": "ಸಿಬಿಸಿ"
+      },
+      "aliases": {
+        "en": [
+          "CBC"
+        ],
+        "hi": [
+          "सीबीसी"
+        ],
+        "kn": [
+          "ಸಿಬಿಸಿ"
+        ]
+      },
+      "category": "test",
+      "rule": "exact",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "xray",
+      "english": "X-ray",
+      "preferred": {
+        "hi": "एक्स रे",
+        "kn": "ಎಕ್ಸ್ ರೇ"
+      },
+      "aliases": {
+        "en": [
+          "X-ray"
+        ],
+        "hi": [
+          "एक्स रे"
+        ],
+        "kn": [
+          "ಎಕ್ಸ್ ರೇ"
+        ]
+      },
+      "category": "test",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "diabetes",
+      "english": "diabetes",
+      "preferred": {
+        "hi": "मधुमेह",
+        "kn": "ಮಧುಮೇಹ"
+      },
+      "aliases": {
+        "en": [
+          "diabetes"
+        ],
+        "hi": [
+          "मधुमेह"
+        ],
+        "kn": [
+          "ಮಧುಮೇಹ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "hypertension",
+      "english": "hypertension",
+      "preferred": {
+        "hi": "उच्च रक्तचाप",
+        "kn": "ಅಧಿಕ ರಕ್ತದೊತ್ತಡ"
+      },
+      "aliases": {
+        "en": [
+          "hypertension"
+        ],
+        "hi": [
+          "उच्च रक्तचाप"
+        ],
+        "kn": [
+          "ಅಧಿಕ ರಕ್ತದೊತ್ತಡ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "asthma",
+      "english": "asthma",
+      "preferred": {
+        "hi": "अस्थमा",
+        "kn": "ಅಸ್ತಮಾ"
+      },
+      "aliases": {
+        "en": [
+          "asthma"
+        ],
+        "hi": [
+          "अस्थमा"
+        ],
+        "kn": [
+          "ಅಸ್ತಮಾ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "tablet",
+      "english": "tablet",
+      "preferred": {
+        "hi": "गोली",
+        "kn": "ಮಾತ್ರೆ"
+      },
+      "aliases": {
+        "en": [
+          "tablet",
+          "tablets"
+        ],
+        "hi": [
+          "गोली",
+          "गोलियां",
+          "गोलियाँ",
+          "टैबलेट"
+        ],
+        "kn": [
+          "ಮಾತ್ರೆ",
+          "ಮಾತ್ರೆಗಳು",
+          "ಮಾತ್ರೆಯನ್ನು",
+          "ಟ್ಯಾಬ್ಲೆಟ್"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "medicine",
+      "english": "medicine",
+      "preferred": {
+        "hi": "दवा",
+        "kn": "ಔಷಧ"
+      },
+      "aliases": {
+        "en": [
+          "medicine"
+        ],
+        "hi": [
+          "दवा"
+        ],
+        "kn": [
+          "ಔಷಧ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "prescription",
+      "english": "prescription",
+      "preferred": {
+        "hi": "पर्चा",
+        "kn": "ಚೀಟಿ"
+      },
+      "aliases": {
+        "en": [
+          "prescription"
+        ],
+        "hi": [
+          "पर्चा"
+        ],
+        "kn": [
+          "ಚೀಟಿ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "doctor",
+      "english": "doctor",
+      "preferred": {
+        "hi": "डॉक्टर",
+        "kn": "ವೈದ್ಯ"
+      },
+      "aliases": {
+        "en": [
+          "doctor"
+        ],
+        "hi": [
+          "डॉक्टर"
+        ],
+        "kn": [
+          "ವೈದ್ಯ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "hospital",
+      "english": "hospital",
+      "preferred": {
+        "hi": "अस्पताल",
+        "kn": "ಆಸ್ಪತ್ರೆ"
+      },
+      "aliases": {
+        "en": [
+          "hospital"
+        ],
+        "hi": [
+          "अस्पताल"
+        ],
+        "kn": [
+          "ಆಸ್ಪತ್ರೆ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "follow_up",
+      "english": "follow-up",
+      "preferred": {
+        "hi": "फिर से जांच",
+        "kn": "ಮರುಪರಿಶೀಲನೆ"
+      },
+      "aliases": {
+        "en": [
+          "follow-up"
+        ],
+        "hi": [
+          "फिर से जांच"
+        ],
+        "kn": [
+          "ಮರುಪರಿಶೀಲನೆ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "vaccine",
+      "english": "vaccine",
+      "preferred": {
+        "hi": "टीका",
+        "kn": "ಲಸಿಕೆ"
+      },
+      "aliases": {
+        "en": [
+          "vaccine"
+        ],
+        "hi": [
+          "टीका"
+        ],
+        "kn": [
+          "ಲಸಿಕೆ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "pregnancy",
+      "english": "pregnancy",
+      "preferred": {
+        "hi": "गर्भावस्था",
+        "kn": "ಗರ್ಭಾವಸ್ಥೆ"
+      },
+      "aliases": {
+        "en": [
+          "pregnancy"
+        ],
+        "hi": [
+          "गर्भावस्था"
+        ],
+        "kn": [
+          "ಗರ್ಭಾವಸ್ಥೆ"
+        ]
+      },
+      "category": "finding",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "dose",
+      "english": "dose",
+      "preferred": {
+        "hi": "खुराक",
+        "kn": "ಡೋಸ್"
+      },
+      "aliases": {
+        "en": [
+          "dose"
+        ],
+        "hi": [
+          "खुराक"
+        ],
+        "kn": [
+          "ಡೋಸ್"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "sore_throat",
+      "english": "sore throat",
+      "preferred": {
+        "hi": "गले में दर्द",
+        "kn": "ಗಂಟಲು ನೋವು"
+      },
+      "aliases": {
+        "en": [
+          "sore throat",
+          "throat pain"
+        ],
+        "hi": [
+          "गले में दर्द",
+          "गला दर्द",
+          "गले की खराश"
+        ],
+        "kn": [
+          "ಗಂಟಲು ನೋವು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "chest_pain",
+      "english": "chest pain",
+      "preferred": {
+        "hi": "सीने में दर्द",
+        "kn": "ಎದೆ ನೋವು"
+      },
+      "aliases": {
+        "en": [
+          "chest pain"
+        ],
+        "hi": [
+          "सीने में दर्द",
+          "छाती में दर्द"
+        ],
+        "kn": [
+          "ಎದೆ ನೋವು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "back_pain",
+      "english": "back pain",
+      "preferred": {
+        "hi": "पीठ दर्द",
+        "kn": "ಬೆನ್ನು ನೋವು"
+      },
+      "aliases": {
+        "en": [
+          "back pain"
+        ],
+        "hi": [
+          "पीठ दर्द",
+          "कमर दर्द"
+        ],
+        "kn": [
+          "ಬೆನ್ನು ನೋವು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "joint_pain",
+      "english": "joint pain",
+      "preferred": {
+        "hi": "जोड़ों में दर्द",
+        "kn": "ಸಂಧಿ ನೋವು"
+      },
+      "aliases": {
+        "en": [
+          "joint pain"
+        ],
+        "hi": [
+          "जोड़ों में दर्द",
+          "जोड़ों का दर्द"
+        ],
+        "kn": [
+          "ಸಂಧಿ ನೋವು",
+          "ಕೀಲು ನೋವು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "body_ache",
+      "english": "body ache",
+      "preferred": {
+        "hi": "बदन दर्द",
+        "kn": "ಮೈ ಕೈ ನೋವು"
+      },
+      "aliases": {
+        "en": [
+          "body ache",
+          "body pain"
+        ],
+        "hi": [
+          "बदन दर्द",
+          "शरीर दर्द"
+        ],
+        "kn": [
+          "ಮೈ ಕೈ ನೋವು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "cold",
+      "english": "cold",
+      "preferred": {
+        "hi": "जुकाम",
+        "kn": "ಶೀತ"
+      },
+      "aliases": {
+        "en": [
+          "cold",
+          "common cold"
+        ],
+        "hi": [
+          "जुकाम",
+          "सर्दी"
+        ],
+        "kn": [
+          "ಶೀತ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "chills",
+      "english": "chills",
+      "preferred": {
+        "hi": "कंपकंपी",
+        "kn": "ಚಳಿ"
+      },
+      "aliases": {
+        "en": [
+          "chills"
+        ],
+        "hi": [
+          "कंपकंपी",
+          "ठंड लगना"
+        ],
+        "kn": [
+          "ಚಳಿ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "nausea",
+      "english": "nausea",
+      "preferred": {
+        "hi": "मतली",
+        "kn": "ವಾಕರಿಕೆ"
+      },
+      "aliases": {
+        "en": [
+          "nausea"
+        ],
+        "hi": [
+          "मतली",
+          "जी मिचलाना"
+        ],
+        "kn": [
+          "ವಾಕರಿಕೆ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "constipation",
+      "english": "constipation",
+      "preferred": {
+        "hi": "कब्ज",
+        "kn": "ಮಲಬದ್ಧತೆ"
+      },
+      "aliases": {
+        "en": [
+          "constipation"
+        ],
+        "hi": [
+          "कब्ज"
+        ],
+        "kn": [
+          "ಮಲಬದ್ಧತೆ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "appetite_loss",
+      "english": "loss of appetite",
+      "preferred": {
+        "hi": "भूख न लगना",
+        "kn": "ಹಸಿವಾಗದಿರುವುದು"
+      },
+      "aliases": {
+        "en": [
+          "loss of appetite",
+          "no appetite"
+        ],
+        "hi": [
+          "भूख न लगना"
+        ],
+        "kn": [
+          "ಹಸಿವಾಗದಿರುವುದು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "weakness",
+      "english": "weakness",
+      "preferred": {
+        "hi": "कमजोरी",
+        "kn": "ದೌರ್ಬಲ್ಯ"
+      },
+      "aliases": {
+        "en": [
+          "weakness"
+        ],
+        "hi": [
+          "कमजोरी"
+        ],
+        "kn": [
+          "ದೌರ್ಬಲ್ಯ",
+          "ಸುಸ್ತು"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "itching",
+      "english": "itching",
+      "preferred": {
+        "hi": "खुजली",
+        "kn": "ತುರಿಕೆ"
+      },
+      "aliases": {
+        "en": [
+          "itching"
+        ],
+        "hi": [
+          "खुजली"
+        ],
+        "kn": [
+          "ತುರಿಕೆ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "bleeding",
+      "english": "bleeding",
+      "preferred": {
+        "hi": "रक्तस्राव",
+        "kn": "ರಕ್ತಸ್ರಾವ"
+      },
+      "aliases": {
+        "en": [
+          "bleeding"
+        ],
+        "hi": [
+          "रक्तस्राव",
+          "खून बहना"
+        ],
+        "kn": [
+          "ರಕ್ತಸ್ರಾವ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "dehydration",
+      "english": "dehydration",
+      "preferred": {
+        "hi": "निर्जलीकरण",
+        "kn": "ನಿರ್ಜಲೀಕರಣ"
+      },
+      "aliases": {
+        "en": [
+          "dehydration"
+        ],
+        "hi": [
+          "निर्जलीकरण",
+          "पानी की कमी"
+        ],
+        "kn": [
+          "ನಿರ್ಜಲೀಕರಣ"
+        ]
+      },
+      "category": "symptom",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "anemia",
+      "english": "anemia",
+      "preferred": {
+        "hi": "एनीमिया",
+        "kn": "ರಕ್ತಹೀನತೆ"
+      },
+      "aliases": {
+        "en": [
+          "anemia"
+        ],
+        "hi": [
+          "एनीमिया",
+          "खून की कमी"
+        ],
+        "kn": [
+          "ರಕ್ತಹೀನತೆ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "jaundice",
+      "english": "jaundice",
+      "preferred": {
+        "hi": "पीलिया",
+        "kn": "ಕಾಮಾಲೆ"
+      },
+      "aliases": {
+        "en": [
+          "jaundice"
+        ],
+        "hi": [
+          "पीलिया"
+        ],
+        "kn": [
+          "ಕಾಮಾಲೆ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "tuberculosis",
+      "english": "tuberculosis",
+      "preferred": {
+        "hi": "तपेदिक",
+        "kn": "ಕ್ಷಯರೋಗ"
+      },
+      "aliases": {
+        "en": [
+          "tuberculosis",
+          "TB"
+        ],
+        "hi": [
+          "तपेदिक",
+          "टीबी"
+        ],
+        "kn": [
+          "ಕ್ಷಯರೋಗ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "malaria",
+      "english": "malaria",
+      "preferred": {
+        "hi": "मलेरिया",
+        "kn": "ಮಲೇರಿಯಾ"
+      },
+      "aliases": {
+        "en": [
+          "malaria"
+        ],
+        "hi": [
+          "मलेरिया"
+        ],
+        "kn": [
+          "ಮಲೇರಿಯಾ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "dengue",
+      "english": "dengue",
+      "preferred": {
+        "hi": "डेंगू",
+        "kn": "ಡೆಂಗ್ಯೂ"
+      },
+      "aliases": {
+        "en": [
+          "dengue"
+        ],
+        "hi": [
+          "डेंगू"
+        ],
+        "kn": [
+          "ಡೆಂಗ್ಯೂ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "typhoid",
+      "english": "typhoid",
+      "preferred": {
+        "hi": "टाइफाइड",
+        "kn": "ಟೈಫಾಯಿಡ್"
+      },
+      "aliases": {
+        "en": [
+          "typhoid"
+        ],
+        "hi": [
+          "टाइफाइड"
+        ],
+        "kn": [
+          "ಟೈಫಾಯಿಡ್"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "pneumonia",
+      "english": "pneumonia",
+      "preferred": {
+        "hi": "निमोनिया",
+        "kn": "ನ್ಯುಮೋನಿಯಾ"
+      },
+      "aliases": {
+        "en": [
+          "pneumonia"
+        ],
+        "hi": [
+          "निमोनिया"
+        ],
+        "kn": [
+          "ನ್ಯುಮೋನಿಯಾ"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "thyroid",
+      "english": "thyroid",
+      "preferred": {
+        "hi": "थायरॉइड",
+        "kn": "ಥೈರಾಯ್ಡ್"
+      },
+      "aliases": {
+        "en": [
+          "thyroid"
+        ],
+        "hi": [
+          "थायरॉइड"
+        ],
+        "kn": [
+          "ಥೈರಾಯ್ಡ್"
+        ]
+      },
+      "category": "condition",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "seizure",
+      "english": "seizure",
+      "preferred": {
+        "hi": "दौरा",
+        "kn": "ಸೆಳೆತ"
+      },
+      "aliases": {
+        "en": [
+          "seizure",
+          "fits"
+        ],
+        "hi": [
+          "दौरा",
+          "दौरे"
+        ],
+        "kn": [
+          "ಸೆಳೆತ"
+        ]
+      },
+      "category": "finding",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "antenatal_care",
+      "english": "antenatal checkup",
+      "preferred": {
+        "hi": "प्रसव पूर्व जांच",
+        "kn": "ಪ್ರಸವಪೂರ್ವ ತಪಾಸಣೆ"
+      },
+      "aliases": {
+        "en": [
+          "antenatal checkup",
+          "ANC"
+        ],
+        "hi": [
+          "प्रसव पूर्व जांच"
+        ],
+        "kn": [
+          "ಪ್ರಸವಪೂರ್ವ ತಪಾಸಣೆ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "immunization",
+      "english": "immunization",
+      "preferred": {
+        "hi": "टीकाकरण",
+        "kn": "ಲಸಿಕಾಕರಣ"
+      },
+      "aliases": {
+        "en": [
+          "immunization",
+          "vaccination"
+        ],
+        "hi": [
+          "टीकाकरण"
+        ],
+        "kn": [
+          "ಲಸಿಕಾಕರಣ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "breastfeeding",
+      "english": "breastfeeding",
+      "preferred": {
+        "hi": "स्तनपान",
+        "kn": "ಸ್ತನ್ಯಪಾನ"
+      },
+      "aliases": {
+        "en": [
+          "breastfeeding"
+        ],
+        "hi": [
+          "स्तनपान"
+        ],
+        "kn": [
+          "ಸ್ತನ್ಯಪಾನ",
+          "ಹಾಲುಣಿಸುವಿಕೆ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "delivery",
+      "english": "delivery",
+      "preferred": {
+        "hi": "प्रसव",
+        "kn": "ಹೆರಿಗೆ"
+      },
+      "aliases": {
+        "en": [
+          "delivery",
+          "childbirth"
+        ],
+        "hi": [
+          "प्रसव"
+        ],
+        "kn": [
+          "ಹೆರಿಗೆ"
+        ]
+      },
+      "category": "finding",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "newborn",
+      "english": "newborn",
+      "preferred": {
+        "hi": "नवजात शिशु",
+        "kn": "ನವಜಾತ ಶಿಶು"
+      },
+      "aliases": {
+        "en": [
+          "newborn",
+          "newborn baby"
+        ],
+        "hi": [
+          "नवजात शिशु"
+        ],
+        "kn": [
+          "ನವಜಾತ ಶಿಶು"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "birth_weight",
+      "english": "birth weight",
+      "preferred": {
+        "hi": "जन्म के समय वजन",
+        "kn": "ಜನನ ತೂಕ"
+      },
+      "aliases": {
+        "en": [
+          "birth weight"
+        ],
+        "hi": [
+          "जन्म के समय वजन"
+        ],
+        "kn": [
+          "ಜನನ ತೂಕ"
+        ]
+      },
+      "category": "measurement",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "iron_folic_acid",
+      "english": "iron folic acid",
+      "preferred": {
+        "hi": "आयरन फोलिक एसिड",
+        "kn": "ಐರನ್ ಫೋಲಿಕ್ ಆಸಿಡ್"
+      },
+      "aliases": {
+        "en": [
+          "iron folic acid",
+          "IFA"
+        ],
+        "hi": [
+          "आयरन फोलिक एसिड"
+        ],
+        "kn": [
+          "ಐರನ್ ಫೋಲಿಕ್ ಆಸಿಡ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "calcium",
+      "english": "calcium",
+      "preferred": {
+        "hi": "कैल्शियम",
+        "kn": "ಕ್ಯಾಲ್ಸಿಯಂ"
+      },
+      "aliases": {
+        "en": [
+          "calcium"
+        ],
+        "hi": [
+          "कैल्शियम"
+        ],
+        "kn": [
+          "ಕ್ಯಾಲ್ಸಿಯಂ"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "zinc",
+      "english": "zinc",
+      "preferred": {
+        "hi": "जिंक",
+        "kn": "ಜಿಂಕ್"
+      },
+      "aliases": {
+        "en": [
+          "zinc"
+        ],
+        "hi": [
+          "जिंक"
+        ],
+        "kn": [
+          "ಜಿಂಕ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "vitamin_d",
+      "english": "vitamin D",
+      "preferred": {
+        "hi": "विटामिन डी",
+        "kn": "ವಿಟಮಿನ್ ಡಿ"
+      },
+      "aliases": {
+        "en": [
+          "vitamin D",
+          "vitamin-D"
+        ],
+        "hi": [
+          "विटामिन डी"
+        ],
+        "kn": [
+          "ವಿಟಮಿನ್ ಡಿ"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "cough_syrup",
+      "english": "cough syrup",
+      "preferred": {
+        "hi": "खांसी की सिरप",
+        "kn": "ಕೆಮ್ಮಿನ ಸಿರಪ್"
+      },
+      "aliases": {
+        "en": [
+          "cough syrup",
+          "syrup"
+        ],
+        "hi": [
+          "खांसी की सिरप"
+        ],
+        "kn": [
+          "ಕೆಮ್ಮಿನ ಸಿರಪ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "eye_drops",
+      "english": "eye drops",
+      "preferred": {
+        "hi": "आँख की दवा",
+        "kn": "ಕಣ್ಣಿನ ಹನಿ"
+      },
+      "aliases": {
+        "en": [
+          "eye drops"
+        ],
+        "hi": [
+          "आँख की दवा",
+          "आंख की दवाई"
+        ],
+        "kn": [
+          "ಕಣ್ಣಿನ ಹನಿ"
+        ]
+      },
+      "category": "medication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "ointment",
+      "english": "ointment",
+      "preferred": {
+        "hi": "मरहम",
+        "kn": "ಮುಲಾಮು"
+      },
+      "aliases": {
+        "en": [
+          "ointment",
+          "cream"
+        ],
+        "hi": [
+          "मरहम"
+        ],
+        "kn": [
+          "ಮುಲಾಮು"
+        ]
+      },
+      "category": "medication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "inhaler",
+      "english": "inhaler",
+      "preferred": {
+        "hi": "इनहेलर",
+        "kn": "ಇನ್ಹೇಲರ್"
+      },
+      "aliases": {
+        "en": [
+          "inhaler"
+        ],
+        "hi": [
+          "इनहेलर"
+        ],
+        "kn": [
+          "ಇನ್ಹೇಲರ್"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "injection",
+      "english": "injection",
+      "preferred": {
+        "hi": "इंजेक्शन",
+        "kn": "ಇಂಜೆಕ್ಷನ್"
+      },
+      "aliases": {
+        "en": [
+          "injection"
+        ],
+        "hi": [
+          "इंजेक्शन",
+          "सुई"
+        ],
+        "kn": [
+          "ಇಂಜೆಕ್ಷನ್",
+          "ಸೂಜಿ"
+        ]
+      },
+      "category": "medication",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "bandage",
+      "english": "bandage",
+      "preferred": {
+        "hi": "पट्टी",
+        "kn": "ಬ್ಯಾಂಡೇಜ್"
+      },
+      "aliases": {
+        "en": [
+          "bandage"
+        ],
+        "hi": [
+          "पट्टी"
+        ],
+        "kn": [
+          "ಬ್ಯಾಂಡೇಜ್",
+          "ಕಟ್ಟು"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "clinic",
+      "english": "clinic",
+      "preferred": {
+        "hi": "क्लिनिक",
+        "kn": "ಚಿಕಿತ್ಸಾಲಯ"
+      },
+      "aliases": {
+        "en": [
+          "clinic",
+          "health center"
+        ],
+        "hi": [
+          "क्लिनिक",
+          "स्वास्थ्य केंद्र"
+        ],
+        "kn": [
+          "ಚಿಕಿತ್ಸಾಲಯ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "nurse",
+      "english": "nurse",
+      "preferred": {
+        "hi": "नर्स",
+        "kn": "ನರ್ಸ್"
+      },
+      "aliases": {
+        "en": [
+          "nurse"
+        ],
+        "hi": [
+          "नर्स"
+        ],
+        "kn": [
+          "ನರ್ಸ್"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "asha_worker",
+      "english": "ASHA worker",
+      "preferred": {
+        "hi": "आशा कार्यकर्ता",
+        "kn": "ಆಶಾ ಕಾರ್ಯಕರ್ತೆ"
+      },
+      "aliases": {
+        "en": [
+          "ASHA worker",
+          "ASHA"
+        ],
+        "hi": [
+          "आशा कार्यकर्ता"
+        ],
+        "kn": [
+          "ಆಶಾ ಕಾರ್ಯಕರ್ತೆ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "emergency",
+      "english": "emergency",
+      "preferred": {
+        "hi": "आपातकालीन स्थिति",
+        "kn": "ತುರ್ತು ಪರಿಸ್ಥಿತಿ"
+      },
+      "aliases": {
+        "en": [
+          "emergency"
+        ],
+        "hi": [
+          "आपातकालीन स्थिति",
+          "आपातकाल"
+        ],
+        "kn": [
+          "ತುರ್ತು ಪರಿಸ್ಥಿತಿ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "side_effect",
+      "english": "side effect",
+      "preferred": {
+        "hi": "दुष्प्रभाव",
+        "kn": "ಅಡ್ಡಪರಿಣಾಮ"
+      },
+      "aliases": {
+        "en": [
+          "side effect",
+          "side effects"
+        ],
+        "hi": [
+          "दुष्प्रभाव",
+          "साइड इफेक्ट"
+        ],
+        "kn": [
+          "ಅಡ್ಡಪರಿಣಾಮ"
+        ]
+      },
+      "category": "finding",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "before_meals",
+      "english": "before meals",
+      "preferred": {
+        "hi": "खाने से पहले",
+        "kn": "ಊಟಕ್ಕೆ ಮುಂಚೆ"
+      },
+      "aliases": {
+        "en": [
+          "before meals",
+          "before food"
+        ],
+        "hi": [
+          "खाने से पहले"
+        ],
+        "kn": [
+          "ಊಟಕ್ಕೆ ಮುಂಚೆ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "after_meals",
+      "english": "after meals",
+      "preferred": {
+        "hi": "खाने के बाद",
+        "kn": "ಊಟದ ನಂತರ"
+      },
+      "aliases": {
+        "en": [
+          "after meals",
+          "after food"
+        ],
+        "hi": [
+          "खाने के बाद"
+        ],
+        "kn": [
+          "ಊಟದ ನಂತರ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "morning",
+      "english": "morning",
+      "preferred": {
+        "hi": "सुबह",
+        "kn": "ಬೆಳಿಗ್ಗೆ"
+      },
+      "aliases": {
+        "en": [
+          "morning"
+        ],
+        "hi": [
+          "सुबह"
+        ],
+        "kn": [
+          "ಬೆಳಿಗ್ಗೆ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "night",
+      "english": "night",
+      "preferred": {
+        "hi": "रात",
+        "kn": "ರಾತ್ರಿ"
+      },
+      "aliases": {
+        "en": [
+          "night"
+        ],
+        "hi": [
+          "रात"
+        ],
+        "kn": [
+          "ರಾತ್ರಿ"
+        ]
+      },
+      "category": "communication",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "sputum_test",
+      "english": "sputum test",
+      "preferred": {
+        "hi": "बलगम जांच",
+        "kn": "ಕಫ ಪರೀಕ್ಷೆ"
+      },
+      "aliases": {
+        "en": [
+          "sputum test"
+        ],
+        "hi": [
+          "बलगम जांच"
+        ],
+        "kn": [
+          "ಕಫ ಪರೀಕ್ಷೆ"
+        ]
+      },
+      "category": "test",
+      "rule": "translate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    },
+    {
+      "id": "hemoglobin",
+      "english": "hemoglobin",
+      "preferred": {
+        "hi": "हीमोग्लोबिन",
+        "kn": "ಹಿಮೋಗ್ಲೋಬಿನ್"
+      },
+      "aliases": {
+        "en": [
+          "hemoglobin",
+          "Hb"
+        ],
+        "hi": [
+          "हीमोग्लोबिन"
+        ],
+        "kn": [
+          "ಹಿಮೋಗ್ಲೋಬಿನ್"
+        ]
+      },
+      "category": "test",
+      "rule": "transliterate",
+      "review_status": "provisional",
+      "provenance": {
+        "kind": "author_candidate",
+        "note": "AI-authored candidate; no qualified linguistic or clinical validation"
+      },
+      "match_rule": "explicit aliases; Unicode letter/mark boundaries; longest-first"
+    }
+  ]
+}

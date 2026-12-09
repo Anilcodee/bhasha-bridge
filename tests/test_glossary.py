@@ -21,6 +21,26 @@ class GlossaryTests(unittest.TestCase):
         self.assertTrue(all(t['review_status']=='provisional' for t in self.g.terms.values()))
         self.assertTrue(self.g.version)
 
+    def test_v2_glossary_has_hundred_provisional_records_and_app_default(self):
+        v2_path=Path(__file__).parents[1]/'src/bhasha_bridge/glossary/medical.v2.json'
+        v2=Glossary.load(v2_path)
+        self.assertEqual(len(v2.terms),100)
+        self.assertEqual(v2.version,'0.2.0-candidate')
+        self.assertTrue(all(t['review_status']=='provisional' for t in v2.terms.values()))
+        p=Mock(spec=['translate']);p.translate.return_value='ನನಗೆ ರಕ್ತಹೀನತೆ ಇದೆ.'
+        app=create_app({'TESTING':True,'MODEL_DIR':None,'TRANSLATOR':p})
+        r=app.test_client().post('/api/translate',json=dict(source='hi',target='kn',text='मुझे anemia है।',mode='glossary'))
+        self.assertEqual(r.status_code,200)
+        self.assertEqual(r.json['glossary_version'],'0.2.0-candidate')
+        self.assertEqual([m['concept'] for m in r.json['matched_terms']],['anemia'])
+
+    def test_transliterated_mmhg_and_plural_tablet_units_recognized(self):
+        v2=Glossary.load(Path(__file__).parents[1]/'src/bhasha_bridge/glossary/medical.v2.json')
+        self.assertEqual(check_consistency('blood pressure 120/80 mmHg','ರಕ್ತದೊತ್ತಡ 120/80 ಎಂಎಂಎಚ್ಜಿ ಇದೆ.',HI_KN,v2),[])
+        self.assertEqual(check_consistency('1 tablet','1 ಮಾತ್ರೆಗಳು',HI_KN,v2),[])
+        codes={w['code'] for w in check_consistency('1 tablet','1 ಮಾತ್ರೆಗಳು',HI_KN,self.g)}
+        self.assertNotIn('unit_tablet_mismatch',codes)
+
     def test_invalid_schema_and_duplicate_fail(self):
         path=Path(__file__).parents[1]/'src/bhasha_bridge/glossary/medical.v1.json'
         doc=json.loads(path.read_text(encoding='utf-8'))

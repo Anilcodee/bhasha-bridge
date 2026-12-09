@@ -146,3 +146,46 @@ test('transcript edit during pending translation invalidation clears translation
   assert.equal(h.element('speech-review').disabled,true);
   assert.equal(h.element('speech-confirm').disabled,false);
 });
+
+test('switching speech direction to hi-kn sends X-Audio-Language hi and updates labels',async()=>{
+  let sentHeaders=null;
+  const h=harness({fetchHandler:async(url,options)=>{
+    if(url==='/api/speech/transcribe'){sentHeaders=options.headers;return {ok:true,json:async()=>({turn_id:'hi1',revision:0,source:'hi',target:'kn',transcript:'हिन्दी',asr_transcript:'हिन्दी',timing:{inference_seconds:.1},state:'awaiting_transcript_confirmation',translation:null})};}
+    throw Error('Unexpected fetch: '+url);
+  }});
+  h.element('speech-direction').value='hi-kn';
+  await h.emit('speech-direction','change');
+  assert.match(h.element('record-start').textContent,/Hindi/);
+  assert.match(h.element('speech-confirm').textContent,/Kannada/);
+  await h.click('record-start');h.resources.processor.port.onmessage({data:new Float32Array([.1,-.1])});
+  await h.click('record-stop');await new Promise(resolve=>setImmediate(resolve));
+  await h.click('speech-transcribe');
+  assert.equal(sentHeaders['X-Audio-Language'],'hi');
+});
+
+test('speech-play requires reviewed state and invalidates audio on translation edit',async()=>{
+  const h=harness({fetchHandler:async(url,options)=>{
+    if(url==='/api/speech/transcribe')return {ok:true,json:async()=>({turn_id:'t1',revision:0,source:'kn',target:'hi',transcript:'KN',asr_transcript:'KN',timing:{inference_seconds:.1},state:'awaiting_transcript_confirmation',translation:null})};
+    if(url==='/api/speech/t1/translate')return {ok:true,json:async()=>({turn_id:'t1',revision:1,source:'kn',target:'hi',transcript:'KN',asr_transcript:'KN',timing:{inference_seconds:.1},state:'awaiting_translation_review',translation:{translation:'HI',warnings:[],matched_terms:[],mode:'baseline',timing:{inference_seconds:.1}}})};
+    if(url==='/api/speech/t1/review')return {ok:true,json:async()=>({turn_id:'t1',revision:2,source:'kn',target:'hi',transcript:'KN',state:'reviewed_for_communication',reviewed_translation:'HI'})};
+    if(url==='/api/speech/t1/synthesize')return {ok:true,blob:async()=>new Blob(['RIFF'],{type:'audio/wav'})};
+    if(url==='/api/speech/t1/invalidate')return {ok:true,json:async()=>({turn_id:'t1',revision:3,source:'kn',target:'hi',transcript:'KN',state:'awaiting_translation_review',translation:{translation:'HI'}})};
+    throw Error('Unexpected fetch: '+url);
+  }});
+  h.element('speech-play').dataset={ttsConfigured:'true'};
+  await h.click('record-start');h.resources.processor.port.onmessage({data:new Float32Array([.1,-.1])});
+  await h.click('record-stop');await new Promise(resolve=>setImmediate(resolve));
+  await h.click('speech-transcribe');
+  assert.equal(h.element('speech-play').disabled,true);
+  await h.click('speech-confirm');
+  assert.equal(h.element('speech-play').disabled,true);
+  await h.click('speech-review');
+  assert.equal(h.element('speech-play').disabled,false);
+  await h.click('speech-play');
+  assert.equal(h.element('speech-output-audio').hidden,false);
+  assert.equal(h.element('speech-output-audio').src,'blob:explicit-test');
+  h.element('speech-translation').value='HI EDITED';
+  await h.emit('speech-translation','input');
+  assert.equal(h.element('speech-output-audio').hidden,true);
+  assert.equal(h.element('speech-play').disabled,true);
+});

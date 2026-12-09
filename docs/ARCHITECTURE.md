@@ -1,6 +1,8 @@
 # Proposed repository architecture
 
-Current Stage 3B status (2026-12-08): the Kannada speech-to-Hindi text branch below is implemented and exercised with real WAVs. The original TTS/two-way speech diagram remains the future cascade. [Integrated evidence and launch commands](STAGE3B_RESULTS.md).
+Current engineering update (2026-12-09): bidirectional `hi <-> kn` ASR routing (`SwappableAsrManager`, `X-Audio-Language`), local VITS TTS synthesis (`providers/tts.py`, strictly gated by `POST /api/speech/<turn_id>/synthesize` on `state == 'reviewed_for_communication'`), `medical.v2.json` (100 provisional concepts, preserving frozen `medical.v1.json`), and `evaluation/{metrics,utterances,cascade}.py` are implemented and model-free tested; real Hindi ASR / TTS weights have not yet been acquired or executed on this machine.
+
+Current Stage 3B status (2026-12-08): the Kannada speech-to-Hindi text branch below is implemented and exercised with real WAVs. [Integrated evidence and launch commands](STAGE3B_RESULTS.md).
 
 ```mermaid
 flowchart LR

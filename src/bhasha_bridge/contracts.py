@@ -56,6 +56,14 @@ class SynthesizedAudio:
     media_type: str
 
 
+class TtsLoadingError(ProviderUnavailableError):
+    """The optional TTS runtime or local model could not be loaded."""
+
+
+class TtsInferenceError(RuntimeError):
+    """A configured TTS model failed to produce usable audio."""
+
+
 class SpeechSynthesizer(Protocol):
     def synthesize(self, text: str, language: Language) -> SynthesizedAudio:
         """Internal provider call; a future turn service must enforce confirmation."""

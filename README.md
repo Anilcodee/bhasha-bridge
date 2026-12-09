@@ -2,7 +2,9 @@
 
 Hindi <-> Kannada interpretation research for ASHA workers and community members, including English clinical code-mixing.
 
-**Stage 3B now runs Kannada WAV → ASR → editable transcript confirmation → Hindi translation → glossary safeguards → output review inside Flask.** The persistent ASR worker uses its existing separate WSL environment and checkpoint. Browser microphone controls are implemented; actual consenting-speaker/device acceptance and healthcare evaluation remain pending. [Working features, actual outputs, timings, memory and commands](docs/STAGE3B_RESULTS.md). No Hindi ASR or TTS.
+**Stage 4 / TTS / Metrics engineering scaffolding is now implemented (model-free tested; real Hindi ASR & TTS weight acquisition/execution pending user approval).** The codebase now includes bidirectional (`hi <-> kn`) ASR worker/UI routing with memory-bounded single-active-language model swapping, an optional local VITS TTS adapter (`LocalVitsSynthesizer`) strictly gated behind explicit user translation review (`POST /api/speech/<turn_id>/synthesize`), a 100-concept provisional glossary (`medical.v2.json`, preserving frozen `medical.v1.json`), and pure-Python `BLEU`, `chrF++`, R10 utterance validation, and paired cascade evaluation (`evaluate_cascade.py`). Real model execution on this host requires WSL environment setup, checkpoint approval, and freeing WSL memory; custom consented recordings and clinical/bilingual review remain pending.
+
+**Stage 3B ran Kannada WAV → ASR → editable transcript confirmation → Hindi translation → glossary safeguards → output review inside Flask.** [Working features, actual outputs, timings, memory and commands](docs/STAGE3B_RESULTS.md).
 
 **Stage 3A Kannada CPU CTC feasibility succeeded on 2026-12-08.** Three real FLEURS clips produced 12.0% WER and 1.59% CER; see [actual outputs, timings, memory, compatibility and commands](docs/ASR_RESULTS.md). This is a small general-domain diagnostic, with no clinical accuracy claim. All 71 model-free tests, two real ASR tests and four existing real translation integrations passed.
 

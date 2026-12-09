@@ -5,7 +5,7 @@ from pathlib import Path
 import socket
 
 from bhasha_bridge.audio import AudioValidationError
-from bhasha_bridge.contracts import ProviderUnavailableError
+from bhasha_bridge.contracts import Language, ProviderUnavailableError
 
 
 class WorkerUnavailable(ProviderUnavailableError):
@@ -13,6 +13,10 @@ class WorkerUnavailable(ProviderUnavailableError):
 
 
 class WorkerInferenceError(RuntimeError):
+    pass
+
+
+class WorkerLanguageError(ValueError):
     pass
 
 
@@ -41,7 +45,10 @@ class AsrWorkerClient:
             try:data=json.loads(raw)
             except (ValueError,UnicodeError) as exc:raise WorkerUnavailable('Invalid ASR worker response') from exc
             if not isinstance(data,dict):raise WorkerUnavailable('Invalid ASR worker response')
-            if response.status==400:raise AudioValidationError('Invalid WAV: use non-silent PCM, 8–96 kHz, mono/stereo, at most 30 seconds')
+            if response.status==400:
+                if data.get('error') in ('invalid_language','language_not_configured'):
+                    raise WorkerLanguageError('Requested ASR language is not configured on the local worker')
+                raise AudioValidationError('Invalid WAV: use non-silent PCM, 8–96 kHz, mono/stereo, at most 30 seconds')
             if response.status==503:raise WorkerUnavailable('Local ASR runtime could not load; inspect the worker setup')
             if response.status!=200:raise WorkerInferenceError('Local ASR worker could not transcribe this audio')
             return data
@@ -49,10 +56,13 @@ class AsrWorkerClient:
             raise WorkerUnavailable('ASR worker is unavailable or timed out; start/check the local worker') from exc
         finally:connection.close()
 
-    def recognize(self,audio):
+    def recognize(self,audio,language='kn'):
+        lang=language.value if isinstance(language,Language) else language
+        if lang not in ('hi','kn'):raise WorkerLanguageError('Only Hindi (hi) and Kannada (kn) ASR are supported')
         if not isinstance(audio,bytes) or not 0<len(audio)<=20*1024*1024:
             raise AudioValidationError('Provide a WAV no larger than 20 MiB')
-        result=self._request('POST','/transcribe',audio)
+        route='/transcribe' if lang=='kn' else f'/transcribe?lang={lang}'
+        result=self._request('POST',route,audio)
         if not isinstance(result.get('transcript'),str) or not result['transcript'].strip() or not isinstance(result.get('timing'),dict):
             raise WorkerInferenceError('ASR worker returned no usable transcript')
         return result

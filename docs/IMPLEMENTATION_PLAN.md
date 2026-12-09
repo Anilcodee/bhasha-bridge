@@ -1,6 +1,8 @@
 # Staged implementation plan
 
-Current milestone: **Stage 3B Kannada speech-to-Hindi engineering demonstration implemented and genuinely executed**, with mandatory transcript confirmation and separate Hindi review. Healthcare recordings/native scoring and live-speaker microphone acceptance remain pending; Hindi ASR and TTS are unstarted. [Results, measurements and run commands](STAGE3B_RESULTS.md). Historical stage statements below retain their dated scope.
+Current milestone (2026-12-09): **Bidirectional ASR routing, local VITS TTS + confirmation-gated playback, 100-concept provisional glossary (`medical.v2.json`), and `BLEU`/`chrF++`/cascade evaluation code are implemented and model-free verified.** Real Hindi ASR and TTS checkpoint acquisition/inference, live speaker recordings/consent, and bilingual/clinical adjudication remain pending (do not claim stub/unit tests as real-model integration completion). Earlier historical milestone notes follow below.
+
+Prior milestone: **Stage 3B Kannada speech-to-Hindi engineering demonstration implemented and genuinely executed**, with mandatory transcript confirmation and separate Hindi review. Healthcare recordings/native scoring and live-speaker microphone acceptance remain pending. [Results, measurements and run commands](STAGE3B_RESULTS.md). Historical stage statements below retain their dated scope.
 
 The original numbered table preserves the deck's staged build plan (p.7). Stages 0 and 1 are complete; subsequent user milestones advanced glossary (Stage 2), review readiness (Stage 2.5) and standalone Kannada ASR feasibility (Stage 3A). Current status is recorded in those milestone sections below. The original two-language ASR integration stage remains incomplete. Requirements and open decisions refer to `PROJECT_SPEC.md`.
 

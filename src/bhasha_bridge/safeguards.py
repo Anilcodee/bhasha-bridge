@@ -5,7 +5,7 @@ import re
 import unicodedata
 from bhasha_bridge.glossary import word_character
 
-CHECKER_VERSION = '2.5.0'
+CHECKER_VERSION = '2.6.0'
 
 NUMBERS = {'one':'1','two':'2','three':'3','five':'5','एक':'1','दो':'2','तीन':'3','पांच':'5','पाँच':'5',
            'ಒಂದು':'1','ಎರಡು':'2','ಮೂರು':'3','ಐದು':'5'}
@@ -16,8 +16,9 @@ PATTERNS = {
     'frequency': r'बार|ಬಾರಿ|\btimes?\b|\bdaily\b|रोज|ಪ್ರತಿದಿನ',
 }
 UNITS = {'mg':r'\bmg\b|मिलीग्राम|मि\.?\s*ग्रा\.?|ಮಿ\.?\s*ಗ್ರಾ\.?',
-         'ml':r'\bml\b|मिलीलीटर|ಮಿಲಿ(?:ಲೀಟರ್)?', 'g':r'\bg\b|(?<!मिली)ग्राम|ಗ್ರಾಂ',
-         'tablet':r'\btablets?\b|गोली|गोलियां|ಮಾತ್ರೆ', 'mmhg':r'\bmmHg\b',
+         'ml':r'\bml\b|मिलीलीटर|ಮಿಲಿ(?:ಲೀಟರ್)?|ಎಂಎಲ್|एमएल', 'g':r'\bg\b|(?<!मिली)ग्राम|ಗ್ರಾಂ',
+         'tablet':r'\btablets?\b|गोली|गोलियां|गोलियाँ|टैबलेट|ಮಾತ್ರೆ(?:ಗಳು)?|ಟ್ಯಾಬ್ಲೆಟ್',
+         'mmhg':r'\bmmHg\b|ಎಂ\.?\s*ಎಂ\.?\s*ಎಚ್\.?\s*ಜಿ\.?|एम\.?\s*एम\.?\s*एच\.?\s*जी\.?',
          'percent':r'%|प्रतिशत|ಶೇಕಡಾ'}
 
 

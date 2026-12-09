@@ -24,6 +24,9 @@ def create_app(test_config: dict | None = None) -> Flask:
         MODEL_DEVICE=os.environ.get("BHASHA_MODEL_DEVICE", "cpu"),
         MAX_CONTENT_LENGTH=16 * 1024,
         ASR_SOCKET=os.environ.get('BHASHA_ASR_SOCKET'),
+        TTS_DIR=os.environ.get("BHASHA_TTS_DIR"),
+        TTS_HI_DIR=os.environ.get("BHASHA_TTS_HI_DIR"),
+        TTS_KN_DIR=os.environ.get("BHASHA_TTS_KN_DIR"),
         SECRET_KEY=os.urandom(32),SESSION_COOKIE_HTTPONLY=True,SESSION_COOKIE_SAMESITE='Strict',
         TRUSTED_HOSTS=['localhost','127.0.0.1','[::1]'],
     )
@@ -44,16 +47,32 @@ def create_app(test_config: dict | None = None) -> Flask:
     if translator is None:
         translator = UnconfiguredTranslator()
     app.extensions["translator"] = translator
-    pipeline = TranslationPipeline(translator, app.config.get("GLOSSARY_PATH"))
+    default_glossary = Path(__file__).with_name("glossary") / "medical.v2.json"
+    glossary_path = app.config.get("GLOSSARY_PATH")
+    if glossary_path is None and "GLOSSARY_PATH" not in app.config:
+        glossary_path = os.environ.get("BHASHA_GLOSSARY_PATH") or (str(default_glossary) if default_glossary.is_file() else None)
+    pipeline = TranslationPipeline(translator, glossary_path)
     app.extensions["translation_pipeline"] = pipeline
     translation_state = {"status": "configured" if configured else "unconfigured", "last_error": None}
+    synthesizer = app.config.get("TTS_PROVIDER")
+    tts_hi = app.config.get("TTS_HI_DIR") or (str(Path(app.config["TTS_DIR"]) / "hi") if app.config.get("TTS_DIR") else None)
+    tts_kn = app.config.get("TTS_KN_DIR") or (str(Path(app.config["TTS_DIR"]) / "kn") if app.config.get("TTS_DIR") else None)
+    tts_configured = synthesizer is not None or bool(tts_hi or tts_kn)
+    if synthesizer is None and tts_configured:
+        from bhasha_bridge.providers.tts import LocalVitsSynthesizer, TtsConfig
+        synthesizer = LocalVitsSynthesizer(TtsConfig(
+            hi_dir=Path(tts_hi) if tts_hi else None,
+            kn_dir=Path(tts_kn) if tts_kn else None,
+            device=app.config["MODEL_DEVICE"],
+        ))
+    tts_state = {"status": "configured" if tts_configured else "unconfigured", "last_error": None}
     inference_lock=RLock()
     from bhasha_bridge.speech_api import register_speech
-    speech_configured=register_speech(app,pipeline,inference_lock,translation_state)
+    speech_configured=register_speech(app,pipeline,inference_lock,translation_state,synthesizer=synthesizer,tts_state=tts_state)
 
     @app.get("/")
     def index():
-        return render_template("index.html", translation_configured=configured,speech_configured=speech_configured and configured)
+        return render_template("index.html", translation_configured=configured,speech_configured=speech_configured and configured,tts_configured=tts_configured)
 
     @app.get("/health")
     def health():
@@ -66,20 +85,29 @@ def create_app(test_config: dict | None = None) -> Flask:
                     asr_status='ready' if asr_info.get('loaded') else 'configured'
                 except ProviderUnavailableError:asr_status='unavailable_or_busy'
                 finally:inference_lock.release()
+        tts_loaded = bool(getattr(synthesizer, "loaded", False)) if synthesizer is not None else False
+        full_ready = (asr_status == "ready" and translation_state["status"] == "ready" and tts_state["status"] == "ready")
+        stage = ("speech_cascade" if speech_configured and configured and tts_configured
+                 else ("kannada_speech_text" if speech_configured and configured
+                       else ("text_baseline" if configured else "scaffold")))
         return {
             "service": "bhasha-bridge",
             "status": "ok",
-            "stage": "kannada_speech_text" if speech_configured and configured else ("text_baseline" if configured else "scaffold"),
-            # Full speech interpretation is still unavailable, even when text MT works.
-            "inference_ready": False,
+            "stage": stage,
+            "inference_ready": full_ready,
             "translation_ready": translation_state["status"] == "ready",
-            "providers": {"asr": asr_status, "mt": translation_state["status"], "tts": "unconfigured"},
+            "providers": {"asr": asr_status, "mt": translation_state["status"], "tts": tts_state["status"]},
             "speech_text_ready":asr_status=='ready' and translation_state['status']=='ready',
             "asr":asr_info,
             "translation": {
                 "configured": configured,
                 "loaded": bool(getattr(translator, "loaded", False)),
                 "last_error": translation_state["last_error"],
+            },
+            "tts": {
+                "configured": tts_configured,
+                "loaded": tts_loaded,
+                "last_error": tts_state["last_error"],
             },
         }
 

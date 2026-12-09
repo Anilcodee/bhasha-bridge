@@ -2,6 +2,7 @@
 from unittest import TestCase
 from unittest.mock import Mock
 
+from bhasha_bridge.contracts import Language, ProviderUnavailableError, SynthesizedAudio
 from bhasha_bridge.speech import SpeechTurns,TurnError
 
 
@@ -82,3 +83,33 @@ class SpeechTurnTests(TestCase):
         with self.assertRaises(TurnError):self.translate(mode='protected')
         self.asr.recognize.return_value={'transcript':''}
         with self.assertRaises(TurnError):self.service.recognize(b'double','owner')
+        with self.assertRaises(TurnError):self.service.recognize(b'double','owner',source='en')
+
+    def test_hindi_source_turn_targets_kannada(self):
+        from bhasha_bridge.contracts import Direction, Language
+        self.asr.recognize.return_value={'transcript':'EXPLICIT TEST DOUBLE हिन्दी','timing':{'load_seconds':0}}
+        self.pipeline.run.return_value={'translation':'EXPLICIT TEST DOUBLE ಕನ್ನಡ','warnings':[]}
+        hi_turn=self.service.recognize(b'EXPLICIT TEST AUDIO DOUBLE','owner',source='hi')
+        self.assertEqual((hi_turn['source'],hi_turn['target']),('hi','kn'))
+        self.assertEqual(self.asr.recognize.call_args.kwargs['language'],'hi')
+        translated=self.service.translate(hi_turn['turn_id'],'owner',text=hi_turn['transcript'],mode='baseline',confirmed=True,revision=0)
+        self.assertEqual(self.pipeline.run.call_args.args[1],Direction(Language.HINDI,Language.KANNADA))
+        self.assertEqual(translated['translation']['translation'],'EXPLICIT TEST DOUBLE ಕನ್ನಡ')
+
+    def test_tts_requires_reviewed_turn_and_uses_reviewed_text(self):
+        with self.assertRaises(ProviderUnavailableError):
+            self.service.synthesize(self.turn['turn_id'],'owner',revision=0)
+        tts=Mock(spec=['synthesize']);tts.synthesize.return_value=SynthesizedAudio(b'RIFFTESTWAV','audio/wav')
+        svc=SpeechTurns(self.asr,self.pipeline,synthesizer=tts,clock=lambda:self.now)
+        t=svc.recognize(b'wav','owner',source='kn')
+        with self.assertRaises(TurnError):svc.synthesize(t['turn_id'],'owner',revision=0)
+        t=svc.translate(t['turn_id'],'owner',text='ಕನ್ನಡ',mode='baseline',confirmed=True,revision=0)
+        with self.assertRaises(TurnError):svc.synthesize(t['turn_id'],'owner',revision=1)
+        tts.synthesize.assert_not_called()
+        t=svc.review(t['turn_id'],'owner',text='समीक्षित हिन्दी',confirmed=True,revision=1)
+        with self.assertRaises(TurnError):svc.synthesize(t['turn_id'],'owner',revision=1)
+        out=svc.synthesize(t['turn_id'],'owner',revision=2)
+        self.assertEqual(out['audio'].content,b'RIFFTESTWAV')
+        tts.synthesize.assert_called_once_with('समीक्षित हिन्दी',Language.HINDI)
+        svc.invalidate(t['turn_id'],'owner',2,translation_only=True)
+        with self.assertRaises(TurnError):svc.synthesize(t['turn_id'],'owner',revision=3)
