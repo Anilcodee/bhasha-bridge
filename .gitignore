@@ -27,6 +27,9 @@ data/processed/
 data/consent/
 *.wav
 *.mp3
+*.mpeg
+*.mpg
+*.aac
 *.flac
 *.ogg
 *.webm
