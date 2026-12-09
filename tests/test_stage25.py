@@ -93,5 +93,16 @@ class Stage25RegressionTests(unittest.TestCase):
                 path=Path(temp)/'results.json';path.write_text(json.dumps(bad),encoding='utf-8')
                 with self.assertRaises(ValueError):build_review(DATA,path)
 
+    def test_build_review_accepts_lf_checked_out_dataset_and_rejects_content_edit(self):
+        with TemporaryDirectory() as temp:
+            lf_data=Path(temp)/'stage2.v1.json'
+            raw_lf=DATA.read_bytes().replace(b'\r\n',b'\n')
+            lf_data.write_bytes(raw_lf)
+            rows,summary=build_review(lf_data,RESULTS)
+            self.assertEqual(len(rows),40);self.assertEqual(summary['outputs'],80)
+            edited=Path(temp)/'edited.json'
+            edited.write_bytes(raw_lf.replace(b'fever',b'Fever',1))
+            with self.assertRaises(ValueError):build_review(edited,RESULTS)
+
 
 if __name__=='__main__':unittest.main()

@@ -17,11 +17,22 @@ RATINGS = ('semantic_correctness', 'terminology_correctness', 'negation_accuracy
            'reference_translation', 'reviewer_id', 'reviewed_at')
 
 
+def _matches_sha256(raw: bytes, recorded_hex: str) -> bool:
+    """Accept exact or LF/CRLF line-ending-equivalent SHA-256 across Git checkouts."""
+    if hashlib.sha256(raw).hexdigest() == recorded_hex:
+        return True
+    lf = raw.replace(b'\r\n', b'\n')
+    return (
+        hashlib.sha256(lf).hexdigest() == recorded_hex
+        or hashlib.sha256(lf.replace(b'\n', b'\r\n')).hexdigest() == recorded_hex
+    )
+
+
 def build_review(dataset_path, results_path):
     dataset_path, results_path = Path(dataset_path), Path(results_path)
     dataset_bytes, result_bytes = dataset_path.read_bytes(), results_path.read_bytes()
     dataset, recorded = json.loads(dataset_bytes), json.loads(result_bytes)
-    if hashlib.sha256(dataset_bytes).hexdigest() != recorded['dataset_sha256']:
+    if not _matches_sha256(dataset_bytes, recorded['dataset_sha256']):
         raise ValueError('Dataset hash differs from the recorded evaluation')
     cases = dataset['cases']
     if not cases:
@@ -45,7 +56,7 @@ def build_review(dataset_path, results_path):
 
     glossary = Glossary.load()
     glossary_path = Path(__file__).parents[1] / 'glossary/medical.v1.json'
-    if hashlib.sha256(glossary_path.read_bytes()).hexdigest() != recorded['glossary_sha256']:
+    if not _matches_sha256(glossary_path.read_bytes(), recorded['glossary_sha256']):
         raise ValueError('Glossary differs from the frozen experiment; do not mix versions')
     rows, replay = [], []
     changed = []
