@@ -3,42 +3,55 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bhasha Bridge | Local interpretation research</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Bhasha Bridge | Clinical Speech Interpretation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css', v='4') }}">
   </head>
   <body>
-    <main class="{{ 'workspace-wide' if speech_configured else 'workspace-compact' }}">
-      <header class="topbar">
-        <div class="title-block">
-          <div class="brand-line">
-            <h1>Bhasha Bridge</h1>
-            <span class="scope-tag">ASHA clinical aid · Local CPU</span>
+    <header class="site-header">
+      <div class="header-inner {{ 'workspace-wide' if speech_configured else 'workspace-compact' }}">
+        <div class="brand-group">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v18"/>
+              <path d="M8 7v10"/>
+              <path d="M16 7v10"/>
+              <path d="M4 10v4"/>
+              <path d="M20 10v4"/>
+            </svg>
           </div>
-          <p class="intro">Hindi <span aria-hidden="true">&harr;</span> Kannada speech and text interpretation with English medical code-mixing.</p>
+          <div>
+            <div class="brand-line">
+              <h1>Bhasha Bridge</h1>
+              <span class="scope-tag">Local CPU · Hindi &harr; Kannada</span>
+            </div>
+            <p class="intro">ASHA clinical voice &amp; text interpretation with English code-mixing.</p>
+          </div>
         </div>
         <aside class="notice" role="status">
           {% if speech_configured and tts_configured %}
-          <strong>Two-way speech interpretation research prototype</strong>
-          <p>Use a short consented fictional recording or licensed WAV. Confirm the transcript, then review translation before playback. No clinical validation.</p>
+          <strong>Two-way speech interpretation prototype</strong>
+          <p>Use consented fictional speech or licensed WAVs. Verify transcript before translating and review output before playback. No clinical validation.</p>
           {% elif speech_configured %}
-          <strong>Kannada / Hindi speech to text research prototype</strong>
-          <p>Use a short consented fictional recording or licensed WAV. Confirm the transcript, then review translated text. Spoken output unconfigured; no clinical validation.</p>
+          <strong>Kannada / Hindi speech-to-text prototype</strong>
+          <p>Use consented fictional speech or licensed WAVs. Verify transcript before translating. Spoken output unconfigured; no clinical validation.</p>
           {% elif translation_configured %}
-          <strong>Text translation baseline. Speech controls remain unavailable.</strong>
-          <p>Enter a short fictional utterance and review the translated text. Medical terms, numbers and negation require human verification. No microphone audio is captured.</p>
+          <strong>Text translation baseline. Speech controls unavailable.</strong>
+          <p>Enter a short fictional utterance and review the translation. Medical terms, numbers and negation require human review. No mic capture.</p>
           {% else %}
           <strong>Scaffold only. Speech and translation are unavailable.</strong>
           <p>The planned workflow will show recognized and translated text for confirmation before spoken output. No microphone audio is captured by this page.</p>
           {% endif %}
         </aside>
-      </header>
+      </div>
+    </header>
 
+    <main class="{{ 'workspace-wide' if speech_configured else 'workspace-compact' }}">
       {% if speech_configured %}
       <section id="speech-section" aria-labelledby="speech-title">
         <div class="section-head">
           <div>
             <h2 id="speech-title">Two-way speech interpretation</h2>
-            <p class="hint">Short turns (5–10s, max 30s). Microphone audio stays in memory and is not automatically saved.</p>
+            <p class="hint">Short single turns (5–10s, max 30s). Microphone audio stays in memory and is not automatically saved.</p>
           </div>
           <p id="speech-status" class="status-pill" role="status" aria-live="polite">Ready for a local audio turn. Models load lazily on first use.</p>
         </div>
@@ -47,8 +60,15 @@
           <fieldset class="stage-card">
             <legend class="sr-only">1. Capture or upload audio</legend>
             <div class="card-header">
-              <h3 class="card-title">1. Capture or upload audio</h3>
-              <span class="card-sub">Browser mic or 16-bit PCM WAV</span>
+              <div class="card-title-row">
+                <span class="step-badge" aria-hidden="true">1</span>
+                <h3 class="card-title">Capture or upload</h3>
+              </div>
+              <svg class="card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="2" width="6" height="12" rx="3"/>
+                <path d="M5 10a7 7 0 0 0 14 0"/>
+                <path d="M12 17v5"/>
+              </svg>
             </div>
 
             <div class="field-row">
@@ -65,7 +85,7 @@
             <label class="checkbox-row consent-box"><input id="audio-permission" type="checkbox"><span>I have the appropriate permission. This contains no real patient information.</span></label>
 
             <div class="actions">
-              <button id="record-start" class="btn-primary" type="button">Record Kannada speech</button>
+              <button id="record-start" class="btn-primary btn-grow" type="button">Record Kannada speech</button>
               <button id="record-stop" class="btn-stop" type="button" disabled>Stop recording</button>
             </div>
 
@@ -85,14 +105,20 @@
           </fieldset>
 
           <fieldset class="stage-card">
-            <legend class="sr-only">2. Check and confirm transcript</legend>
+            <legend class="sr-only">2. Verify transcript</legend>
             <div class="card-header">
-              <h3 class="card-title">2. Verify transcript</h3>
-              <span class="card-sub">Edit ASR errors before translating</span>
+              <div class="card-title-row">
+                <span class="step-badge" aria-hidden="true">2</span>
+                <h3 class="card-title">Verify transcript</h3>
+              </div>
+              <svg class="card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+              </svg>
             </div>
 
             <label id="speech-transcript-label" for="speech-transcript">Kannada transcript — correct recognition errors</label>
-            <textarea id="speech-transcript" class="grow-area" lang="kn" rows="5" maxlength="2000" disabled placeholder="Transcribed speech will appear here for human verification before translation."></textarea>
+            <textarea id="speech-transcript" class="grow-area" lang="kn" rows="5" maxlength="2000" disabled placeholder="Transcribed speech appears here for review before translation."></textarea>
 
             <details class="compact-details"><summary>Original ASR output (unverified)</summary><pre id="asr-original" lang="kn"></pre></details>
 
@@ -105,20 +131,27 @@
           </fieldset>
 
           <fieldset class="stage-card">
-            <legend class="sr-only">3. Review translation and speak</legend>
+            <legend class="sr-only">3. Review and speak</legend>
             <div class="card-header">
-              <h3 class="card-title">3. Review &amp; speak</h3>
-              <span class="card-sub">Voice stays locked until reviewed</span>
+              <div class="card-title-row">
+                <span class="step-badge" aria-hidden="true">3</span>
+                <h3 class="card-title">Review &amp; speak</h3>
+              </div>
+              <svg class="card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+              </svg>
             </div>
 
             <label id="speech-translation-label" for="speech-translation">Hindi text — review and correct before communication</label>
-            <textarea id="speech-translation" class="grow-area" lang="hi" rows="5" maxlength="4000" disabled placeholder="Translated output and clinical warnings will appear here after transcript confirmation."></textarea>
+            <textarea id="speech-translation" class="grow-area" lang="hi" rows="5" maxlength="4000" disabled placeholder="Translation and clinical safeguard warnings appear after confirmation."></textarea>
 
             <details class="compact-details"><summary>Original model translation (unverified)</summary><pre id="speech-model-translation" lang="hi"></pre></details>
 
             <ul id="speech-warnings" class="warning-list" aria-label="Speech translation heuristic warnings"></ul>
             <p id="speech-matches" class="matches-note"></p>
-            <p class="micro-note">Warnings refer to the original generated translation. Manual edits require another review. No warnings does not establish clinical safety.</p>
+            <p class="micro-note">Warnings apply to unedited output. Manual edits require another review. No warnings does not establish clinical safety.</p>
 
             <div class="actions card-footer-actions">
               <button id="speech-review" class="btn-secondary btn-grow" type="button" disabled>Mark this Hindi text as reviewed by me</button>

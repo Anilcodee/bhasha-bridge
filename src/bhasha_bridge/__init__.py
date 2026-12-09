@@ -23,6 +23,7 @@ def create_app(test_config: dict | None = None) -> Flask:
         TRUST_MODEL_CODE=os.environ.get("BHASHA_TRUST_MODEL_CODE") == "1",
         MODEL_DEVICE=os.environ.get("BHASHA_MODEL_DEVICE", "cpu"),
         MAX_CONTENT_LENGTH=16 * 1024,
+        TEMPLATES_AUTO_RELOAD=True,
         ASR_SOCKET=os.environ.get('BHASHA_ASR_SOCKET'),
         TTS_DIR=os.environ.get("BHASHA_TTS_DIR"),
         TTS_HI_DIR=os.environ.get("BHASHA_TTS_HI_DIR"),
